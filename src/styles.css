@@ -1,0 +1,233 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system: Quantum Chemistry Notes — a scientific editorial look.
+ * Palette from the brief: background #F8FAFC, text #14243A, blue #2878C7,
+ * cyan #39BFD4, card #FFFFFF, soft blue #EEF4FA. All values in oklch.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --shadow-card: var(--elevation-card);
+  --shadow-card-hover: var(--elevation-card-hover);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-aqua: var(--aqua);
+  --color-surface: var(--surface);
+  --color-negative: var(--negative);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@theme {
+  --animate-float: float 8s ease-in-out infinite;
+  --animate-glow: glow 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes glow {
+    0%,
+    100% {
+      opacity: 0.75;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.984 0.003 247.9);
+  --foreground: oklch(0.258 0.047 256.6);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.258 0.047 256.6);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --primary: oklch(0.565 0.144 251.8);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.964 0.01 247.9);
+  --secondary-foreground: oklch(0.258 0.047 256.6);
+  --muted: oklch(0.964 0.01 247.9);
+  --muted-foreground: oklch(0.47 0.039 255.3);
+  --accent: oklch(0.964 0.01 247.9);
+  --accent-foreground: oklch(0.258 0.047 256.6);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(0.918 0.017 250.8);
+  --input: oklch(0.918 0.017 250.8);
+  --ring: oklch(0.565 0.144 251.8);
+  /* Secondary cyan, soft blue section background, and the warm tone used only for
+     electron-rich regions in electrostatic potential figures. */
+  --aqua: oklch(0.743 0.115 210.3);
+  --surface: oklch(0.964 0.01 247.9);
+  --negative: oklch(0.593 0.152 33.4);
+  --elevation-card: 0 1px 2px oklch(0.258 0.047 256.6 / 5%), 0 6px 20px -10px oklch(0.258 0.047 256.6 / 12%);
+  --elevation-card-hover: 0 2px 4px oklch(0.258 0.047 256.6 / 6%), 0 18px 36px -16px oklch(0.565 0.144 251.8 / 30%);
+  --chart-1: var(--primary);
+  --chart-2: var(--aqua);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: var(--negative);
+  --sidebar: var(--surface);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.195 0.034 258.3);
+  --foreground: oklch(0.946 0.015 251.2);
+  --card: oklch(0.234 0.041 257.8);
+  --card-foreground: oklch(0.946 0.015 251.2);
+  --primary: oklch(0.708 0.127 247.7);
+  --primary-foreground: oklch(0.195 0.034 258.3);
+  --secondary: oklch(0.278 0.047 255.4);
+  --secondary-foreground: oklch(0.946 0.015 251.2);
+  --muted: oklch(0.278 0.047 255.4);
+  --muted-foreground: oklch(0.74 0.035 252.5);
+  --accent: oklch(0.278 0.047 255.4);
+  --accent-foreground: oklch(0.946 0.015 251.2);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(0.328 0.047 255);
+  --input: oklch(0.328 0.047 255);
+  --ring: oklch(0.708 0.127 247.7);
+  --aqua: oklch(0.807 0.107 208.3);
+  --surface: oklch(0.215 0.038 258);
+  --negative: oklch(0.71 0.133 33);
+  --elevation-card: 0 1px 2px oklch(0 0 0 / 30%), 0 8px 24px -12px oklch(0 0 0 / 50%);
+  --elevation-card-hover: 0 2px 4px oklch(0 0 0 / 30%), 0 18px 36px -16px oklch(0.708 0.127 247.7 / 35%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+
+  .katex {
+    font-size: 1.05em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Shared card look for every content card on the site. */
+@utility paper {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card);
+  color: var(--color-card-foreground);
+  box-shadow: var(--elevation-card);
+}
+
+@utility paper-hover {
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease,
+    border-color 300ms ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--elevation-card-hover);
+    border-color: color-mix(in oklab, var(--primary) 35%, var(--border));
+  }
+}
