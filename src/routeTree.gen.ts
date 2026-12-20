@@ -16,6 +16,7 @@ import { Route as VisualNotebookRouteImport } from './routes/visual-notebook'
 import { Route as LessonsWhatIsAFunctionRouteImport } from './routes/lessons.what-is-a-function'
 import { Route as ModulesIndexRouteImport } from './routes/modules.index'
 import { Route as ModulesModuleIdRouteImport } from './routes/modules.$moduleId'
+import { Route as ModulesMathematicalFoundationsFunctionsRouteImport } from './routes/modules.mathematical-foundations.functions'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -52,6 +53,12 @@ const ModulesModuleIdRoute = ModulesModuleIdRouteImport.update({
   path: '/modules/$moduleId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ModulesMathematicalFoundationsFunctionsRoute =
+  ModulesMathematicalFoundationsFunctionsRouteImport.update({
+    id: '/modules/mathematical-foundations/functions',
+    path: '/modules/mathematical-foundations/functions',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -61,6 +68,7 @@ export interface FileRoutesByFullPath {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -70,6 +78,7 @@ export interface FileRoutesByTo {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -80,6 +89,7 @@ export interface FileRoutesById {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -91,6 +101,7 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/mathematical-foundations/functions'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -100,6 +111,7 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules'
+    | '/modules/mathematical-foundations/functions'
   id:
     | '__root__'
     | '/'
@@ -109,6 +121,7 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/mathematical-foundations/functions'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -119,6 +132,7 @@ export interface RootRouteChildren {
   LessonsWhatIsAFunctionRoute: typeof LessonsWhatIsAFunctionRoute
   ModulesModuleIdRoute: typeof ModulesModuleIdRoute
   ModulesIndexRoute: typeof ModulesIndexRoute
+  ModulesMathematicalFoundationsFunctionsRoute: typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -172,6 +186,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModulesModuleIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/modules/mathematical-foundations/functions': {
+      id: '/modules/mathematical-foundations/functions'
+      path: '/modules/mathematical-foundations/functions'
+      fullPath: '/modules/mathematical-foundations/functions'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsFunctionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -183,6 +204,8 @@ const rootRouteChildren: RootRouteChildren = {
   LessonsWhatIsAFunctionRoute: LessonsWhatIsAFunctionRoute,
   ModulesModuleIdRoute: ModulesModuleIdRoute,
   ModulesIndexRoute: ModulesIndexRoute,
+  ModulesMathematicalFoundationsFunctionsRoute:
+    ModulesMathematicalFoundationsFunctionsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

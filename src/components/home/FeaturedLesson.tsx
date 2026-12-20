@@ -14,8 +14,7 @@ export function FeaturedLesson() {
   return (
     <Section id="featured-lesson">
       <SectionHeading eyebrow="Featured Lesson" title="Start Exploring">
-        Begin with the mathematical and physical foundations needed to understand quantum
-        mechanics.
+        Begin with the mathematical and physical foundations needed to understand quantum mechanics.
       </SectionHeading>
       <article className="paper mt-14 grid overflow-hidden lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
         <div className="flex flex-col p-7 sm:p-10">
@@ -34,7 +33,7 @@ export function FeaturedLesson() {
           </div>
           <div className="mt-auto">
             <Button asChild size="lg" className="h-12 px-6">
-              <Link to="/lessons/what-is-a-function">
+              <Link to="/modules/mathematical-foundations/functions">
                 Read the Lesson
                 <ArrowRight className="size-4" />
               </Link>

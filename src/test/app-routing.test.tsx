@@ -18,6 +18,9 @@ describe("App routing", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
 
     expect(router.matchRoutes("/modules").at(-1)?.routeId).toBe("/modules/");
+    expect(router.matchRoutes("/modules/mathematical-foundations/functions").at(-1)?.routeId).toBe(
+      "/modules/mathematical-foundations/functions",
+    );
     for (const mod of MODULES) {
       const matches = router.matchRoutes(`/modules/${mod.slug}`);
       expect(matches.at(-1)?.routeId).toBe("/modules/$moduleId");

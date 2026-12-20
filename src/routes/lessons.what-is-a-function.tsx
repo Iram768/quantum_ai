@@ -1,15 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { PlaceholderPage } from "@/components/site/PlaceholderPage";
+import { LessonTemplate } from "@/components/lesson/LessonTemplate";
+import { FUNCTIONS_LESSON } from "@/data/lessons/functions-lesson";
 
 export const Route = createFileRoute("/lessons/what-is-a-function")({
   head: () => ({
     meta: [
-      { title: "What Is a Function? — Quantum Chemistry Notes" },
-      { name: "description", content: "Functions describe relationships between quantities. They are among the most important mathematical tools used to represent physical systems." },
-      { property: "og:title", content: "What Is a Function? — Quantum Chemistry Notes" },
-      { property: "og:description", content: "Functions describe relationships between quantities. They are among the most important mathematical tools used to represent physical systems." },
-      { property: "og:type", content: "website" },
+      { title: `${FUNCTIONS_LESSON.title} — Quantum Chemistry Notes` },
+      { name: "description", content: FUNCTIONS_LESSON.introParagraphs[0] ?? "" },
+      { property: "og:title", content: `${FUNCTIONS_LESSON.title} — Quantum Chemistry Notes` },
+      { property: "og:description", content: FUNCTIONS_LESSON.introParagraphs[0] ?? "" },
+      { property: "og:type", content: "article" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
@@ -17,5 +18,5 @@ export const Route = createFileRoute("/lessons/what-is-a-function")({
 });
 
 function LessonPage() {
-  return <PlaceholderPage eyebrow="Module 01 · Lesson 01" title="What Is a Function?" description="Functions describe relationships between quantities. They are among the most important mathematical tools used to represent physical systems." />;
+  return <LessonTemplate lesson={FUNCTIONS_LESSON} />;
 }

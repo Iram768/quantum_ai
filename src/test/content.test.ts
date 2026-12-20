@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { getModuleDetail } from "@/data/module-details";
+import { FUNCTIONS_LESSON } from "@/data/lessons/functions-lesson";
 import { getModule, MODULES, TOTAL_LESSONS } from "@/data/modules";
 import {
   sineWave,
@@ -51,6 +52,20 @@ describe("module 1 detail data", () => {
     expect(detail?.objectives).toHaveLength(8);
     expect(detail?.lessons).toHaveLength(10);
     expect(detail?.lessons.map((l) => l.title)).toEqual(mod1?.lessonTitles);
+  });
+});
+
+describe("lesson 1 content data", () => {
+  it("contains complete structured sections, worked examples, misconceptions, and 5 quiz questions", () => {
+    expect(FUNCTIONS_LESSON.objectives).toHaveLength(7);
+    expect(FUNCTIONS_LESSON.sections).toHaveLength(7);
+    expect(FUNCTIONS_LESSON.workedExamples).toHaveLength(3);
+    expect(FUNCTIONS_LESSON.misconceptions).toHaveLength(5);
+    expect(FUNCTIONS_LESSON.quiz).toHaveLength(5);
+    expect(FUNCTIONS_LESSON.takeaways).toHaveLength(8);
+    expect(FUNCTIONS_LESSON.furtherLearning).toHaveLength(4);
+    expect(FUNCTIONS_LESSON.references).toHaveLength(3);
+    expect(FUNCTIONS_LESSON.quiz.map((q) => q.correctKey)).toEqual(["A", "C", "B", "C", "A"]);
   });
 });
 

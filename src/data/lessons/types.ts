@@ -1,0 +1,106 @@
+export type LessonTocItem = {
+  id: string;
+  label: string;
+};
+
+export type LessonNotationItem = {
+  symbol: string;
+  meaning: string;
+};
+
+export type LessonWorkedStep = {
+  tex?: string;
+  text: string;
+};
+
+export type LessonWorkedExample = {
+  number: string;
+  title: string;
+  prompt: string;
+  equation: string;
+  steps: LessonWorkedStep[];
+  answer: string;
+};
+
+export type LessonMisconception = {
+  title: string;
+  explanation: string;
+};
+
+export type LessonQuizQuestion = {
+  id: string;
+  question: string;
+  options: { key: "A" | "B" | "C" | "D"; text: string }[];
+  correctKey: "A" | "B" | "C" | "D";
+  explanation: string;
+};
+
+export type LessonFurtherItem = {
+  moduleLabel: string;
+  title: string;
+  description: string;
+  href?: string;
+};
+
+export type LessonReference = {
+  title: string;
+  source: string;
+  description: string;
+  url: string;
+};
+
+export type LessonContentBlock =
+  | { kind: "paragraph"; text: string }
+  | { kind: "equation"; tex: string; caption?: string }
+  | { kind: "quote"; text: string }
+  | { kind: "list"; ordered?: boolean; items: string[] }
+  | { kind: "notation"; items: LessonNotationItem[] }
+  | {
+      kind: "flow-diagram";
+      label?: string;
+      inputs: { input: string; output: string }[];
+      rule: string;
+    }
+  | {
+      kind: "interactive";
+      widget: "dependent-variable" | "function-machine" | "live-graph" | "domain-range";
+    }
+  | { kind: "subheading"; text: string };
+
+export type LessonSection = {
+  id: string;
+  number: string;
+  title: string;
+  blocks: LessonContentBlock[];
+};
+
+export type LessonNavTarget = {
+  label: string;
+  title: string;
+  to?: string;
+  params?: Record<string, string>;
+  upcoming?: boolean;
+};
+
+export type LessonData = {
+  id: string;
+  eyebrow: string;
+  title: string;
+  introParagraphs: string[];
+  readingTime: string;
+  level: string;
+  moduleTitle: string;
+  moduleSlug: string;
+  lessonListHref: string;
+  lessonListLabel: string;
+  objectives: string[];
+  sections: LessonSection[];
+  workedExamples: LessonWorkedExample[];
+  misconceptions: LessonMisconception[];
+  quiz: LessonQuizQuestion[];
+  takeaways: string[];
+  furtherLearning: LessonFurtherItem[];
+  references: LessonReference[];
+  previous: LessonNavTarget;
+  next?: LessonNavTarget;
+};

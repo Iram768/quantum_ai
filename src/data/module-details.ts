@@ -71,7 +71,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Learn how functions connect input and output values and how mathematical relationships can be represented using equations and graphs.",
         topic: "Mathematical Foundations",
-        href: "/lessons/what-is-a-function",
+        href: "/modules/mathematical-foundations/functions",
       },
       {
         number: "02",

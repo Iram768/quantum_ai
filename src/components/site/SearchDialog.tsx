@@ -28,7 +28,7 @@ export function SearchDialog({
   };
   const openLesson = () => {
     onOpenChange(false);
-    void navigate({ to: "/lessons/what-is-a-function" });
+    void navigate({ to: "/modules/mathematical-foundations/functions" });
   };
 
   return (
