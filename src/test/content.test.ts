@@ -44,14 +44,22 @@ describe("learning roadmap", () => {
   });
 });
 
-describe("module 1 detail data", () => {
-  it("contains all 10 ordered lessons and 8 learning objectives", () => {
-    const detail = getModuleDetail("mathematical-foundations");
-    const mod1 = getModule("mathematical-foundations");
-    expect(detail).toBeDefined();
-    expect(detail?.objectives).toHaveLength(8);
-    expect(detail?.lessons).toHaveLength(10);
-    expect(detail?.lessons.map((l) => l.title)).toEqual(mod1?.lessonTitles);
+describe("module detail data (all 8 modules)", () => {
+  it("contains all 8 modules with exact ordered lesson titles and unique planned routes", () => {
+    const allPlannedRoutes: string[] = [];
+    for (const mod of MODULES) {
+      const detail = getModuleDetail(mod.slug);
+      expect(detail).toBeDefined();
+      expect(detail?.lessonCount).toBe(mod.lessons);
+      expect(detail?.lessons).toHaveLength(mod.lessons);
+      expect(detail?.lessons.map((l) => l.title)).toEqual(mod.lessonTitles);
+      for (const lesson of detail?.lessons ?? []) {
+        expect(lesson.plannedRoute).toBeTruthy();
+        if (lesson.plannedRoute) allPlannedRoutes.push(lesson.plannedRoute);
+      }
+    }
+    expect(allPlannedRoutes).toHaveLength(109);
+    expect(new Set(allPlannedRoutes).size).toBe(109);
   });
 });
 

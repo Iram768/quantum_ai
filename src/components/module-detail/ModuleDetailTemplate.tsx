@@ -8,6 +8,7 @@ import type { ModuleDetail } from "@/data/module-details";
 import type { StudyModule } from "@/data/modules";
 
 import { ModuleVisualLab } from "./ModuleVisualLab";
+import { ModuleVisualTopics } from "./ModuleVisualTopics";
 
 type Props = {
   detail: ModuleDetail;
@@ -72,10 +73,21 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
                     <ArrowRight className="size-4" />
                   </a>
                 </Button>
-                {detail.visualLab && (
+                {detail.visualLab ? (
                   <Button asChild size="lg" variant="outline" className="h-11 bg-card px-6 text-sm">
                     <a href="#visual-lab">Interactive Explorers</a>
                   </Button>
+                ) : (
+                  detail.visualTopics && (
+                    <Button
+                      asChild
+                      size="lg"
+                      variant="outline"
+                      className="h-11 bg-card px-6 text-sm"
+                    >
+                      <a href="#visual-learning">Visual Learning</a>
+                    </Button>
+                  )
                 )}
               </div>
             </div>
@@ -110,7 +122,13 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
           concepts used across quantum chemistry.
         </SectionHeading>
 
-        <ol className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <ol
+          className={
+            detail.objectives.length === 6 || detail.objectives.length === 9
+              ? "mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+              : "mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+          }
+        >
           {detail.objectives.map((objective, idx) => (
             <li key={objective} className="paper flex flex-col p-6">
               <span className="font-mono text-[0.68rem] tracking-[0.16em] text-primary">
@@ -136,7 +154,10 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
 
         <ol className="mt-12 grid gap-5 md:grid-cols-2">
           {detail.lessons.map((lesson) => (
-            <li key={lesson.number} className="paper paper-hover group flex flex-col p-6 sm:p-7">
+            <li
+              key={lesson.number}
+              className="paper paper-hover group flex min-w-0 flex-col p-6 sm:p-7"
+            >
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <span className="font-mono text-[0.7rem] font-medium uppercase tracking-[0.18em] text-primary">
                   Lesson {lesson.number}
@@ -165,9 +186,19 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
                     </Link>
                   </Button>
                 ) : (
-                  <span className="inline-flex h-10 items-center gap-2 rounded-md border border-dashed bg-surface/80 px-4 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-muted-foreground">
-                    Lesson page in preparation
-                  </span>
+                  <div className="flex min-w-0 flex-wrap items-center justify-between gap-2">
+                    <span className="inline-flex h-9 shrink-0 items-center gap-2 rounded-md border border-dashed bg-surface/80 px-3.5 font-mono text-[0.68rem] uppercase tracking-[0.14em] text-muted-foreground">
+                      Coming Soon
+                    </span>
+                    {lesson.plannedRoute && (
+                      <span
+                        title={lesson.plannedRoute}
+                        className="min-w-0 max-w-full truncate font-mono text-[0.64rem] text-muted-foreground/75"
+                      >
+                        {lesson.plannedRoute}
+                      </span>
+                    )}
+                  </div>
                 )}
               </div>
             </li>
@@ -176,14 +207,18 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
       </Section>
 
       {/* 4. Interactive Visual Learning Section */}
-      {detail.visualLab === "foundations" && <ModuleVisualLab />}
+      {detail.visualLab === "foundations" ? (
+        <ModuleVisualLab />
+      ) : (
+        detail.visualTopics && <ModuleVisualTopics module={module} topics={detail.visualTopics} />
+      )}
 
-      {/* 5. Important Mathematical Learning Note + Module Navigation */}
+      {/* 5. Important Mathematical Learning Note / Module Connection + Module Navigation */}
       <Section>
         <div className="paper border-l-4 border-l-aqua bg-surface/60 p-7 sm:p-9">
           <div className="flex items-center gap-2 font-mono text-[0.68rem] uppercase tracking-[0.18em] text-primary">
             <Info className="size-4 text-aqua" aria-hidden="true" />
-            Helpful Reminder
+            {detail.learningNoteEyebrow ?? "Helpful Reminder"}
           </div>
           <h2 className="mt-3 text-2xl sm:text-3xl">{detail.learningNoteTitle}</h2>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-[1.05rem]">
