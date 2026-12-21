@@ -27,8 +27,8 @@ export function KnowledgeCheck({ questions }: { questions: LessonQuizQuestion[] 
       </p>
       <h2 className="mt-2.5 text-3xl leading-tight sm:text-4xl">Knowledge Check</h2>
       <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-        Test your understanding with five quick questions. Select an answer to receive immediate
-        feedback and an explanation.
+        Test your understanding with {questions.length} quick questions. Select an answer to receive
+        immediate feedback and an explanation.
       </p>
 
       <div className="mt-8 space-y-6">

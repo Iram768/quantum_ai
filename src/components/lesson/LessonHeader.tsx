@@ -1,13 +1,17 @@
 import { Link } from "@tanstack/react-router";
-import { BookOpen, Clock, GraduationCap } from "lucide-react";
+import { BookOpen, Clock, Compass, GraduationCap } from "lucide-react";
 
 import { Eyebrow } from "@/components/site/Section";
 import type { LessonData } from "@/data/lessons/types";
 
 export function LessonHeader({ lesson }: { lesson: LessonData }) {
+  const [modNum = "01", lessonNum = "01"] = lesson.id.split("-");
   const meta = [
     { icon: Clock, label: "Reading time", value: lesson.readingTime },
     { icon: GraduationCap, label: "Level", value: lesson.level },
+    ...(lesson.prerequisite
+      ? [{ icon: Compass, label: "Prerequisite", value: lesson.prerequisite }]
+      : []),
     { icon: BookOpen, label: "Module", value: lesson.moduleTitle },
   ];
 
@@ -35,10 +39,10 @@ export function LessonHeader({ lesson }: { lesson: LessonData }) {
             params={{ moduleId: lesson.moduleSlug }}
             className="transition-colors hover:text-primary"
           >
-            Module 01
+            Module {modNum}
           </Link>
           <span aria-hidden="true">/</span>
-          <span className="text-foreground">Lesson 01</span>
+          <span className="text-foreground">Lesson {lessonNum}</span>
         </nav>
 
         <div className="mt-7 max-w-3xl">
@@ -53,7 +57,13 @@ export function LessonHeader({ lesson }: { lesson: LessonData }) {
           </div>
         </div>
 
-        <dl className="mt-10 grid gap-3 border-t pt-6 sm:grid-cols-3 sm:gap-4">
+        <dl
+          className={
+            meta.length === 4
+              ? "mt-10 grid gap-3 border-t pt-6 sm:grid-cols-2 lg:grid-cols-4 sm:gap-4"
+              : "mt-10 grid gap-3 border-t pt-6 sm:grid-cols-3 sm:gap-4"
+          }
+        >
           {meta.map(({ icon: Icon, label, value }) => (
             <div key={label} className="paper flex items-center gap-3 px-4 py-3.5">
               <span className="flex size-9 shrink-0 items-center justify-center rounded-md bg-surface text-primary">

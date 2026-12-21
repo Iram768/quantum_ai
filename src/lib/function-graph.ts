@@ -8,6 +8,20 @@ export function squareDerivative(x: number): number {
   return 2 * x;
 }
 
+/** Definite integral of f(x) = x² from a to b: ∫_a^b x² dx = (b³ - a³) / 3. */
+export function definiteIntegralSquare(a: number, b: number): number {
+  return (b * b * b - a * a * a) / 3;
+}
+
+/** Cubic function f(x) = x³ and its derivative f'(x) = 3x². */
+export function cubic(x: number): number {
+  return x * x * x;
+}
+
+export function cubicDerivative(x: number): number {
+  return 3 * x * x;
+}
+
 /** Magnitude of a 2D vector v = (x, y): |v| = √(x² + y²). */
 export function vectorMagnitude(x: number, y: number): number {
   return Math.hypot(x, y);

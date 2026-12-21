@@ -63,7 +63,16 @@ export type LessonContentBlock =
     }
   | {
       kind: "interactive";
-      widget: "dependent-variable" | "function-machine" | "live-graph" | "domain-range";
+      widget:
+        | "dependent-variable"
+        | "function-machine"
+        | "live-graph"
+        | "domain-range"
+        | "secant-tangent"
+        | "calc-derivative"
+        | "compare-derivatives"
+        | "area-under-curve"
+        | "kinematics";
     }
   | { kind: "subheading"; text: string };
 
@@ -89,6 +98,7 @@ export type LessonData = {
   introParagraphs: string[];
   readingTime: string;
   level: string;
+  prerequisite?: string;
   moduleTitle: string;
   moduleSlug: string;
   lessonListHref: string;
