@@ -133,7 +133,7 @@ export function KnowledgeCheck({ questions }: { questions: LessonQuizQuestion[] 
           <p className="mt-1 text-sm text-muted-foreground">
             {allAnswered
               ? correctCount === questions.length
-                ? "Excellent work! You have a solid grasp of mathematical functions."
+                ? "Excellent work! You have a solid grasp of this lesson."
                 : correctCount >= 3
                   ? "Good progress! Review the explanations above for any questions you missed."
                   : "Take a moment to revisit the lesson sections and try again."

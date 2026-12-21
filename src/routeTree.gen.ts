@@ -16,6 +16,7 @@ import { Route as VisualNotebookRouteImport } from './routes/visual-notebook'
 import { Route as LessonsWhatIsAFunctionRouteImport } from './routes/lessons.what-is-a-function'
 import { Route as ModulesIndexRouteImport } from './routes/modules.index'
 import { Route as ModulesModuleIdRouteImport } from './routes/modules.$moduleId'
+import { Route as ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport } from './routes/modules.mathematical-foundations.differentiation-integration'
 import { Route as ModulesMathematicalFoundationsFunctionsRouteImport } from './routes/modules.mathematical-foundations.functions'
 
 const IndexRoute = IndexRouteImport.update({
@@ -53,6 +54,12 @@ const ModulesModuleIdRoute = ModulesModuleIdRouteImport.update({
   path: '/modules/$moduleId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ModulesMathematicalFoundationsDifferentiationIntegrationRoute =
+  ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport.update({
+    id: '/modules/mathematical-foundations/differentiation-integration',
+    path: '/modules/mathematical-foundations/differentiation-integration',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ModulesMathematicalFoundationsFunctionsRoute =
   ModulesMathematicalFoundationsFunctionsRouteImport.update({
     id: '/modules/mathematical-foundations/functions',
@@ -68,6 +75,7 @@ export interface FileRoutesByFullPath {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
   '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 export interface FileRoutesByTo {
@@ -78,6 +86,7 @@ export interface FileRoutesByTo {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
   '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 export interface FileRoutesById {
@@ -89,6 +98,7 @@ export interface FileRoutesById {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
   '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 export interface FileRouteTypes {
@@ -101,6 +111,7 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/mathematical-foundations/differentiation-integration'
     | '/modules/mathematical-foundations/functions'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -111,6 +122,7 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules'
+    | '/modules/mathematical-foundations/differentiation-integration'
     | '/modules/mathematical-foundations/functions'
   id:
     | '__root__'
@@ -121,6 +133,7 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/mathematical-foundations/differentiation-integration'
     | '/modules/mathematical-foundations/functions'
   fileRoutesById: FileRoutesById
 }
@@ -132,6 +145,7 @@ export interface RootRouteChildren {
   LessonsWhatIsAFunctionRoute: typeof LessonsWhatIsAFunctionRoute
   ModulesModuleIdRoute: typeof ModulesModuleIdRoute
   ModulesIndexRoute: typeof ModulesIndexRoute
+  ModulesMathematicalFoundationsDifferentiationIntegrationRoute: typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
   ModulesMathematicalFoundationsFunctionsRoute: typeof ModulesMathematicalFoundationsFunctionsRoute
 }
 
@@ -186,6 +200,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModulesModuleIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/modules/mathematical-foundations/differentiation-integration': {
+      id: '/modules/mathematical-foundations/differentiation-integration'
+      path: '/modules/mathematical-foundations/differentiation-integration'
+      fullPath: '/modules/mathematical-foundations/differentiation-integration'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/modules/mathematical-foundations/functions': {
       id: '/modules/mathematical-foundations/functions'
       path: '/modules/mathematical-foundations/functions'
@@ -204,6 +225,8 @@ const rootRouteChildren: RootRouteChildren = {
   LessonsWhatIsAFunctionRoute: LessonsWhatIsAFunctionRoute,
   ModulesModuleIdRoute: ModulesModuleIdRoute,
   ModulesIndexRoute: ModulesIndexRoute,
+  ModulesMathematicalFoundationsDifferentiationIntegrationRoute:
+    ModulesMathematicalFoundationsDifferentiationIntegrationRoute,
   ModulesMathematicalFoundationsFunctionsRoute:
     ModulesMathematicalFoundationsFunctionsRoute,
 }

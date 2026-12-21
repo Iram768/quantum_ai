@@ -1,9 +1,13 @@
 import { describe, expect, it } from "vitest";
 
-import { getModuleDetail } from "@/data/module-details";
+import { DIFFERENTIATION_INTEGRATION_LESSON } from "@/data/lessons/differentiation-integration-lesson";
 import { FUNCTIONS_LESSON } from "@/data/lessons/functions-lesson";
+import { getModuleDetail } from "@/data/module-details";
 import { getModule, MODULES, TOTAL_LESSONS } from "@/data/modules";
 import {
+  cubic,
+  cubicDerivative,
+  definiteIntegralSquare,
   sineWave,
   square,
   squareDerivative,
@@ -77,8 +81,29 @@ describe("lesson 1 content data", () => {
   });
 });
 
+describe("lesson 2 content data", () => {
+  it("contains complete structured sections, worked examples, misconceptions, and 6 quiz questions", () => {
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.objectives).toHaveLength(8);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.sections).toHaveLength(9);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.workedExamples).toHaveLength(4);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.misconceptions).toHaveLength(6);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.quiz).toHaveLength(6);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.takeaways).toHaveLength(7);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.furtherLearning).toHaveLength(4);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.references).toHaveLength(4);
+    expect(DIFFERENTIATION_INTEGRATION_LESSON.quiz.map((q) => q.correctKey)).toEqual([
+      "B",
+      "C",
+      "A",
+      "B",
+      "B",
+      "B",
+    ]);
+  });
+});
+
 describe("interactive math helpers", () => {
-  it("computes f(x) = x² and f'(x) = 2x accurately", () => {
+  it("computes f(x) = x², f'(x) = 2x, f(x) = x³, f'(x) = 3x², and ∫_a^b x² dx accurately", () => {
     expect(square(1.5)).toBe(2.25);
     expect(square(-3)).toBe(9);
     expect(square(0)).toBe(0);
@@ -86,6 +111,12 @@ describe("interactive math helpers", () => {
     expect(squareDerivative(1.5)).toBe(3);
     expect(squareDerivative(-4)).toBe(-8);
     expect(squareDerivative(0)).toBe(0);
+
+    expect(cubic(2)).toBe(8);
+    expect(cubicDerivative(2)).toBe(12);
+    expect(definiteIntegralSquare(0, 3)).toBeCloseTo(9, 10);
+    expect(definiteIntegralSquare(0, 2)).toBeCloseTo(8 / 3, 10);
+    expect(definiteIntegralSquare(2, 0)).toBeCloseTo(-8 / 3, 10);
   });
 
   it("computes 2D vector magnitude and angle accurately", () => {

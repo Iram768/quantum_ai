@@ -90,7 +90,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Understand how differentiation describes change and how integration describes accumulation.",
         topic: "Calculus",
-        plannedRoute: "/modules/mathematical-foundations/differentiation-and-integration",
+        plannedRoute: "/modules/mathematical-foundations/differentiation-integration",
+        href: "/modules/mathematical-foundations/differentiation-integration",
       },
       {
         number: "03",

@@ -21,6 +21,10 @@ describe("App routing", () => {
     expect(router.matchRoutes("/modules/mathematical-foundations/functions").at(-1)?.routeId).toBe(
       "/modules/mathematical-foundations/functions",
     );
+    expect(
+      router.matchRoutes("/modules/mathematical-foundations/differentiation-integration").at(-1)
+        ?.routeId,
+    ).toBe("/modules/mathematical-foundations/differentiation-integration");
     for (const mod of MODULES) {
       const matches = router.matchRoutes(`/modules/${mod.slug}`);
       expect(matches.at(-1)?.routeId).toBe("/modules/$moduleId");

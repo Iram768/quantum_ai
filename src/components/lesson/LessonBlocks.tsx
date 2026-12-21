@@ -5,6 +5,13 @@ import { Tex } from "@/components/site/Tex";
 import type { LessonContentBlock } from "@/data/lessons/types";
 
 import {
+  AreaUnderCurveDemo,
+  CalcDerivativeExplorer,
+  CompareDerivativesDemo,
+  KinematicsDemo,
+  SecantTangentVisual,
+} from "./CalculusDemos";
+import {
   DependentVariableDemo,
   DomainRangeExplorerDemo,
   FunctionMachineDemo,
@@ -174,6 +181,11 @@ export function LessonBlockRenderer({ block }: { block: LessonContentBlock }) {
       if (block.widget === "function-machine") return <FunctionMachineDemo />;
       if (block.widget === "live-graph") return <LiveFunctionGraphDemo />;
       if (block.widget === "domain-range") return <DomainRangeExplorerDemo />;
+      if (block.widget === "secant-tangent") return <SecantTangentVisual />;
+      if (block.widget === "calc-derivative") return <CalcDerivativeExplorer />;
+      if (block.widget === "compare-derivatives") return <CompareDerivativesDemo />;
+      if (block.widget === "area-under-curve") return <AreaUnderCurveDemo />;
+      if (block.widget === "kinematics") return <KinematicsDemo />;
       return null;
   }
 }
