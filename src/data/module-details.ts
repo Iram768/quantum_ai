@@ -38,6 +38,11 @@ export type ModuleDetail = {
   learningNoteTitle: string;
   learningNoteEyebrow?: string;
   learningNoteBody: string;
+  /** Optional "What Comes Next?" callout at the bottom of the module overview. */
+  nextModuleCallout?: {
+    title: string;
+    body: string;
+  };
   /** Flag to show the Module 1 interactive mathematics lab. */
   visualLab?: "foundations";
   /** Visual learning topics shown alongside the featured figure for Modules 2–8. */
@@ -100,6 +105,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Learn how to study changes in functions that depend on more than one variable.",
         topic: "Multivariable Calculus",
         plannedRoute: "/modules/mathematical-foundations/partial-derivatives",
+        href: "/modules/mathematical-foundations/partial-derivatives",
       },
       {
         number: "04",
@@ -107,7 +113,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Explore quantities with magnitude and direction and understand their importance in describing physical systems.",
         topic: "Linear Algebra",
-        plannedRoute: "/modules/mathematical-foundations/vectors-and-scalars",
+        plannedRoute: "/modules/mathematical-foundations/vectors-scalars",
+        href: "/modules/mathematical-foundations/vectors-scalars",
       },
       {
         number: "05",
@@ -115,7 +122,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Learn how matrices organize mathematical information and how basic matrix operations work.",
         topic: "Linear Algebra",
-        plannedRoute: "/modules/mathematical-foundations/matrices-and-operations",
+        plannedRoute: "/modules/mathematical-foundations/matrices",
+        href: "/modules/mathematical-foundations/matrices",
       },
       {
         number: "06",
@@ -123,7 +131,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Understand the mathematical relationship between matrices, eigenvalues, and eigenvectors.",
         topic: "Linear Algebra",
-        plannedRoute: "/modules/mathematical-foundations/eigenvalues-and-eigenvectors",
+        plannedRoute: "/modules/mathematical-foundations/eigenvalues-eigenvectors",
+        href: "/modules/mathematical-foundations/eigenvalues-eigenvectors",
       },
       {
         number: "07",
@@ -131,7 +140,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Explore probability, probability density, and how distributions describe uncertain outcomes.",
         topic: "Probability",
-        plannedRoute: "/modules/mathematical-foundations/probability-distributions",
+        plannedRoute: "/modules/mathematical-foundations/probability",
+        href: "/modules/mathematical-foundations/probability",
       },
       {
         number: "08",
@@ -140,6 +150,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Understand equations involving derivatives and how they describe changing physical systems.",
         topic: "Differential Equations",
         plannedRoute: "/modules/mathematical-foundations/differential-equations",
+        href: "/modules/mathematical-foundations/differential-equations",
       },
       {
         number: "09",
@@ -147,7 +158,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Learn the basic ideas of motion, forces, kinetic energy, and potential energy.",
         topic: "Classical Physics",
-        plannedRoute: "/modules/mathematical-foundations/classical-mechanics-and-energy",
+        plannedRoute: "/modules/mathematical-foundations/classical-mechanics-energy",
+        href: "/modules/mathematical-foundations/classical-mechanics-energy",
       },
       {
         number: "10",
@@ -155,12 +167,17 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Understand wave behaviour and the properties that describe oscillations and wave motion.",
         topic: "Wave Physics",
-        plannedRoute: "/modules/mathematical-foundations/waves-and-oscillations",
+        plannedRoute: "/modules/mathematical-foundations/waves-frequency-wavelength-amplitude",
+        href: "/modules/mathematical-foundations/waves-frequency-wavelength-amplitude",
       },
     ],
     learningNoteTitle: "A Note Before You Begin",
     learningNoteBody:
       "You do not need to master every mathematical topic before moving forward. The goal is to understand the basic ideas and become comfortable using them. Some concepts will become clearer when you encounter them again in quantum mechanics.",
+    nextModuleCallout: {
+      title: "What Comes Next?",
+      body: "You have now developed the mathematical and physical foundations needed to explore quantum mechanics. In the next module, you will discover how matter and energy behave at the atomic scale and begin studying the Schrödinger equation.",
+    },
     visualLab: "foundations",
   },
 

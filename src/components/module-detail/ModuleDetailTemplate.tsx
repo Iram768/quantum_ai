@@ -226,6 +226,26 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
           </p>
         </div>
 
+        {detail.nextModuleCallout && next && (
+          <div className="paper mt-8 flex flex-col justify-between gap-6 border-primary/25 bg-card p-7 sm:p-9 lg:flex-row lg:items-center">
+            <div className="max-w-2xl">
+              <p className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-primary">
+                Next Step
+              </p>
+              <h2 className="mt-2.5 text-2xl sm:text-3xl">{detail.nextModuleCallout.title}</h2>
+              <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+                {detail.nextModuleCallout.body}
+              </p>
+            </div>
+            <Button asChild size="lg" className="h-11 shrink-0 px-6 text-sm">
+              <Link to="/modules/$moduleId" params={{ moduleId: next.slug }}>
+                Continue to Module {next.number}
+                <ArrowRight className="size-4" />
+              </Link>
+            </Button>
+          </div>
+        )}
+
         <nav
           aria-label="Module navigation"
           className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t pt-8 text-sm"

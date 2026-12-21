@@ -16,8 +16,16 @@ import { Route as VisualNotebookRouteImport } from './routes/visual-notebook'
 import { Route as LessonsWhatIsAFunctionRouteImport } from './routes/lessons.what-is-a-function'
 import { Route as ModulesIndexRouteImport } from './routes/modules.index'
 import { Route as ModulesModuleIdRouteImport } from './routes/modules.$moduleId'
+import { Route as ModulesMathematicalFoundationsClassicalMechanicsEnergyRouteImport } from './routes/modules.mathematical-foundations.classical-mechanics-energy'
+import { Route as ModulesMathematicalFoundationsDifferentialEquationsRouteImport } from './routes/modules.mathematical-foundations.differential-equations'
 import { Route as ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport } from './routes/modules.mathematical-foundations.differentiation-integration'
+import { Route as ModulesMathematicalFoundationsEigenvaluesEigenvectorsRouteImport } from './routes/modules.mathematical-foundations.eigenvalues-eigenvectors'
 import { Route as ModulesMathematicalFoundationsFunctionsRouteImport } from './routes/modules.mathematical-foundations.functions'
+import { Route as ModulesMathematicalFoundationsMatricesRouteImport } from './routes/modules.mathematical-foundations.matrices'
+import { Route as ModulesMathematicalFoundationsPartialDerivativesRouteImport } from './routes/modules.mathematical-foundations.partial-derivatives'
+import { Route as ModulesMathematicalFoundationsProbabilityRouteImport } from './routes/modules.mathematical-foundations.probability'
+import { Route as ModulesMathematicalFoundationsVectorsScalarsRouteImport } from './routes/modules.mathematical-foundations.vectors-scalars'
+import { Route as ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport } from './routes/modules.mathematical-foundations.waves-frequency-wavelength-amplitude'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -54,10 +62,28 @@ const ModulesModuleIdRoute = ModulesModuleIdRouteImport.update({
   path: '/modules/$moduleId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute =
+  ModulesMathematicalFoundationsClassicalMechanicsEnergyRouteImport.update({
+    id: '/modules/mathematical-foundations/classical-mechanics-energy',
+    path: '/modules/mathematical-foundations/classical-mechanics-energy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMathematicalFoundationsDifferentialEquationsRoute =
+  ModulesMathematicalFoundationsDifferentialEquationsRouteImport.update({
+    id: '/modules/mathematical-foundations/differential-equations',
+    path: '/modules/mathematical-foundations/differential-equations',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ModulesMathematicalFoundationsDifferentiationIntegrationRoute =
   ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport.update({
     id: '/modules/mathematical-foundations/differentiation-integration',
     path: '/modules/mathematical-foundations/differentiation-integration',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute =
+  ModulesMathematicalFoundationsEigenvaluesEigenvectorsRouteImport.update({
+    id: '/modules/mathematical-foundations/eigenvalues-eigenvectors',
+    path: '/modules/mathematical-foundations/eigenvalues-eigenvectors',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ModulesMathematicalFoundationsFunctionsRoute =
@@ -66,6 +92,38 @@ const ModulesMathematicalFoundationsFunctionsRoute =
     path: '/modules/mathematical-foundations/functions',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ModulesMathematicalFoundationsMatricesRoute =
+  ModulesMathematicalFoundationsMatricesRouteImport.update({
+    id: '/modules/mathematical-foundations/matrices',
+    path: '/modules/mathematical-foundations/matrices',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMathematicalFoundationsPartialDerivativesRoute =
+  ModulesMathematicalFoundationsPartialDerivativesRouteImport.update({
+    id: '/modules/mathematical-foundations/partial-derivatives',
+    path: '/modules/mathematical-foundations/partial-derivatives',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMathematicalFoundationsProbabilityRoute =
+  ModulesMathematicalFoundationsProbabilityRouteImport.update({
+    id: '/modules/mathematical-foundations/probability',
+    path: '/modules/mathematical-foundations/probability',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMathematicalFoundationsVectorsScalarsRoute =
+  ModulesMathematicalFoundationsVectorsScalarsRouteImport.update({
+    id: '/modules/mathematical-foundations/vectors-scalars',
+    path: '/modules/mathematical-foundations/vectors-scalars',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute =
+  ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport.update(
+    {
+      id: '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude',
+      path: '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -75,8 +133,16 @@ export interface FileRoutesByFullPath {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/classical-mechanics-energy': typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
+  '/modules/mathematical-foundations/differential-equations': typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
+  '/modules/mathematical-foundations/eigenvalues-eigenvectors': typeof ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute
   '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
+  '/modules/mathematical-foundations/matrices': typeof ModulesMathematicalFoundationsMatricesRoute
+  '/modules/mathematical-foundations/partial-derivatives': typeof ModulesMathematicalFoundationsPartialDerivativesRoute
+  '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
+  '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
+  '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -86,8 +152,16 @@ export interface FileRoutesByTo {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/classical-mechanics-energy': typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
+  '/modules/mathematical-foundations/differential-equations': typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
+  '/modules/mathematical-foundations/eigenvalues-eigenvectors': typeof ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute
   '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
+  '/modules/mathematical-foundations/matrices': typeof ModulesMathematicalFoundationsMatricesRoute
+  '/modules/mathematical-foundations/partial-derivatives': typeof ModulesMathematicalFoundationsPartialDerivativesRoute
+  '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
+  '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
+  '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -98,8 +172,16 @@ export interface FileRoutesById {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/mathematical-foundations/classical-mechanics-energy': typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
+  '/modules/mathematical-foundations/differential-equations': typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
+  '/modules/mathematical-foundations/eigenvalues-eigenvectors': typeof ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute
   '/modules/mathematical-foundations/functions': typeof ModulesMathematicalFoundationsFunctionsRoute
+  '/modules/mathematical-foundations/matrices': typeof ModulesMathematicalFoundationsMatricesRoute
+  '/modules/mathematical-foundations/partial-derivatives': typeof ModulesMathematicalFoundationsPartialDerivativesRoute
+  '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
+  '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
+  '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -111,8 +193,16 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/mathematical-foundations/classical-mechanics-energy'
+    | '/modules/mathematical-foundations/differential-equations'
     | '/modules/mathematical-foundations/differentiation-integration'
+    | '/modules/mathematical-foundations/eigenvalues-eigenvectors'
     | '/modules/mathematical-foundations/functions'
+    | '/modules/mathematical-foundations/matrices'
+    | '/modules/mathematical-foundations/partial-derivatives'
+    | '/modules/mathematical-foundations/probability'
+    | '/modules/mathematical-foundations/vectors-scalars'
+    | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -122,8 +212,16 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules'
+    | '/modules/mathematical-foundations/classical-mechanics-energy'
+    | '/modules/mathematical-foundations/differential-equations'
     | '/modules/mathematical-foundations/differentiation-integration'
+    | '/modules/mathematical-foundations/eigenvalues-eigenvectors'
     | '/modules/mathematical-foundations/functions'
+    | '/modules/mathematical-foundations/matrices'
+    | '/modules/mathematical-foundations/partial-derivatives'
+    | '/modules/mathematical-foundations/probability'
+    | '/modules/mathematical-foundations/vectors-scalars'
+    | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
   id:
     | '__root__'
     | '/'
@@ -133,8 +231,16 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/mathematical-foundations/classical-mechanics-energy'
+    | '/modules/mathematical-foundations/differential-equations'
     | '/modules/mathematical-foundations/differentiation-integration'
+    | '/modules/mathematical-foundations/eigenvalues-eigenvectors'
     | '/modules/mathematical-foundations/functions'
+    | '/modules/mathematical-foundations/matrices'
+    | '/modules/mathematical-foundations/partial-derivatives'
+    | '/modules/mathematical-foundations/probability'
+    | '/modules/mathematical-foundations/vectors-scalars'
+    | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -145,8 +251,16 @@ export interface RootRouteChildren {
   LessonsWhatIsAFunctionRoute: typeof LessonsWhatIsAFunctionRoute
   ModulesModuleIdRoute: typeof ModulesModuleIdRoute
   ModulesIndexRoute: typeof ModulesIndexRoute
+  ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute: typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
+  ModulesMathematicalFoundationsDifferentialEquationsRoute: typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   ModulesMathematicalFoundationsDifferentiationIntegrationRoute: typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
+  ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute: typeof ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute
   ModulesMathematicalFoundationsFunctionsRoute: typeof ModulesMathematicalFoundationsFunctionsRoute
+  ModulesMathematicalFoundationsMatricesRoute: typeof ModulesMathematicalFoundationsMatricesRoute
+  ModulesMathematicalFoundationsPartialDerivativesRoute: typeof ModulesMathematicalFoundationsPartialDerivativesRoute
+  ModulesMathematicalFoundationsProbabilityRoute: typeof ModulesMathematicalFoundationsProbabilityRoute
+  ModulesMathematicalFoundationsVectorsScalarsRoute: typeof ModulesMathematicalFoundationsVectorsScalarsRoute
+  ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute: typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -200,6 +314,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModulesModuleIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/modules/mathematical-foundations/classical-mechanics-energy': {
+      id: '/modules/mathematical-foundations/classical-mechanics-energy'
+      path: '/modules/mathematical-foundations/classical-mechanics-energy'
+      fullPath: '/modules/mathematical-foundations/classical-mechanics-energy'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/mathematical-foundations/differential-equations': {
+      id: '/modules/mathematical-foundations/differential-equations'
+      path: '/modules/mathematical-foundations/differential-equations'
+      fullPath: '/modules/mathematical-foundations/differential-equations'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsDifferentialEquationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/modules/mathematical-foundations/differentiation-integration': {
       id: '/modules/mathematical-foundations/differentiation-integration'
       path: '/modules/mathematical-foundations/differentiation-integration'
@@ -207,11 +335,53 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/modules/mathematical-foundations/eigenvalues-eigenvectors': {
+      id: '/modules/mathematical-foundations/eigenvalues-eigenvectors'
+      path: '/modules/mathematical-foundations/eigenvalues-eigenvectors'
+      fullPath: '/modules/mathematical-foundations/eigenvalues-eigenvectors'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsEigenvaluesEigenvectorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/modules/mathematical-foundations/functions': {
       id: '/modules/mathematical-foundations/functions'
       path: '/modules/mathematical-foundations/functions'
       fullPath: '/modules/mathematical-foundations/functions'
       preLoaderRoute: typeof ModulesMathematicalFoundationsFunctionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/mathematical-foundations/matrices': {
+      id: '/modules/mathematical-foundations/matrices'
+      path: '/modules/mathematical-foundations/matrices'
+      fullPath: '/modules/mathematical-foundations/matrices'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsMatricesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/mathematical-foundations/partial-derivatives': {
+      id: '/modules/mathematical-foundations/partial-derivatives'
+      path: '/modules/mathematical-foundations/partial-derivatives'
+      fullPath: '/modules/mathematical-foundations/partial-derivatives'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsPartialDerivativesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/mathematical-foundations/probability': {
+      id: '/modules/mathematical-foundations/probability'
+      path: '/modules/mathematical-foundations/probability'
+      fullPath: '/modules/mathematical-foundations/probability'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsProbabilityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/mathematical-foundations/vectors-scalars': {
+      id: '/modules/mathematical-foundations/vectors-scalars'
+      path: '/modules/mathematical-foundations/vectors-scalars'
+      fullPath: '/modules/mathematical-foundations/vectors-scalars'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsVectorsScalarsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': {
+      id: '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+      path: '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+      fullPath: '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+      preLoaderRoute: typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -225,10 +395,26 @@ const rootRouteChildren: RootRouteChildren = {
   LessonsWhatIsAFunctionRoute: LessonsWhatIsAFunctionRoute,
   ModulesModuleIdRoute: ModulesModuleIdRoute,
   ModulesIndexRoute: ModulesIndexRoute,
+  ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute:
+    ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute,
+  ModulesMathematicalFoundationsDifferentialEquationsRoute:
+    ModulesMathematicalFoundationsDifferentialEquationsRoute,
   ModulesMathematicalFoundationsDifferentiationIntegrationRoute:
     ModulesMathematicalFoundationsDifferentiationIntegrationRoute,
+  ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute:
+    ModulesMathematicalFoundationsEigenvaluesEigenvectorsRoute,
   ModulesMathematicalFoundationsFunctionsRoute:
     ModulesMathematicalFoundationsFunctionsRoute,
+  ModulesMathematicalFoundationsMatricesRoute:
+    ModulesMathematicalFoundationsMatricesRoute,
+  ModulesMathematicalFoundationsPartialDerivativesRoute:
+    ModulesMathematicalFoundationsPartialDerivativesRoute,
+  ModulesMathematicalFoundationsProbabilityRoute:
+    ModulesMathematicalFoundationsProbabilityRoute,
+  ModulesMathematicalFoundationsVectorsScalarsRoute:
+    ModulesMathematicalFoundationsVectorsScalarsRoute,
+  ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute:
+    ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -286,7 +286,7 @@ export function LessonTemplate({ lesson }: { lesson: LessonData }) {
           </div>
 
           <div className="flex flex-wrap items-center justify-between gap-4 text-sm">
-            {lesson.previous.to ? (
+            {lesson.previous?.to ? (
               <Link
                 to={lesson.previous.to}
                 {...(lesson.previous.params ? { params: lesson.previous.params } : {})}
@@ -328,6 +328,22 @@ export function LessonTemplate({ lesson }: { lesson: LessonData }) {
                 </span>
               ))}
           </div>
+
+          {lesson.continueModule && (
+            <div className="mt-8 flex justify-center border-t pt-8">
+              <Button asChild size="lg" className="h-12 px-6 text-sm">
+                <Link
+                  to={lesson.continueModule.to}
+                  {...(lesson.continueModule.params
+                    ? { params: lesson.continueModule.params }
+                    : {})}
+                >
+                  {lesson.continueModule.title}
+                  <ArrowRight className="size-4" />
+                </Link>
+              </Button>
+            </div>
+          )}
         </nav>
       </Section>
     </main>

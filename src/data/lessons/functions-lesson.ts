@@ -410,6 +410,7 @@ export const FUNCTIONS_LESSON: LessonData = {
       title: "Differentiation and Integration",
       description:
         "See how calculus measures the rate of change and accumulated area of mathematical functions.",
+      href: "/modules/mathematical-foundations/differentiation-integration",
     },
     {
       moduleLabel: "Module 2 · Lesson 8",
@@ -452,15 +453,9 @@ export const FUNCTIONS_LESSON: LessonData = {
       url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
     },
   ],
-  previous: {
-    label: "Previous",
-    title: "Module 1 Overview",
-    to: "/modules/$moduleId",
-    params: { moduleId: "mathematical-foundations" },
-  },
   next: {
     label: "Next",
     title: "Lesson 2 — Differentiation and Integration",
-    upcoming: true,
+    to: "/modules/mathematical-foundations/differentiation-integration",
   },
 };

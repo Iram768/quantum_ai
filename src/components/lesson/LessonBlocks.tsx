@@ -17,13 +17,34 @@ import {
   FunctionMachineDemo,
   LiveFunctionGraphDemo,
 } from "./FunctionDemos";
+import { EigenTransformationExplorer, MatrixOperationsLab } from "./LinearAlgebraDemos";
+import {
+  DotProductExplorer,
+  PartialSurfaceExplorer,
+  VectorAdditionDemo,
+} from "./MultivariableVectorDemos";
+import {
+  EnergyForceLab,
+  SpringConservationDemo,
+  StandingWaveDemo,
+  WaveInterferenceDemo,
+  WavePropertiesLab,
+} from "./PhysicsWaveDemos";
+import {
+  CoinFlipSimulator,
+  ExponentialOdeDemo,
+  FirstOrderOdeExplorer,
+  HarmonicOdeDemo,
+  NormalDistributionExplorer,
+  WavefunctionProbabilityDemo,
+} from "./ProbabilityOdeDemos";
 
 /**
- * Renders plain prose with `**bold**` spans and inline LaTeX wrapped in `$...$` delimiters using KaTeX.
+ * Renders plain prose with `**bold**`, `*italic*`, and inline LaTeX wrapped in `$...$` delimiters using KaTeX.
  * Keeps data files clean and readable while supporting mathematical notation seamlessly.
  */
 export function RichText({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\$[^$]+\$)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\$[^$]+\$)/g);
   return (
     <>
       {parts.map((part, idx) => {
@@ -32,6 +53,13 @@ export function RichText({ text }: { text: string }) {
             <strong key={idx} className="font-semibold text-foreground">
               <RichText text={part.slice(2, -2)} />
             </strong>
+          );
+        }
+        if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+          return (
+            <em key={idx} className="italic">
+              <RichText text={part.slice(1, -1)} />
+            </em>
           );
         }
         if (part.startsWith("$") && part.endsWith("$") && part.length > 2) {
@@ -186,6 +214,22 @@ export function LessonBlockRenderer({ block }: { block: LessonContentBlock }) {
       if (block.widget === "compare-derivatives") return <CompareDerivativesDemo />;
       if (block.widget === "area-under-curve") return <AreaUnderCurveDemo />;
       if (block.widget === "kinematics") return <KinematicsDemo />;
+      if (block.widget === "partial-surface") return <PartialSurfaceExplorer />;
+      if (block.widget === "vector-addition") return <VectorAdditionDemo />;
+      if (block.widget === "dot-product") return <DotProductExplorer />;
+      if (block.widget === "matrix-lab") return <MatrixOperationsLab />;
+      if (block.widget === "eigen-transform") return <EigenTransformationExplorer />;
+      if (block.widget === "coin-flip") return <CoinFlipSimulator />;
+      if (block.widget === "normal-dist") return <NormalDistributionExplorer />;
+      if (block.widget === "wavefunction-prob") return <WavefunctionProbabilityDemo />;
+      if (block.widget === "first-order-ode") return <FirstOrderOdeExplorer />;
+      if (block.widget === "exp-growth-decay") return <ExponentialOdeDemo />;
+      if (block.widget === "harmonic-ode") return <HarmonicOdeDemo />;
+      if (block.widget === "energy-force-lab") return <EnergyForceLab />;
+      if (block.widget === "spring-conservation") return <SpringConservationDemo />;
+      if (block.widget === "wave-properties") return <WavePropertiesLab />;
+      if (block.widget === "standing-wave") return <StandingWaveDemo />;
+      if (block.widget === "wave-interference") return <WaveInterferenceDemo />;
       return null;
   }
 }

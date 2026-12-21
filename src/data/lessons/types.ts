@@ -72,7 +72,23 @@ export type LessonContentBlock =
         | "calc-derivative"
         | "compare-derivatives"
         | "area-under-curve"
-        | "kinematics";
+        | "kinematics"
+        | "partial-surface"
+        | "vector-addition"
+        | "dot-product"
+        | "matrix-lab"
+        | "eigen-transform"
+        | "coin-flip"
+        | "normal-dist"
+        | "wavefunction-prob"
+        | "first-order-ode"
+        | "exp-growth-decay"
+        | "harmonic-ode"
+        | "energy-force-lab"
+        | "spring-conservation"
+        | "wave-properties"
+        | "standing-wave"
+        | "wave-interference";
     }
   | { kind: "subheading"; text: string };
 
@@ -111,6 +127,11 @@ export type LessonData = {
   takeaways: string[];
   furtherLearning: LessonFurtherItem[];
   references: LessonReference[];
-  previous: LessonNavTarget;
+  previous?: LessonNavTarget;
   next?: LessonNavTarget;
+  continueModule?: {
+    title: string;
+    to: string;
+    params?: Record<string, string>;
+  };
 };

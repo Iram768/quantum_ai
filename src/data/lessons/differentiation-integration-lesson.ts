@@ -583,6 +583,7 @@ export const DIFFERENTIATION_INTEGRATION_LESSON: LessonData = {
       title: "Partial Derivatives",
       description:
         "Extend differentiation to functions of multiple variables such as 3D wavefunctions ψ(x, y, z).",
+      href: "/modules/mathematical-foundations/partial-derivatives",
     },
     {
       moduleLabel: "Module 2 · Lesson 10",
@@ -635,6 +636,6 @@ export const DIFFERENTIATION_INTEGRATION_LESSON: LessonData = {
   next: {
     label: "Next",
     title: "Lesson 3 — Partial Derivatives",
-    upcoming: true,
+    to: "/modules/mathematical-foundations/partial-derivatives",
   },
 };

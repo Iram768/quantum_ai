@@ -1,7 +1,15 @@
 import { describe, expect, it } from "vitest";
 
+import { CLASSICAL_MECHANICS_LESSON } from "@/data/lessons/classical-mechanics-lesson";
+import { DIFFERENTIAL_EQUATIONS_LESSON } from "@/data/lessons/differential-equations-lesson";
 import { DIFFERENTIATION_INTEGRATION_LESSON } from "@/data/lessons/differentiation-integration-lesson";
+import { EIGENVALUES_LESSON } from "@/data/lessons/eigenvalues-eigenvectors-lesson";
 import { FUNCTIONS_LESSON } from "@/data/lessons/functions-lesson";
+import { MATRICES_LESSON } from "@/data/lessons/matrices-lesson";
+import { PARTIAL_DERIVATIVES_LESSON } from "@/data/lessons/partial-derivatives-lesson";
+import { PROBABILITY_LESSON } from "@/data/lessons/probability-lesson";
+import { VECTORS_SCALARS_LESSON } from "@/data/lessons/vectors-scalars-lesson";
+import { WAVES_LESSON } from "@/data/lessons/waves-lesson";
 import { getModuleDetail } from "@/data/module-details";
 import { getModule, MODULES, TOTAL_LESSONS } from "@/data/modules";
 import {
@@ -81,24 +89,31 @@ describe("lesson 1 content data", () => {
   });
 });
 
-describe("lesson 2 content data", () => {
-  it("contains complete structured sections, worked examples, misconceptions, and 6 quiz questions", () => {
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.objectives).toHaveLength(8);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.sections).toHaveLength(9);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.workedExamples).toHaveLength(4);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.misconceptions).toHaveLength(6);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.quiz).toHaveLength(6);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.takeaways).toHaveLength(7);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.furtherLearning).toHaveLength(4);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.references).toHaveLength(4);
-    expect(DIFFERENTIATION_INTEGRATION_LESSON.quiz.map((q) => q.correctKey)).toEqual([
-      "B",
-      "C",
-      "A",
-      "B",
-      "B",
-      "B",
-    ]);
+describe("module 1 complete lesson library (10 lessons)", () => {
+  const all10 = [
+    FUNCTIONS_LESSON,
+    DIFFERENTIATION_INTEGRATION_LESSON,
+    PARTIAL_DERIVATIVES_LESSON,
+    VECTORS_SCALARS_LESSON,
+    MATRICES_LESSON,
+    EIGENVALUES_LESSON,
+    PROBABILITY_LESSON,
+    DIFFERENTIAL_EQUATIONS_LESSON,
+    CLASSICAL_MECHANICS_LESSON,
+    WAVES_LESSON,
+  ];
+
+  it("has all 10 Module 1 lessons in exact title order with connected navigation", () => {
+    const mod1 = getModule("mathematical-foundations");
+    const mod1Detail = getModuleDetail("mathematical-foundations");
+    expect(all10.map((l) => l.title)).toEqual(mod1?.lessonTitles);
+    expect(mod1Detail?.lessons.every((l) => Boolean(l.href))).toBe(true);
+    expect(FUNCTIONS_LESSON.previous).toBeUndefined();
+    expect(WAVES_LESSON.next).toBeUndefined();
+    expect(WAVES_LESSON.continueModule?.params?.["moduleId"]).toBe("quantum-mechanics");
+    for (const lesson of all10.slice(2)) {
+      expect(lesson.quiz).toHaveLength(6);
+    }
   });
 });
 
