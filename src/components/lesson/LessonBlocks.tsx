@@ -5,6 +5,18 @@ import { Tex } from "@/components/site/Tex";
 import type { LessonContentBlock } from "@/data/lessons/types";
 
 import {
+  AtomBuilderDemo,
+  AtomicTimelineDemo,
+  ElectronConfigBuilderDemo,
+  HydrogenLevelsDemo,
+  Orbital3DViewer,
+  QuantumNumberValidatorDemo,
+  RadialDistributionPlotDemo,
+  ShellCapacityExplorerDemo,
+  SternGerlachSpinDemo,
+  ZeemanOrientationDemo,
+} from "./AtomicStructureDemos";
+import {
   AreaUnderCurveDemo,
   CalcDerivativeExplorer,
   CompareDerivativesDemo,
@@ -262,6 +274,16 @@ export function LessonBlockRenderer({ block }: { block: LessonContentBlock }) {
       if (block.widget === "operator-lab") return <OperatorActionLab />;
       if (block.widget === "eigenstate-lab") return <EigenstateBoxDemo />;
       if (block.widget === "expectation-lab") return <ExpectationValueDemo />;
+      if (block.widget === "atom-builder") return <AtomBuilderDemo />;
+      if (block.widget === "atomic-timeline") return <AtomicTimelineDemo />;
+      if (block.widget === "hydrogen-levels") return <HydrogenLevelsDemo />;
+      if (block.widget === "quantum-number-validator") return <QuantumNumberValidatorDemo />;
+      if (block.widget === "shell-capacity-explorer") return <ShellCapacityExplorerDemo />;
+      if (block.widget === "zeeman-orientation") return <ZeemanOrientationDemo />;
+      if (block.widget === "stern-gerlach-spin") return <SternGerlachSpinDemo />;
+      if (block.widget === "orbital-3d-viewer") return <Orbital3DViewer />;
+      if (block.widget === "electron-config-builder") return <ElectronConfigBuilderDemo />;
+      if (block.widget === "radial-distribution-plot") return <RadialDistributionPlotDemo />;
       return null;
   }
 }

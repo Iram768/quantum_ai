@@ -29,6 +29,9 @@ export function LessonTemplate({ lesson }: { lesson: LessonData }) {
     { id: "worked-examples", label: "Let's Practice Together" },
     { id: "misconceptions", label: "Common Mistakes" },
     { id: "knowledge-check", label: "Knowledge Check" },
+    ...(lesson.practiceProblems?.length
+      ? [{ id: "practice-problems", label: "Practice Problems" }]
+      : []),
     { id: "takeaways", label: "Key Takeaways" },
     { id: "further-learning", label: "Further Learning" },
     { id: "references", label: "References" },
@@ -176,6 +179,45 @@ export function LessonTemplate({ lesson }: { lesson: LessonData }) {
 
             {/* Interactive Quiz */}
             <KnowledgeCheck questions={lesson.quiz} />
+
+            {/* Additional Practice Problems (Revealable Solutions) */}
+            {lesson.practiceProblems && lesson.practiceProblems.length > 0 && (
+              <section id="practice-problems" className="scroll-mt-24">
+                <p className="font-mono text-[0.68rem] uppercase tracking-[0.2em] text-primary">
+                  Independent Practice
+                </p>
+                <h2 className="mt-2.5 text-2xl sm:text-3xl">Practice Problems</h2>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Attempt each problem on paper first, then reveal the worked solution to check your
+                  reasoning.
+                </p>
+                <div className="mt-6 space-y-5">
+                  {lesson.practiceProblems.map((prob) => (
+                    <div key={prob.number} className="paper p-5 sm:p-6">
+                      <p className="font-mono text-[0.64rem] uppercase tracking-[0.16em] text-primary">
+                        Problem {prob.number} · {prob.title}
+                      </p>
+                      <p className="mt-2 text-base font-medium leading-relaxed text-foreground">
+                        <RichText text={prob.prompt} />
+                      </p>
+                      <details className="group mt-4 rounded-md border bg-surface/65 px-4 py-3">
+                        <summary className="cursor-pointer select-none font-mono text-xs font-medium uppercase tracking-[0.12em] text-primary hover:underline">
+                          Reveal Solution
+                        </summary>
+                        <div className="mt-3 space-y-2 border-t pt-3 text-sm leading-relaxed text-foreground/85">
+                          <p>
+                            <RichText text={prob.solution} />
+                          </p>
+                          <p className="rounded border border-aqua/45 bg-aqua/10 px-3 py-1.5 font-medium text-foreground">
+                            Result: <RichText text={prob.answer} />
+                          </p>
+                        </div>
+                      </details>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* Key Takeaways */}
             <section id="takeaways" className="scroll-mt-24">

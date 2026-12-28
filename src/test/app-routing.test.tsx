@@ -52,6 +52,24 @@ describe("App routing", () => {
     for (const lessonRoute of module2LessonRoutes) {
       expect(router.matchRoutes(lessonRoute).at(-1)?.routeId).toBe(lessonRoute);
     }
+    const module3LessonRoutes = [
+      "/modules/atomic-structure/structure-of-atoms",
+      "/modules/atomic-structure/hydrogen-atom-quantum-model",
+      "/modules/atomic-structure/quantum-numbers",
+      "/modules/atomic-structure/principal-quantum-number",
+      "/modules/atomic-structure/azimuthal-quantum-number",
+      "/modules/atomic-structure/magnetic-quantum-number",
+      "/modules/atomic-structure/spin-quantum-number",
+      "/modules/atomic-structure/s-p-d-f-orbitals",
+      "/modules/atomic-structure/orbital-shapes-orientations",
+      "/modules/atomic-structure/electron-configuration",
+      "/modules/atomic-structure/pauli-exclusion-principle",
+      "/modules/atomic-structure/hunds-rule-aufbau-principle",
+      "/modules/atomic-structure/radial-angular-probability-distributions",
+    ];
+    for (const lessonRoute of module3LessonRoutes) {
+      expect(router.matchRoutes(lessonRoute).at(-1)?.routeId).toBe(lessonRoute);
+    }
     for (const mod of MODULES) {
       const matches = router.matchRoutes(`/modules/${mod.slug}`);
       expect(matches.at(-1)?.routeId).toBe("/modules/$moduleId");

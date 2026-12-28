@@ -102,7 +102,17 @@ export type LessonContentBlock =
         | "time-evolution"
         | "operator-lab"
         | "eigenstate-lab"
-        | "expectation-lab";
+        | "expectation-lab"
+        | "atom-builder"
+        | "atomic-timeline"
+        | "hydrogen-levels"
+        | "quantum-number-validator"
+        | "shell-capacity-explorer"
+        | "zeeman-orientation"
+        | "stern-gerlach-spin"
+        | "orbital-3d-viewer"
+        | "electron-config-builder"
+        | "radial-distribution-plot";
     }
   | { kind: "subheading"; text: string };
 
@@ -119,6 +129,14 @@ export type LessonNavTarget = {
   to?: string;
   params?: Record<string, string>;
   upcoming?: boolean;
+};
+
+export type LessonPracticeProblem = {
+  number: string;
+  title: string;
+  prompt: string;
+  solution: string;
+  answer: string;
 };
 
 export type LessonData = {
@@ -138,6 +156,7 @@ export type LessonData = {
   workedExamples: LessonWorkedExample[];
   misconceptions: LessonMisconception[];
   quiz: LessonQuizQuestion[];
+  practiceProblems?: LessonPracticeProblem[];
   takeaways: string[];
   furtherLearning: LessonFurtherItem[];
   references: LessonReference[];

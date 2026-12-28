@@ -16,6 +16,19 @@ import { Route as VisualNotebookRouteImport } from './routes/visual-notebook'
 import { Route as LessonsWhatIsAFunctionRouteImport } from './routes/lessons.what-is-a-function'
 import { Route as ModulesIndexRouteImport } from './routes/modules.index'
 import { Route as ModulesModuleIdRouteImport } from './routes/modules.$moduleId'
+import { Route as ModulesAtomicStructureAzimuthalQuantumNumberRouteImport } from './routes/modules.atomic-structure.azimuthal-quantum-number'
+import { Route as ModulesAtomicStructureElectronConfigurationRouteImport } from './routes/modules.atomic-structure.electron-configuration'
+import { Route as ModulesAtomicStructureHundsRuleAufbauPrincipleRouteImport } from './routes/modules.atomic-structure.hunds-rule-aufbau-principle'
+import { Route as ModulesAtomicStructureHydrogenAtomQuantumModelRouteImport } from './routes/modules.atomic-structure.hydrogen-atom-quantum-model'
+import { Route as ModulesAtomicStructureMagneticQuantumNumberRouteImport } from './routes/modules.atomic-structure.magnetic-quantum-number'
+import { Route as ModulesAtomicStructureOrbitalShapesOrientationsRouteImport } from './routes/modules.atomic-structure.orbital-shapes-orientations'
+import { Route as ModulesAtomicStructurePauliExclusionPrincipleRouteImport } from './routes/modules.atomic-structure.pauli-exclusion-principle'
+import { Route as ModulesAtomicStructurePrincipalQuantumNumberRouteImport } from './routes/modules.atomic-structure.principal-quantum-number'
+import { Route as ModulesAtomicStructureQuantumNumbersRouteImport } from './routes/modules.atomic-structure.quantum-numbers'
+import { Route as ModulesAtomicStructureRadialAngularProbabilityDistributionsRouteImport } from './routes/modules.atomic-structure.radial-angular-probability-distributions'
+import { Route as ModulesAtomicStructureSPDFOrbitalsRouteImport } from './routes/modules.atomic-structure.s-p-d-f-orbitals'
+import { Route as ModulesAtomicStructureSpinQuantumNumberRouteImport } from './routes/modules.atomic-structure.spin-quantum-number'
+import { Route as ModulesAtomicStructureStructureOfAtomsRouteImport } from './routes/modules.atomic-structure.structure-of-atoms'
 import { Route as ModulesMathematicalFoundationsClassicalMechanicsEnergyRouteImport } from './routes/modules.mathematical-foundations.classical-mechanics-energy'
 import { Route as ModulesMathematicalFoundationsDifferentialEquationsRouteImport } from './routes/modules.mathematical-foundations.differential-equations'
 import { Route as ModulesMathematicalFoundationsDifferentiationIntegrationRouteImport } from './routes/modules.mathematical-foundations.differentiation-integration'
@@ -76,6 +89,86 @@ const ModulesModuleIdRoute = ModulesModuleIdRouteImport.update({
   path: '/modules/$moduleId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ModulesAtomicStructureAzimuthalQuantumNumberRoute =
+  ModulesAtomicStructureAzimuthalQuantumNumberRouteImport.update({
+    id: '/modules/atomic-structure/azimuthal-quantum-number',
+    path: '/modules/atomic-structure/azimuthal-quantum-number',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureElectronConfigurationRoute =
+  ModulesAtomicStructureElectronConfigurationRouteImport.update({
+    id: '/modules/atomic-structure/electron-configuration',
+    path: '/modules/atomic-structure/electron-configuration',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureHundsRuleAufbauPrincipleRoute =
+  ModulesAtomicStructureHundsRuleAufbauPrincipleRouteImport.update({
+    id: '/modules/atomic-structure/hunds-rule-aufbau-principle',
+    path: '/modules/atomic-structure/hunds-rule-aufbau-principle',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureHydrogenAtomQuantumModelRoute =
+  ModulesAtomicStructureHydrogenAtomQuantumModelRouteImport.update({
+    id: '/modules/atomic-structure/hydrogen-atom-quantum-model',
+    path: '/modules/atomic-structure/hydrogen-atom-quantum-model',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureMagneticQuantumNumberRoute =
+  ModulesAtomicStructureMagneticQuantumNumberRouteImport.update({
+    id: '/modules/atomic-structure/magnetic-quantum-number',
+    path: '/modules/atomic-structure/magnetic-quantum-number',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureOrbitalShapesOrientationsRoute =
+  ModulesAtomicStructureOrbitalShapesOrientationsRouteImport.update({
+    id: '/modules/atomic-structure/orbital-shapes-orientations',
+    path: '/modules/atomic-structure/orbital-shapes-orientations',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructurePauliExclusionPrincipleRoute =
+  ModulesAtomicStructurePauliExclusionPrincipleRouteImport.update({
+    id: '/modules/atomic-structure/pauli-exclusion-principle',
+    path: '/modules/atomic-structure/pauli-exclusion-principle',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructurePrincipalQuantumNumberRoute =
+  ModulesAtomicStructurePrincipalQuantumNumberRouteImport.update({
+    id: '/modules/atomic-structure/principal-quantum-number',
+    path: '/modules/atomic-structure/principal-quantum-number',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureQuantumNumbersRoute =
+  ModulesAtomicStructureQuantumNumbersRouteImport.update({
+    id: '/modules/atomic-structure/quantum-numbers',
+    path: '/modules/atomic-structure/quantum-numbers',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute =
+  ModulesAtomicStructureRadialAngularProbabilityDistributionsRouteImport.update(
+    {
+      id: '/modules/atomic-structure/radial-angular-probability-distributions',
+      path: '/modules/atomic-structure/radial-angular-probability-distributions',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
+const ModulesAtomicStructureSPDFOrbitalsRoute =
+  ModulesAtomicStructureSPDFOrbitalsRouteImport.update({
+    id: '/modules/atomic-structure/s-p-d-f-orbitals',
+    path: '/modules/atomic-structure/s-p-d-f-orbitals',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureSpinQuantumNumberRoute =
+  ModulesAtomicStructureSpinQuantumNumberRouteImport.update({
+    id: '/modules/atomic-structure/spin-quantum-number',
+    path: '/modules/atomic-structure/spin-quantum-number',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesAtomicStructureStructureOfAtomsRoute =
+  ModulesAtomicStructureStructureOfAtomsRouteImport.update({
+    id: '/modules/atomic-structure/structure-of-atoms',
+    path: '/modules/atomic-structure/structure-of-atoms',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute =
   ModulesMathematicalFoundationsClassicalMechanicsEnergyRouteImport.update({
     id: '/modules/mathematical-foundations/classical-mechanics-energy',
@@ -233,6 +326,19 @@ export interface FileRoutesByFullPath {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/atomic-structure/azimuthal-quantum-number': typeof ModulesAtomicStructureAzimuthalQuantumNumberRoute
+  '/modules/atomic-structure/electron-configuration': typeof ModulesAtomicStructureElectronConfigurationRoute
+  '/modules/atomic-structure/hunds-rule-aufbau-principle': typeof ModulesAtomicStructureHundsRuleAufbauPrincipleRoute
+  '/modules/atomic-structure/hydrogen-atom-quantum-model': typeof ModulesAtomicStructureHydrogenAtomQuantumModelRoute
+  '/modules/atomic-structure/magnetic-quantum-number': typeof ModulesAtomicStructureMagneticQuantumNumberRoute
+  '/modules/atomic-structure/orbital-shapes-orientations': typeof ModulesAtomicStructureOrbitalShapesOrientationsRoute
+  '/modules/atomic-structure/pauli-exclusion-principle': typeof ModulesAtomicStructurePauliExclusionPrincipleRoute
+  '/modules/atomic-structure/principal-quantum-number': typeof ModulesAtomicStructurePrincipalQuantumNumberRoute
+  '/modules/atomic-structure/quantum-numbers': typeof ModulesAtomicStructureQuantumNumbersRoute
+  '/modules/atomic-structure/radial-angular-probability-distributions': typeof ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute
+  '/modules/atomic-structure/s-p-d-f-orbitals': typeof ModulesAtomicStructureSPDFOrbitalsRoute
+  '/modules/atomic-structure/spin-quantum-number': typeof ModulesAtomicStructureSpinQuantumNumberRoute
+  '/modules/atomic-structure/structure-of-atoms': typeof ModulesAtomicStructureStructureOfAtomsRoute
   '/modules/mathematical-foundations/classical-mechanics-energy': typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
   '/modules/mathematical-foundations/differential-equations': typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
@@ -266,6 +372,19 @@ export interface FileRoutesByTo {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules': typeof ModulesIndexRoute
+  '/modules/atomic-structure/azimuthal-quantum-number': typeof ModulesAtomicStructureAzimuthalQuantumNumberRoute
+  '/modules/atomic-structure/electron-configuration': typeof ModulesAtomicStructureElectronConfigurationRoute
+  '/modules/atomic-structure/hunds-rule-aufbau-principle': typeof ModulesAtomicStructureHundsRuleAufbauPrincipleRoute
+  '/modules/atomic-structure/hydrogen-atom-quantum-model': typeof ModulesAtomicStructureHydrogenAtomQuantumModelRoute
+  '/modules/atomic-structure/magnetic-quantum-number': typeof ModulesAtomicStructureMagneticQuantumNumberRoute
+  '/modules/atomic-structure/orbital-shapes-orientations': typeof ModulesAtomicStructureOrbitalShapesOrientationsRoute
+  '/modules/atomic-structure/pauli-exclusion-principle': typeof ModulesAtomicStructurePauliExclusionPrincipleRoute
+  '/modules/atomic-structure/principal-quantum-number': typeof ModulesAtomicStructurePrincipalQuantumNumberRoute
+  '/modules/atomic-structure/quantum-numbers': typeof ModulesAtomicStructureQuantumNumbersRoute
+  '/modules/atomic-structure/radial-angular-probability-distributions': typeof ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute
+  '/modules/atomic-structure/s-p-d-f-orbitals': typeof ModulesAtomicStructureSPDFOrbitalsRoute
+  '/modules/atomic-structure/spin-quantum-number': typeof ModulesAtomicStructureSpinQuantumNumberRoute
+  '/modules/atomic-structure/structure-of-atoms': typeof ModulesAtomicStructureStructureOfAtomsRoute
   '/modules/mathematical-foundations/classical-mechanics-energy': typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
   '/modules/mathematical-foundations/differential-equations': typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
@@ -300,6 +419,19 @@ export interface FileRoutesById {
   '/lessons/what-is-a-function': typeof LessonsWhatIsAFunctionRoute
   '/modules/$moduleId': typeof ModulesModuleIdRoute
   '/modules/': typeof ModulesIndexRoute
+  '/modules/atomic-structure/azimuthal-quantum-number': typeof ModulesAtomicStructureAzimuthalQuantumNumberRoute
+  '/modules/atomic-structure/electron-configuration': typeof ModulesAtomicStructureElectronConfigurationRoute
+  '/modules/atomic-structure/hunds-rule-aufbau-principle': typeof ModulesAtomicStructureHundsRuleAufbauPrincipleRoute
+  '/modules/atomic-structure/hydrogen-atom-quantum-model': typeof ModulesAtomicStructureHydrogenAtomQuantumModelRoute
+  '/modules/atomic-structure/magnetic-quantum-number': typeof ModulesAtomicStructureMagneticQuantumNumberRoute
+  '/modules/atomic-structure/orbital-shapes-orientations': typeof ModulesAtomicStructureOrbitalShapesOrientationsRoute
+  '/modules/atomic-structure/pauli-exclusion-principle': typeof ModulesAtomicStructurePauliExclusionPrincipleRoute
+  '/modules/atomic-structure/principal-quantum-number': typeof ModulesAtomicStructurePrincipalQuantumNumberRoute
+  '/modules/atomic-structure/quantum-numbers': typeof ModulesAtomicStructureQuantumNumbersRoute
+  '/modules/atomic-structure/radial-angular-probability-distributions': typeof ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute
+  '/modules/atomic-structure/s-p-d-f-orbitals': typeof ModulesAtomicStructureSPDFOrbitalsRoute
+  '/modules/atomic-structure/spin-quantum-number': typeof ModulesAtomicStructureSpinQuantumNumberRoute
+  '/modules/atomic-structure/structure-of-atoms': typeof ModulesAtomicStructureStructureOfAtomsRoute
   '/modules/mathematical-foundations/classical-mechanics-energy': typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
   '/modules/mathematical-foundations/differential-equations': typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   '/modules/mathematical-foundations/differentiation-integration': typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
@@ -335,6 +467,19 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/atomic-structure/azimuthal-quantum-number'
+    | '/modules/atomic-structure/electron-configuration'
+    | '/modules/atomic-structure/hunds-rule-aufbau-principle'
+    | '/modules/atomic-structure/hydrogen-atom-quantum-model'
+    | '/modules/atomic-structure/magnetic-quantum-number'
+    | '/modules/atomic-structure/orbital-shapes-orientations'
+    | '/modules/atomic-structure/pauli-exclusion-principle'
+    | '/modules/atomic-structure/principal-quantum-number'
+    | '/modules/atomic-structure/quantum-numbers'
+    | '/modules/atomic-structure/radial-angular-probability-distributions'
+    | '/modules/atomic-structure/s-p-d-f-orbitals'
+    | '/modules/atomic-structure/spin-quantum-number'
+    | '/modules/atomic-structure/structure-of-atoms'
     | '/modules/mathematical-foundations/classical-mechanics-energy'
     | '/modules/mathematical-foundations/differential-equations'
     | '/modules/mathematical-foundations/differentiation-integration'
@@ -368,6 +513,19 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules'
+    | '/modules/atomic-structure/azimuthal-quantum-number'
+    | '/modules/atomic-structure/electron-configuration'
+    | '/modules/atomic-structure/hunds-rule-aufbau-principle'
+    | '/modules/atomic-structure/hydrogen-atom-quantum-model'
+    | '/modules/atomic-structure/magnetic-quantum-number'
+    | '/modules/atomic-structure/orbital-shapes-orientations'
+    | '/modules/atomic-structure/pauli-exclusion-principle'
+    | '/modules/atomic-structure/principal-quantum-number'
+    | '/modules/atomic-structure/quantum-numbers'
+    | '/modules/atomic-structure/radial-angular-probability-distributions'
+    | '/modules/atomic-structure/s-p-d-f-orbitals'
+    | '/modules/atomic-structure/spin-quantum-number'
+    | '/modules/atomic-structure/structure-of-atoms'
     | '/modules/mathematical-foundations/classical-mechanics-energy'
     | '/modules/mathematical-foundations/differential-equations'
     | '/modules/mathematical-foundations/differentiation-integration'
@@ -401,6 +559,19 @@ export interface FileRouteTypes {
     | '/lessons/what-is-a-function'
     | '/modules/$moduleId'
     | '/modules/'
+    | '/modules/atomic-structure/azimuthal-quantum-number'
+    | '/modules/atomic-structure/electron-configuration'
+    | '/modules/atomic-structure/hunds-rule-aufbau-principle'
+    | '/modules/atomic-structure/hydrogen-atom-quantum-model'
+    | '/modules/atomic-structure/magnetic-quantum-number'
+    | '/modules/atomic-structure/orbital-shapes-orientations'
+    | '/modules/atomic-structure/pauli-exclusion-principle'
+    | '/modules/atomic-structure/principal-quantum-number'
+    | '/modules/atomic-structure/quantum-numbers'
+    | '/modules/atomic-structure/radial-angular-probability-distributions'
+    | '/modules/atomic-structure/s-p-d-f-orbitals'
+    | '/modules/atomic-structure/spin-quantum-number'
+    | '/modules/atomic-structure/structure-of-atoms'
     | '/modules/mathematical-foundations/classical-mechanics-energy'
     | '/modules/mathematical-foundations/differential-equations'
     | '/modules/mathematical-foundations/differentiation-integration'
@@ -435,6 +606,19 @@ export interface RootRouteChildren {
   LessonsWhatIsAFunctionRoute: typeof LessonsWhatIsAFunctionRoute
   ModulesModuleIdRoute: typeof ModulesModuleIdRoute
   ModulesIndexRoute: typeof ModulesIndexRoute
+  ModulesAtomicStructureAzimuthalQuantumNumberRoute: typeof ModulesAtomicStructureAzimuthalQuantumNumberRoute
+  ModulesAtomicStructureElectronConfigurationRoute: typeof ModulesAtomicStructureElectronConfigurationRoute
+  ModulesAtomicStructureHundsRuleAufbauPrincipleRoute: typeof ModulesAtomicStructureHundsRuleAufbauPrincipleRoute
+  ModulesAtomicStructureHydrogenAtomQuantumModelRoute: typeof ModulesAtomicStructureHydrogenAtomQuantumModelRoute
+  ModulesAtomicStructureMagneticQuantumNumberRoute: typeof ModulesAtomicStructureMagneticQuantumNumberRoute
+  ModulesAtomicStructureOrbitalShapesOrientationsRoute: typeof ModulesAtomicStructureOrbitalShapesOrientationsRoute
+  ModulesAtomicStructurePauliExclusionPrincipleRoute: typeof ModulesAtomicStructurePauliExclusionPrincipleRoute
+  ModulesAtomicStructurePrincipalQuantumNumberRoute: typeof ModulesAtomicStructurePrincipalQuantumNumberRoute
+  ModulesAtomicStructureQuantumNumbersRoute: typeof ModulesAtomicStructureQuantumNumbersRoute
+  ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute: typeof ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute
+  ModulesAtomicStructureSPDFOrbitalsRoute: typeof ModulesAtomicStructureSPDFOrbitalsRoute
+  ModulesAtomicStructureSpinQuantumNumberRoute: typeof ModulesAtomicStructureSpinQuantumNumberRoute
+  ModulesAtomicStructureStructureOfAtomsRoute: typeof ModulesAtomicStructureStructureOfAtomsRoute
   ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute: typeof ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute
   ModulesMathematicalFoundationsDifferentialEquationsRoute: typeof ModulesMathematicalFoundationsDifferentialEquationsRoute
   ModulesMathematicalFoundationsDifferentiationIntegrationRoute: typeof ModulesMathematicalFoundationsDifferentiationIntegrationRoute
@@ -510,6 +694,97 @@ declare module '@tanstack/react-router' {
       path: '/modules/$moduleId'
       fullPath: '/modules/$moduleId'
       preLoaderRoute: typeof ModulesModuleIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/azimuthal-quantum-number': {
+      id: '/modules/atomic-structure/azimuthal-quantum-number'
+      path: '/modules/atomic-structure/azimuthal-quantum-number'
+      fullPath: '/modules/atomic-structure/azimuthal-quantum-number'
+      preLoaderRoute: typeof ModulesAtomicStructureAzimuthalQuantumNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/electron-configuration': {
+      id: '/modules/atomic-structure/electron-configuration'
+      path: '/modules/atomic-structure/electron-configuration'
+      fullPath: '/modules/atomic-structure/electron-configuration'
+      preLoaderRoute: typeof ModulesAtomicStructureElectronConfigurationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/hunds-rule-aufbau-principle': {
+      id: '/modules/atomic-structure/hunds-rule-aufbau-principle'
+      path: '/modules/atomic-structure/hunds-rule-aufbau-principle'
+      fullPath: '/modules/atomic-structure/hunds-rule-aufbau-principle'
+      preLoaderRoute: typeof ModulesAtomicStructureHundsRuleAufbauPrincipleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/hydrogen-atom-quantum-model': {
+      id: '/modules/atomic-structure/hydrogen-atom-quantum-model'
+      path: '/modules/atomic-structure/hydrogen-atom-quantum-model'
+      fullPath: '/modules/atomic-structure/hydrogen-atom-quantum-model'
+      preLoaderRoute: typeof ModulesAtomicStructureHydrogenAtomQuantumModelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/magnetic-quantum-number': {
+      id: '/modules/atomic-structure/magnetic-quantum-number'
+      path: '/modules/atomic-structure/magnetic-quantum-number'
+      fullPath: '/modules/atomic-structure/magnetic-quantum-number'
+      preLoaderRoute: typeof ModulesAtomicStructureMagneticQuantumNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/orbital-shapes-orientations': {
+      id: '/modules/atomic-structure/orbital-shapes-orientations'
+      path: '/modules/atomic-structure/orbital-shapes-orientations'
+      fullPath: '/modules/atomic-structure/orbital-shapes-orientations'
+      preLoaderRoute: typeof ModulesAtomicStructureOrbitalShapesOrientationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/pauli-exclusion-principle': {
+      id: '/modules/atomic-structure/pauli-exclusion-principle'
+      path: '/modules/atomic-structure/pauli-exclusion-principle'
+      fullPath: '/modules/atomic-structure/pauli-exclusion-principle'
+      preLoaderRoute: typeof ModulesAtomicStructurePauliExclusionPrincipleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/principal-quantum-number': {
+      id: '/modules/atomic-structure/principal-quantum-number'
+      path: '/modules/atomic-structure/principal-quantum-number'
+      fullPath: '/modules/atomic-structure/principal-quantum-number'
+      preLoaderRoute: typeof ModulesAtomicStructurePrincipalQuantumNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/quantum-numbers': {
+      id: '/modules/atomic-structure/quantum-numbers'
+      path: '/modules/atomic-structure/quantum-numbers'
+      fullPath: '/modules/atomic-structure/quantum-numbers'
+      preLoaderRoute: typeof ModulesAtomicStructureQuantumNumbersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/radial-angular-probability-distributions': {
+      id: '/modules/atomic-structure/radial-angular-probability-distributions'
+      path: '/modules/atomic-structure/radial-angular-probability-distributions'
+      fullPath: '/modules/atomic-structure/radial-angular-probability-distributions'
+      preLoaderRoute: typeof ModulesAtomicStructureRadialAngularProbabilityDistributionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/s-p-d-f-orbitals': {
+      id: '/modules/atomic-structure/s-p-d-f-orbitals'
+      path: '/modules/atomic-structure/s-p-d-f-orbitals'
+      fullPath: '/modules/atomic-structure/s-p-d-f-orbitals'
+      preLoaderRoute: typeof ModulesAtomicStructureSPDFOrbitalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/spin-quantum-number': {
+      id: '/modules/atomic-structure/spin-quantum-number'
+      path: '/modules/atomic-structure/spin-quantum-number'
+      fullPath: '/modules/atomic-structure/spin-quantum-number'
+      preLoaderRoute: typeof ModulesAtomicStructureSpinQuantumNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/atomic-structure/structure-of-atoms': {
+      id: '/modules/atomic-structure/structure-of-atoms'
+      path: '/modules/atomic-structure/structure-of-atoms'
+      fullPath: '/modules/atomic-structure/structure-of-atoms'
+      preLoaderRoute: typeof ModulesAtomicStructureStructureOfAtomsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/modules/mathematical-foundations/classical-mechanics-energy': {
@@ -691,6 +966,32 @@ const rootRouteChildren: RootRouteChildren = {
   LessonsWhatIsAFunctionRoute: LessonsWhatIsAFunctionRoute,
   ModulesModuleIdRoute: ModulesModuleIdRoute,
   ModulesIndexRoute: ModulesIndexRoute,
+  ModulesAtomicStructureAzimuthalQuantumNumberRoute:
+    ModulesAtomicStructureAzimuthalQuantumNumberRoute,
+  ModulesAtomicStructureElectronConfigurationRoute:
+    ModulesAtomicStructureElectronConfigurationRoute,
+  ModulesAtomicStructureHundsRuleAufbauPrincipleRoute:
+    ModulesAtomicStructureHundsRuleAufbauPrincipleRoute,
+  ModulesAtomicStructureHydrogenAtomQuantumModelRoute:
+    ModulesAtomicStructureHydrogenAtomQuantumModelRoute,
+  ModulesAtomicStructureMagneticQuantumNumberRoute:
+    ModulesAtomicStructureMagneticQuantumNumberRoute,
+  ModulesAtomicStructureOrbitalShapesOrientationsRoute:
+    ModulesAtomicStructureOrbitalShapesOrientationsRoute,
+  ModulesAtomicStructurePauliExclusionPrincipleRoute:
+    ModulesAtomicStructurePauliExclusionPrincipleRoute,
+  ModulesAtomicStructurePrincipalQuantumNumberRoute:
+    ModulesAtomicStructurePrincipalQuantumNumberRoute,
+  ModulesAtomicStructureQuantumNumbersRoute:
+    ModulesAtomicStructureQuantumNumbersRoute,
+  ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute:
+    ModulesAtomicStructureRadialAngularProbabilityDistributionsRoute,
+  ModulesAtomicStructureSPDFOrbitalsRoute:
+    ModulesAtomicStructureSPDFOrbitalsRoute,
+  ModulesAtomicStructureSpinQuantumNumberRoute:
+    ModulesAtomicStructureSpinQuantumNumberRoute,
+  ModulesAtomicStructureStructureOfAtomsRoute:
+    ModulesAtomicStructureStructureOfAtomsRoute,
   ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute:
     ModulesMathematicalFoundationsClassicalMechanicsEnergyRoute,
   ModulesMathematicalFoundationsDifferentialEquationsRoute:

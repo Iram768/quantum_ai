@@ -1,5 +1,18 @@
 import { describe, expect, it } from "vitest";
 
+import { ATOM_LESSON_01 } from "@/data/lessons/atom-lesson-01";
+import { ATOM_LESSON_02 } from "@/data/lessons/atom-lesson-02";
+import { ATOM_LESSON_03 } from "@/data/lessons/atom-lesson-03";
+import { ATOM_LESSON_04 } from "@/data/lessons/atom-lesson-04";
+import { ATOM_LESSON_05 } from "@/data/lessons/atom-lesson-05";
+import { ATOM_LESSON_06 } from "@/data/lessons/atom-lesson-06";
+import { ATOM_LESSON_07 } from "@/data/lessons/atom-lesson-07";
+import { ATOM_LESSON_08 } from "@/data/lessons/atom-lesson-08";
+import { ATOM_LESSON_09 } from "@/data/lessons/atom-lesson-09";
+import { ATOM_LESSON_10 } from "@/data/lessons/atom-lesson-10";
+import { ATOM_LESSON_11 } from "@/data/lessons/atom-lesson-11";
+import { ATOM_LESSON_12 } from "@/data/lessons/atom-lesson-12";
+import { ATOM_LESSON_13 } from "@/data/lessons/atom-lesson-13";
 import { CLASSICAL_MECHANICS_LESSON } from "@/data/lessons/classical-mechanics-lesson";
 import { DIFFERENTIAL_EQUATIONS_LESSON } from "@/data/lessons/differential-equations-lesson";
 import { DIFFERENTIATION_INTEGRATION_LESSON } from "@/data/lessons/differentiation-integration-lesson";
@@ -160,6 +173,44 @@ describe("module 2 complete lesson library (14 lessons)", () => {
     expect(QM_LESSON_14.continueModule?.params?.["moduleId"]).toBe("atomic-structure");
     for (const lesson of all14) {
       expect(lesson.quiz).toHaveLength(6);
+      const interactiveCount = lesson.sections
+        .flatMap((s) => s.blocks)
+        .filter((b) => b.kind === "interactive").length;
+      expect(interactiveCount).toBeGreaterThanOrEqual(2);
+    }
+  });
+});
+
+describe("module 3 complete lesson library (13 lessons)", () => {
+  const all13 = [
+    ATOM_LESSON_01,
+    ATOM_LESSON_02,
+    ATOM_LESSON_03,
+    ATOM_LESSON_04,
+    ATOM_LESSON_05,
+    ATOM_LESSON_06,
+    ATOM_LESSON_07,
+    ATOM_LESSON_08,
+    ATOM_LESSON_09,
+    ATOM_LESSON_10,
+    ATOM_LESSON_11,
+    ATOM_LESSON_12,
+    ATOM_LESSON_13,
+  ];
+
+  it("has all 13 Module 3 lessons in exact title order, >= 2 demos, >= 8 quiz questions, >= 3 practice problems, and connected navigation", () => {
+    const mod3 = getModule("atomic-structure");
+    const mod3Detail = getModuleDetail("atomic-structure");
+    expect(all13.map((l) => l.title)).toEqual(mod3?.lessonTitles);
+    expect(mod3Detail?.lessons.every((l) => Boolean(l.href))).toBe(true);
+    expect(ATOM_LESSON_01.previous).toBeUndefined();
+    expect(ATOM_LESSON_13.next).toBeUndefined();
+    expect(ATOM_LESSON_13.continueModule?.params?.["moduleId"]).toBe("molecular-orbital-theory");
+    for (const lesson of all13) {
+      expect(lesson.quiz.length).toBeGreaterThanOrEqual(8);
+      expect(lesson.workedExamples.length).toBeGreaterThanOrEqual(3);
+      expect(lesson.misconceptions.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.practiceProblems?.length ?? 0).toBeGreaterThanOrEqual(3);
       const interactiveCount = lesson.sections
         .flatMap((s) => s.blocks)
         .filter((b) => b.kind === "interactive").length;
