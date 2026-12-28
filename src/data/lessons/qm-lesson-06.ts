@@ -292,9 +292,10 @@ export const QM_LESSON_06: LessonData = {
       href: "/modules/quantum-mechanics/quantization-of-energy",
     },
     {
-      moduleLabel: "Module 2 · Lesson 12 (Coming Soon)",
+      moduleLabel: "Module 2 · Lesson 12",
       title: "Operators and Observables",
       description: "Learn the commutator [x̂, p̂ₓ] = iℏ behind the uncertainty principle.",
+      href: "/modules/quantum-mechanics/operators-observables",
     },
   ],
   references: [

@@ -149,14 +149,13 @@ describe("module 2 complete lesson library (14 lessons)", () => {
     QM_LESSON_14,
   ];
 
-  it("has Module 2 Lessons 1–7 active and Lessons 8–14 marked upcoming in module-details", () => {
+  it("has all 14 Module 2 lessons in exact title order, >= 2 interactive demos, 6 quiz questions, and connected navigation", () => {
     const mod2 = getModule("quantum-mechanics");
     const mod2Detail = getModuleDetail("quantum-mechanics");
     expect(all14.map((l) => l.title)).toEqual(mod2?.lessonTitles);
-    expect(mod2Detail?.lessons.slice(0, 7).every((l) => Boolean(l.href))).toBe(true);
-    expect(mod2Detail?.lessons.slice(7).every((l) => !l.href)).toBe(true);
+    expect(mod2Detail?.lessons.every((l) => Boolean(l.href))).toBe(true);
     expect(QM_LESSON_01.previous).toBeUndefined();
-    expect(QM_LESSON_07.next).toBeUndefined();
+    expect(QM_LESSON_07.next?.to).toBe("/modules/quantum-mechanics/wavefunctions");
     expect(QM_LESSON_14.next).toBeUndefined();
     expect(QM_LESSON_14.continueModule?.params?.["moduleId"]).toBe("atomic-structure");
     for (const lesson of all14) {

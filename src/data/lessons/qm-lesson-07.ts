@@ -251,14 +251,16 @@ export const QM_LESSON_07: LessonData = {
   ],
   furtherLearning: [
     {
-      moduleLabel: "Module 2 · Lesson 8 (Coming Soon)",
+      moduleLabel: "Module 2 · Lesson 8",
       title: "Wavefunctions and Their Physical Meaning",
       description: "Meet ψ(x), the mathematical function describing each quantized state.",
+      href: "/modules/quantum-mechanics/wavefunctions",
     },
     {
-      moduleLabel: "Module 2 · Lesson 10 (Coming Soon)",
+      moduleLabel: "Module 2 · Lesson 10",
       title: "Schrödinger Equation",
       description: "See how quantized energies emerge directly as eigenvalues of Ĥψ = Eψ.",
+      href: "/modules/quantum-mechanics/schrodinger-equation",
     },
   ],
   references: [
@@ -279,5 +281,10 @@ export const QM_LESSON_07: LessonData = {
     label: "Previous",
     title: "Lesson 6 — Heisenberg Uncertainty Principle",
     to: "/modules/quantum-mechanics/uncertainty-principle",
+  },
+  next: {
+    label: "Next",
+    title: "Lesson 8 — Wavefunctions and Their Physical Meaning",
+    to: "/modules/quantum-mechanics/wavefunctions",
   },
 };
