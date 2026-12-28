@@ -5,9 +5,12 @@ import { routeTree } from "./routeTree.gen";
 export const getRouter = () => {
   // One client per request: a module-level QueryClient leaks cached data between SSR requests.
   const queryClient = new QueryClient();
+  const baseUrl = import.meta.env.BASE_URL;
+  const basepath = baseUrl && baseUrl !== "/" ? baseUrl.replace(/\/+$/, "") : "/";
 
   const router = createRouter({
     routeTree,
+    basepath,
     context: { queryClient },
     scrollRestoration: true,
     // Lets Query own freshness; set caching defaults on the QueryClient, not the router.
