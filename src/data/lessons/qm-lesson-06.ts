@@ -277,6 +277,66 @@ export const QM_LESSON_06: LessonData = {
       explanation:
         "The minimum uncertainty product is 10⁻³⁵ J·s, orders of magnitude smaller than macroscopic measurement tolerances.",
     },
+    {
+      id: "q7",
+      question:
+        "An electron is confined within Δx = 0.20 nm (2.0 × 10⁻¹⁰ m). What is its minimum momentum uncertainty Δp_min = ℏ / (2Δx)?",
+      options: [
+        { key: "A", text: "2.64 × 10⁻²⁵ kg·m/s" },
+        { key: "B", text: "5.27 × 10⁻²⁵ kg·m/s" },
+        { key: "C", text: "1.05 × 10⁻³⁴ kg·m/s" },
+        { key: "D", text: "0" },
+      ],
+      correctKey: "A",
+      explanation: "Δp_min = (1.055 × 10⁻³⁴) / (2 × 2.0 × 10⁻¹⁰) ≈ 2.64 × 10⁻²⁵ kg·m/s.",
+    },
+    {
+      id: "q8",
+      question:
+        "How should the energy–time relation ΔE Δt ≳ ℏ/2 be interpreted in standard quantum mechanics?",
+      options: [
+        { key: "A", text: "Time t is an ordinary position-like operator" },
+        {
+          key: "B",
+          text: "It links the energy width ΔE of an unstable state to its lifetime/evolution timescale Δt",
+        },
+        { key: "C", text: "Energy conservation is violated permanently" },
+        { key: "D", text: "Clocks cannot measure seconds" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Time is a parameter rather than an operator; ΔE Δt ≳ ℏ/2 relates spectral line widths to state lifetimes.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Nuclear Confinement Energy Estimate",
+      prompt:
+        "If an electron were confined inside an atomic nucleus of diameter $\\Delta x = 2.0 \\times 10^{-15}\\ \\text{m}$, calculate $\\Delta p_{\\min}$ and estimate the resulting kinetic energy $\\Delta p_{\\min}^2 / (2m_e)$ in MeV.",
+      solution:
+        "$\\Delta p_{\\min} = \\hbar / (2\\Delta x) = (1.055 \\times 10^{-34}) / (4.0 \\times 10^{-15}) \\approx 2.64 \\times 10^{-20}\\ \\text{kg}\\cdot\\text{m/s}$. Non-relativistically, $K \\approx (2.64 \\times 10^{-20})^2 / (2 \\times 9.109 \\times 10^{-31}) \\approx 3.8 \\times 10^{-10}\\ \\text{J} \\approx 2400\\ \\text{MeV}$ (vastly exceeding electrostatic binding!).",
+      answer:
+        "$\\Delta p_{\\min} \\approx 2.64 \\times 10^{-20}\\ \\text{kg}\\cdot\\text{m/s}$ (impossible MeV-scale kinetic energy).",
+    },
+    {
+      number: "02",
+      title: "Spectral Line Broadening via ΔE Δt",
+      prompt:
+        "An excited atomic state has a short lifetime $\\Delta t = 1.0 \\times 10^{-8}\\ \\text{s}$. Estimate its minimum natural energy width $\\Delta E \\approx \\hbar / (2\\Delta t)$ in eV.",
+      solution:
+        "$\\Delta E \\approx (1.055 \\times 10^{-34}) / (2 \\times 10^{-8}) = 5.27 \\times 10^{-27}\\ \\text{J} \\approx 3.3 \\times 10^{-8}\\ \\text{eV}$.",
+      answer: "$3.3 \\times 10^{-8}\\ \\text{eV}$ (natural linewidth).",
+    },
+    {
+      number: "03",
+      title: "Wave Packet Trade-Off",
+      prompt:
+        "Why does a pure monochromatic sine wave $\\sin(kx)$ have $\\Delta p = 0$ yet $\\Delta x = \\infty$?",
+      solution:
+        "A single wave vector $k$ fixes $p = \\hbar k$ with zero uncertainty, but $\\sin(kx)$ oscillates with constant amplitude from $-\\infty$ to $+\\infty$, giving infinite spatial spread.",
+      answer: "Exact wavelength implies infinite spatial extent.",
+    },
   ],
   takeaways: [
     "Position and momentum spreads obey Δx Δpₓ ≥ ℏ / 2.",

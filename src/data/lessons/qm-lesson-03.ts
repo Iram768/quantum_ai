@@ -222,6 +222,68 @@ export const QM_LESSON_03: LessonData = {
       explanation:
         "Constructive and destructive interference of electron wavefunctions underlies MO theory.",
     },
+    {
+      id: "q7",
+      question:
+        "In the double-slit experiment with electrons sent ONE at a time, what appears after thousands of detections?",
+      options: [
+        { key: "A", text: "Only two solid bands behind the slits" },
+        { key: "B", text: "An interference pattern built up from individual localized dots" },
+        { key: "C", text: "A single dot at the center" },
+        { key: "D", text: "Nothing reaches the screen" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Each electron lands at a single spot (particle-like detection), yet the spatial distribution follows wave interference.",
+    },
+    {
+      id: "q8",
+      question:
+        "What happens to the double-slit interference fringes if a physical detector determines which slit each electron passed through?",
+      options: [
+        { key: "A", text: "The fringes become brighter" },
+        {
+          key: "B",
+          text: "The interference pattern disappears, leaving a sum of two single-slit patterns",
+        },
+        { key: "C", text: "The wavelength doubles" },
+        { key: "D", text: "Electrons turn into photons" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Acquiring which-path information destroys the coherent phase relationship needed for interference.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Photon Wavelength, Frequency, and Momentum",
+      prompt:
+        "A laser emits blue photons of wavelength $\\lambda = 450\\ \\text{nm}$. Calculate their frequency $f$, energy $E$ (in J), and momentum $p$.",
+      solution:
+        "$f = c/\\lambda = (2.998 \\times 10^8) / (450 \\times 10^{-9}) = 6.66 \\times 10^{14}\\ \\text{Hz}$. $E = hf = 4.41 \\times 10^{-19}\\ \\text{J}$. $p = h/\\lambda = 1.47 \\times 10^{-27}\\ \\text{kg}\\cdot\\text{m/s}$.",
+      answer:
+        "$f = 6.66 \\times 10^{14}\\ \\text{Hz}$, $E = 4.41 \\times 10^{-19}\\ \\text{J}$, $p = 1.47 \\times 10^{-27}\\ \\text{kg}\\cdot\\text{m/s}$.",
+    },
+    {
+      number: "02",
+      title: "Which-Path Measurement Without Consciousness",
+      prompt:
+        "Explain why placing a physical photon-scattering detector at one slit removes interference even if no human ever reads the detector.",
+      solution:
+        "Interaction with the detector entangles the electron's path with a physical record in the environment, destroying phase coherence between the two slit amplitudes regardless of human observation.",
+      answer:
+        "Physical entanglement/decoherence with the detector removes interference, not human consciousness.",
+    },
+    {
+      number: "03",
+      title: "Single-Electron Interference",
+      prompt:
+        "Why does firing electrons one by one disprove the idea that interference comes from electrons bumping into each other?",
+      solution:
+        "With only one electron in the apparatus at a time, there is no second electron to collide with—each electron's own probability amplitude passes through both slits and interferes with itself.",
+      answer: "Each individual electron interferes with itself via both slit amplitudes.",
+    },
   ],
   takeaways: [
     "Wave-particle duality applies to both light (photons) and matter (electrons).",

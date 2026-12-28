@@ -231,6 +231,62 @@ export const QM_LESSON_13: LessonData = {
       explanation:
         "Differentiating cos(3x) twice gives −9 cos(3x), so T̂ cos(3x) = (9ℏ²/2m) cos(3x).",
     },
+    {
+      id: "q7",
+      question:
+        "What is the momentum eigenvalue of the plane wave ψ(x) = e^(ikx) under p̂ₓ = −iℏ d/dx?",
+      options: [
+        { key: "A", text: "k" },
+        { key: "B", text: "ℏk" },
+        { key: "C", text: "−iℏk" },
+        { key: "D", text: "ℏk² / (2m)" },
+      ],
+      correctKey: "B",
+      explanation: "p̂ₓ e^(ikx) = (−iℏ)(ik) e^(ikx) = +ℏk e^(ikx).",
+    },
+    {
+      id: "q8",
+      question:
+        "If a system is in a superposition ψ = (1/√2)ψ₁ + (1/√2)ψ₂ of energy eigenstates E₁ and E₂, what can a single energy measurement return?",
+      options: [
+        { key: "A", text: "(E₁ + E₂)/2" },
+        { key: "B", text: "Either E₁ (50% probability) or E₂ (50% probability)" },
+        { key: "C", text: "E₁ − E₂" },
+        { key: "D", text: "0" },
+      ],
+      correctKey: "B",
+      explanation:
+        "A single measurement always yields one of the eigenvalues (E₁ or E₂), never their arithmetic mean.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Testing a Gaussian Under the Harmonic Oscillator Hamiltonian",
+      prompt:
+        "Given $\\hat{H} = -\\frac{\\hbar^2}{2m}\\frac{d^2}{dx^2} + \\frac{1}{2}m\\omega^2 x^2$, verify that $\\psi_0(x) = e^{-m\\omega x^2 / (2\\hbar)}$ is an eigenfunction and find $E_0$.",
+      solution:
+        "Let $\\alpha = m\\omega/(2\\hbar)$. Then $\\psi_0' = -2\\alpha x\\psi_0$ and $\\psi_0'' = (-2\\alpha + 4\\alpha^2 x^2)\\psi_0$. Multiplying by $-\\frac{\\hbar^2}{2m}$ gives $(\\frac{1}{2}\\hbar\\omega - \\frac{1}{2}m\\omega^2 x^2)\\psi_0$. Adding $V\\psi_0 = +\\frac{1}{2}m\\omega^2 x^2\\psi_0$ cancels $x^2$ and leaves $\\frac{1}{2}\\hbar\\omega\\,\\psi_0$.",
+      answer: "Yes, eigenvalue $E_0 = \\frac{1}{2}\\hbar\\omega$.",
+    },
+    {
+      number: "02",
+      title: "Checking Orthogonality on [0, L]",
+      prompt:
+        "Explain why $\\psi_1(x) = \\sqrt{2/L}\\sin(\\pi x/L)$ and $\\psi_2(x) = \\sqrt{2/L}\\sin(2\\pi x/L)$ satisfy $\\int_0^L \\psi_1(x)\\psi_2(x)\\,dx = 0$ by symmetry.",
+      solution:
+        "Relative to the box center $x = L/2$, $\\psi_1$ is **even** (symmetric) while $\\psi_2$ is **odd** (antisymmetric). Their product is odd around $L/2$, so the positive and negative halves cancel to zero.",
+      answer: "Integral $= 0$ (even $\\times$ odd symmetry around $L/2$).",
+    },
+    {
+      number: "03",
+      title: "When Is a Function NOT an Eigenfunction?",
+      prompt:
+        "Determine whether $\\psi(x) = e^{2x} + e^{-2x}$ is an eigenfunction of $\\hat{A} = d/dx$ and whether it is an eigenfunction of $\\hat{B} = d^2/dx^2$.",
+      solution:
+        "Under $d/dx$: $2e^{2x} - 2e^{-2x}$ (not a constant multiple of $\\psi$ → No). Under $d^2/dx^2$: $4e^{2x} + 4e^{-2x} = 4\\psi$ (Yes, eigenvalue $4$).",
+      answer: "No for $d/dx$; Yes for $d^2/dx^2$ (eigenvalue $4$).",
+    },
   ],
   takeaways: [
     "An eigenvalue equation has the form Âψ = aψ with constant eigenvalue a.",

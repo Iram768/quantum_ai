@@ -262,6 +262,65 @@ export const QM_LESSON_05: LessonData = {
       explanation:
         "Because electron wavelengths match atomic dimensions (~0.1 nm), wave interference governs atomic structure and chemical bonding.",
     },
+    {
+      id: "q7",
+      question:
+        "What is the de Broglie wavelength of an electron (mₑ = 9.109 × 10⁻³¹ kg) moving at 1.0 × 10⁶ m/s?",
+      options: [
+        { key: "A", text: "0.73 nm" },
+        { key: "B", text: "73 nm" },
+        { key: "C", text: "0.0073 nm" },
+        { key: "D", text: "7.3 m" },
+      ],
+      correctKey: "A",
+      explanation: "λ = h/(mₑv) = (6.626 × 10⁻³⁴) / (9.109 × 10⁻²⁵) ≈ 7.27 × 10⁻¹⁰ m ≈ 0.73 nm.",
+    },
+    {
+      id: "q8",
+      question:
+        "How does a de Broglie standing-wave picture explain quantized energies in an atom?",
+      options: [
+        {
+          key: "A",
+          text: "Only integer numbers of wavelengths fit without destructive self-interference",
+        },
+        { key: "B", text: "Electrons stop moving" },
+        { key: "C", text: "Gravity quantizes the orbit" },
+        { key: "D", text: "Planck's constant increases with radius" },
+      ],
+      correctKey: "A",
+      explanation:
+        "Waves that do not close constructively cancel themselves out, leaving only discrete allowed wavelengths/energies.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Accelerating Voltage and Electron Wavelength",
+      prompt:
+        "An electron in a Transmission Electron Microscope is accelerated from rest through $V = 100\\ \\text{V}$, gaining kinetic energy $K = eV = 1.602 \\times 10^{-17}\\ \\text{J}$. Calculate its non-relativistic de Broglie wavelength ($\\lambda = h / \\sqrt{2m_e K}$).",
+      solution:
+        "$p = \\sqrt{2m_e K} = \\sqrt{2(9.109 \\times 10^{-31})(1.602 \\times 10^{-17})} = 5.40 \\times 10^{-24}\\ \\text{kg}\\cdot\\text{m/s}$. $\\lambda = h / p = (6.626 \\times 10^{-34}) / (5.40 \\times 10^{-24}) \\approx 0.123\\ \\text{nm}$ ($1.23\\ \\text{\\AA}$).",
+      answer: "$0.123\\ \\text{nm}$ ($1.23\\ \\text{\\AA}$).",
+    },
+    {
+      number: "02",
+      title: "Thermal Neutron Diffraction",
+      prompt:
+        "A thermal neutron ($m_n = 1.675 \\times 10^{-27}\\ \\text{kg}$) moves at $2200\\ \\text{m/s}$. Calculate its de Broglie wavelength and explain why neutrons are useful for studying crystal structures.",
+      solution:
+        "$\\lambda = h / (m_n v) = (6.626 \\times 10^{-34}) / [(1.675 \\times 10^{-27})(2200)] \\approx 1.80 \\times 10^{-10}\\ \\text{m} = 0.180\\ \\text{nm}$, matching atomic spacings in crystals!",
+      answer: "$0.180\\ \\text{nm}$ (ideal for crystal diffraction).",
+    },
+    {
+      number: "03",
+      title: "Matter Waves vs. Water Waves",
+      prompt:
+        "Why is it inaccurate to describe an electron's de Broglie wave as a physical ripple in an invisible medium?",
+      solution:
+        "Matter waves do not oscillate in any material medium; $\\lambda = h/p$ characterizes the spatial periodicity of the quantum probability amplitude $\\psi(x)$.",
+      answer: "It is a quantum probability-amplitude wavelength, not a mechanical medium wave.",
+    },
   ],
   takeaways: [
     "Every moving particle has an associated de Broglie wavelength λ = h/p = h/(mv).",

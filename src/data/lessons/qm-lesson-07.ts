@@ -242,6 +242,66 @@ export const QM_LESSON_07: LessonData = {
       correctKey: "C",
       explanation: "Because E₁ ∝ 1/L², doubling L divides E₁ by 2² = 4.",
     },
+    {
+      id: "q7",
+      question:
+        "An atom absorbs a photon of wavelength λ = 400 nm (hc ≈ 1240 eV·nm). What energy gap ΔE did the atom bridge?",
+      options: [
+        { key: "A", text: "1.55 eV" },
+        { key: "B", text: "3.10 eV" },
+        { key: "C", text: "6.20 eV" },
+        { key: "D", text: "400 eV" },
+      ],
+      correctKey: "B",
+      explanation: "ΔE = hc/λ = 1240 / 400 = 3.10 eV.",
+    },
+    {
+      id: "q8",
+      question:
+        "Which statement accurately describes energy quantization across different quantum systems?",
+      options: [
+        { key: "A", text: "Every system in nature has Eₙ ∝ n²" },
+        {
+          key: "B",
+          text: "Energy level patterns depend on the confining potential V(x); free particles have continuous energies",
+        },
+        { key: "C", text: "All systems have evenly spaced levels" },
+        { key: "D", text: "Quantization only applies to photons" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Different potentials (box, harmonic oscillator, Coulomb atom) yield different discrete spectra, while unbound particles are continuous.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Frequency and Wavelength from ΔE",
+      prompt:
+        "A molecular electronic transition requires $\\Delta E = 4.00 \\times 10^{-19}\\ \\text{J}$. Calculate the absorbed photon's frequency $f$ and wavelength $\\lambda$.",
+      solution:
+        "$f = \\Delta E / h = (4.00 \\times 10^{-19}) / (6.626 \\times 10^{-34}) = 6.04 \\times 10^{14}\\ \\text{Hz}$. $\\lambda = c / f = (2.998 \\times 10^8) / (6.04 \\times 10^{14}) = 496\\ \\text{nm}$ (blue-green).",
+      answer: "$f = 6.04 \\times 10^{14}\\ \\text{Hz}$, $\\lambda = 496\\ \\text{nm}$.",
+    },
+    {
+      number: "02",
+      title: "1D Box Ground-State Energy",
+      prompt:
+        "Calculate the ground-state ($n=1$) energy in eV of an electron in a $1.0\\ \\text{nm}$ ($1.0 \\times 10^{-9}\\ \\text{m}$) 1D box.",
+      solution:
+        "$E_1 = h^2 / (8 m_e L^2) = (6.626 \\times 10^{-34})^2 / [8 (9.109 \\times 10^{-31})(1.0 \\times 10^{-9})^2] = 6.02 \\times 10^{-20}\\ \\text{J} = 0.376\\ \\text{eV}$.",
+      answer: "$0.376\\ \\text{eV}$ ($6.02 \\times 10^{-20}\\ \\text{J}$).",
+    },
+    {
+      number: "03",
+      title: "Why Photon Energy ≠ Single State Energy",
+      prompt:
+        "Explain why an emission line in an atomic spectrum measures $|E_f - E_i|$ rather than $E_f$ alone.",
+      solution:
+        "A photon carries away only the *difference* in energy between the initial and final stationary states by conservation of energy: $hf = E_i - E_f$.",
+      answer:
+        "Spectroscopy measures energy differences $\\Delta E$, not absolute single-level energies.",
+    },
   ],
   takeaways: [
     "Unconfined particles have continuous energies; confined particles have discrete (quantized) energy levels.",

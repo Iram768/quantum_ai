@@ -231,6 +231,60 @@ export const QM_LESSON_08: LessonData = {
       explanation:
         "Because the Schrödinger equation is linear, linear combinations of solutions are also solutions.",
     },
+    {
+      id: "q7",
+      question: "If ψ(x) = 3 + 4i at a certain point, what is |ψ(x)|² = ψ*ψ?",
+      options: [
+        { key: "A", text: "7" },
+        { key: "B", text: "25" },
+        { key: "C", text: "−7 + 24i" },
+        { key: "D", text: "5" },
+      ],
+      correctKey: "B",
+      explanation: "ψ* = 3 − 4i, so ψ*ψ = (3 − 4i)(3 + 4i) = 9 + 16 = 25.",
+    },
+    {
+      id: "q8",
+      question:
+        "How many interior nodes does the 1D box wavefunction ψ₃(x) = √(2/L) sin(3πx/L) have on (0, L)?",
+      options: [
+        { key: "A", text: "1" },
+        { key: "B", text: "2" },
+        { key: "C", text: "3" },
+        { key: "D", text: "4" },
+      ],
+      correctKey: "B",
+      explanation:
+        "sin(3πx/L) = 0 inside (0, L) at x = L/3 and x = 2L/3 (n − 1 = 2 interior nodes).",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Complex Conjugate Modulus",
+      prompt: "Given $\\psi(x) = (2 - i)e^{ikx}$, compute $\\psi^*(x)$ and $|\\psi(x)|^2$.",
+      solution:
+        "$\\psi^*(x) = (2 + i)e^{-ikx}$. Multiplying: $|\\psi(x)|^2 = (2+i)(2-i)e^{-ikx}e^{ikx} = (4 + 1)(1) = 5$.",
+      answer: "$\\psi^*(x) = (2+i)e^{-ikx}$, $|\\psi(x)|^2 = 5$.",
+    },
+    {
+      number: "02",
+      title: "Testing Boundary Conditions",
+      prompt:
+        "Why is $\\psi(x) = \\cos(\\pi x / L)$ NOT an acceptable eigenfunction for an infinite potential well on $[0, L]$?",
+      solution:
+        "An infinite wall at $x=0$ and $x=L$ requires $\\psi(0) = \\psi(L) = 0$, whereas $\\cos(0) = 1 \\ne 0$ and $\\cos(\\pi) = -1 \\ne 0$.",
+      answer: "It fails the boundary conditions $\\psi(0) = \\psi(L) = 0$.",
+    },
+    {
+      number: "03",
+      title: "Constructive vs. Destructive Superposition",
+      prompt:
+        "At a point $x_0$, $\\psi_A(x_0) = +0.4$ and $\\psi_B(x_0) = +0.4$. Compare $|\\psi_A + \\psi_B|^2$ with $|\\psi_A - \\psi_B|^2$.",
+      solution:
+        "$|\\psi_A + \\psi_B|^2 = (0.8)^2 = 0.64$ (constructive reinforcement), whereas $|\\psi_A - \\psi_B|^2 = 0^2 = 0$ (destructive cancellation).",
+      answer: "$0.64$ (constructive) vs. $0$ (destructive).",
+    },
   ],
   takeaways: [
     "The wavefunction ψ is a probability amplitude containing all information about a quantum state.",

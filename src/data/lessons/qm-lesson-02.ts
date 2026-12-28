@@ -227,6 +227,71 @@ export const QM_LESSON_02: LessonData = {
       explanation:
         "At macroscopic scales, quantum effects are negligible and classical mechanics is extraordinarily accurate.",
     },
+    {
+      id: "q7",
+      question: "What does Bohr's correspondence principle state?",
+      options: [
+        {
+          key: "A",
+          text: "Quantum mechanics must disagree with classical mechanics at all scales",
+        },
+        {
+          key: "B",
+          text: "Quantum predictions must smoothly reproduce classical results in the limit of large masses or large quantum numbers",
+        },
+        { key: "C", text: "Classical trajectories are exact for electrons" },
+        { key: "D", text: "Planck's constant equals 1" },
+      ],
+      correctKey: "B",
+      explanation:
+        "At macroscopic scales and high quantum numbers, discrete quantum steps blend into continuous classical behaviour.",
+    },
+    {
+      id: "q8",
+      question:
+        "If a quantum system is prepared in a state ψ, does quantum mechanics say the outcome is completely random without any pattern?",
+      options: [
+        { key: "A", text: "Yes, all outcomes have equal probability" },
+        {
+          key: "B",
+          text: "No—ψ determines exact, reproducible probabilities for each possible measurement result",
+        },
+        { key: "C", text: "Yes, energy is never conserved" },
+        { key: "D", text: "No, classical Newton's laws apply" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Quantum theory predicts precise probability distributions, even though single events can be probabilistic.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Deterministic vs. Probabilistic Prediction",
+      prompt:
+        "You fire an electron and a golf ball through identical narrow apertures. Compare how classical and quantum mechanics predict where each lands on a distant screen.",
+      solution:
+        "For the golf ball, $\\lambda = h/p$ is tiny ($\\sim 10^{-34}\\ \\text{m}$), so a classical deterministic trajectory hits one narrow spot. For the electron, $\\lambda$ is comparable to atomic apertures, producing a spread-out quantum probability distribution.",
+      answer: "Golf ball: classical trajectory; electron: quantum probability distribution.",
+    },
+    {
+      number: "02",
+      title: "Zero-Point Energy in a Nanoscale Box",
+      prompt:
+        "Explain why a classical marble can rest at $E = 0$ at the bottom of a box, whereas a confined electron cannot.",
+      solution:
+        "Confining an electron to width $L$ forces $\\Delta x \\le L$, which by $\\Delta x\\,\\Delta p \\ge \\hbar/2$ forces nonzero momentum spread and nonzero ground-state energy $E_1 = h^2/(8mL^2) > 0$.",
+      answer: "Quantum confinement imposes nonzero zero-point kinetic energy $E_1 > 0$.",
+    },
+    {
+      number: "03",
+      title: "Correspondence Limit of Energy Levels",
+      prompt:
+        "For a particle in a 1D box ($E_n = n^2 E_1$), calculate the fractional spacing $(E_{n+1} - E_n)/E_n$ for $n = 1$ versus $n = 1000$.",
+      solution:
+        "$(E_{n+1} - E_n)/E_n = \\frac{(n+1)^2 - n^2}{n^2} = \\frac{2n + 1}{n^2}$. For $n=1$: $3$ ($300\\%$ jump); for $n=1000$: $0.002$ ($0.2\\%$—nearly continuous!).",
+      answer: "$300\\%$ at $n=1$ vs. $0.2\\%$ at $n=1000$ (approaching classical continuity).",
+    },
   ],
   takeaways: [
     "Classical mechanics uses deterministic trajectories (x, p) and continuous energies.",

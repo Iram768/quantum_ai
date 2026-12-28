@@ -144,7 +144,7 @@ export const MODULES: StudyModule[] = [
     overviewDescription:
       "Understand how quantum mechanics describes electrons in atoms. Learn about quantum numbers, atomic orbitals, electron configurations, and the probability distributions of electrons.",
     lessons: 13,
-    duration: "2–3 weeks",
+    duration: "3–4 weeks",
     visual: "1s, 2p and 3d atomic orbitals showing symmetry, phase sign and nodal planes",
     visualCaption:
       "The 1s orbital is spherical with no angular nodes, the 2p orbital has one nodal plane separating opposite phases, and the 3d orbital has two nodal planes producing four lobes.",
@@ -251,7 +251,7 @@ export const MODULES: StudyModule[] = [
     overviewDescription:
       "Connect molecular structure with electronic behaviour. Explore molecular geometry, hybridization, polarity, electron density, conjugation, resonance, and aromaticity.",
     lessons: 13,
-    duration: "2–3 weeks",
+    duration: "3–4 weeks",
     visual: "Tetrahedral molecular geometry alongside covalent electron density contours",
     visualCaption:
       "Three-dimensional geometry (such as the 109.5° tetrahedral angle in CH₄) emerges directly from the spatial arrangement of electron density ρ(r) around bonded nuclei.",

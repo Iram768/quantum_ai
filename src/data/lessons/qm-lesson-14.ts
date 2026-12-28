@@ -225,6 +225,63 @@ export const QM_LESSON_14: LessonData = {
       explanation:
         "Just as in probability theory, variance is ⟨A²⟩ − ⟨A⟩², and ΔA is its square root.",
     },
+    {
+      id: "q7",
+      question:
+        "What is the normalization constant N for ψ(x) = N e^(−x/a) on [0, ∞) (and 0 for x < 0)? (Hint: ∫₀^∞ e^(−2x/a) dx = a/2)",
+      options: [
+        { key: "A", text: "√(a/2)" },
+        { key: "B", text: "√(2/a)" },
+        { key: "C", text: "2/a" },
+        { key: "D", text: "1/a" },
+      ],
+      correctKey: "B",
+      explanation: "N² (a/2) = 1 ⟹ N = √(2/a).",
+    },
+    {
+      id: "q8",
+      question:
+        "Why does normalization NOT change the physical shape or relative probabilities of a wavefunction?",
+      options: [
+        {
+          key: "A",
+          text: "It multiplies ψ by a constant N so total probability equals 1 while preserving all ratios |ψ(x₁)|² / |ψ(x₂)|²",
+        },
+        { key: "B", text: "It removes all nodes" },
+        { key: "C", text: "It changes the energy eigenvalue" },
+        { key: "D", text: "It sets ⟨x⟩ = 0" },
+      ],
+      correctKey: "A",
+      explanation: "Normalization only sets the overall amplitude scale factor so ∫|ψ|² dx = 1.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Normalizing a Polynomial on [0, 1]",
+      prompt: "Normalize $\\phi(x) = x(1 - x)$ on $[0, 1]$ (and $0$ outside).",
+      solution:
+        "$\\int_0^1 x^2(1-x)^2\\,dx = \\int_0^1 (x^2 - 2x^3 + x^4)\\,dx = \\frac{1}{3} - \\frac{2}{4} + \\frac{1}{5} = \\frac{1}{30}$. Thus $N^2 / 30 = 1 \\implies N = \\sqrt{30}$.",
+      answer: "$\\psi(x) = \\sqrt{30}\\,x(1-x)$ on $[0, 1]$.",
+    },
+    {
+      number: "02",
+      title: "Momentum Expectation Value of a Real Standing Wave",
+      prompt:
+        "For any real bound-state wavefunction $\\psi_n(x) = \\sqrt{2/L}\\sin(n\\pi x/L)$, show that $\\langle p_x \\rangle = 0$.",
+      solution:
+        "$\\langle p_x \\rangle = -i\\hbar\\int_0^L \\psi_n(x)\\psi_n'(x)\\,dx = -i\\hbar\\left[\\frac{1}{2}\\psi_n(x)^2\\right]_0^L = 0$ (because $\\psi_n(0) = \\psi_n(L) = 0$; a standing wave moves equally left and right).",
+      answer: "$\\langle p_x \\rangle = 0$.",
+    },
+    {
+      number: "03",
+      title: "Average Value vs. Most Probable Value",
+      prompt:
+        "For $n=2$ in a 1D box on $[0, L]$, contrast $\\langle x \\rangle$ with the most probable positions $x_{\\text{mp}}$.",
+      solution:
+        "$\\langle x \\rangle = L/2$ by symmetry, even though $|\\psi_2(L/2)|^2 = 0$; the most probable positions are the two peaks at $x_{\\text{mp}} = L/4$ and $3L/4$.",
+      answer: "$\\langle x \\rangle = L/2$, whereas $x_{\\text{mp}} = L/4, 3L/4$.",
+    },
   ],
   takeaways: [
     "Normalization scales ψ so that ∫ |ψ(x)|² dx = 1.",

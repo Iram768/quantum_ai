@@ -172,7 +172,9 @@ describe("module 2 complete lesson library (14 lessons)", () => {
     expect(QM_LESSON_14.next).toBeUndefined();
     expect(QM_LESSON_14.continueModule?.params?.["moduleId"]).toBe("atomic-structure");
     for (const lesson of all14) {
-      expect(lesson.quiz).toHaveLength(6);
+      expect(lesson.quiz.length).toBeGreaterThanOrEqual(8);
+      expect(lesson.workedExamples.length).toBeGreaterThanOrEqual(3);
+      expect(lesson.practiceProblems?.length ?? 0).toBeGreaterThanOrEqual(3);
       const interactiveCount = lesson.sections
         .flatMap((s) => s.blocks)
         .filter((b) => b.kind === "interactive").length;

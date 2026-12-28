@@ -236,6 +236,62 @@ export const QM_LESSON_04: LessonData = {
       correctKey: "A",
       explanation: "Einstein explained the photoelectric effect in 1905 using light quanta.",
     },
+    {
+      id: "q7",
+      question:
+        "A metal has threshold frequency f₀ = 5.0 × 10¹⁴ Hz. What is its work function φ in Joules?",
+      options: [
+        { key: "A", text: "3.31 × 10⁻¹⁹ J" },
+        { key: "B", text: "1.33 × 10⁻⁴⁸ J" },
+        { key: "C", text: "7.55 × 10⁴⁷ J" },
+        { key: "D", text: "5.00 × 10⁻¹⁴ J" },
+      ],
+      correctKey: "A",
+      explanation: "φ = hf₀ = (6.626 × 10⁻³⁴)(5.0 × 10¹⁴) = 3.31 × 10⁻¹⁹ J.",
+    },
+    {
+      id: "q8",
+      question: "What does the slope of a graph of K_max versus incident frequency f equal?",
+      options: [
+        { key: "A", text: "Work function φ" },
+        { key: "B", text: "Planck's constant h" },
+        { key: "C", text: "Threshold frequency f₀" },
+        { key: "D", text: "Speed of light c" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Since K_max = hf − φ, plotting K_max vs. f gives a straight line with slope h and y-intercept −φ.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Stopping Potential Calculation",
+      prompt:
+        "UV light of wavelength $\\lambda = 250\\ \\text{nm}$ ($hc \\approx 1240\\ \\text{eV}\\cdot\\text{nm}$) strikes a sodium surface ($\\phi = 2.28\\ \\text{eV}$). Find $K_{\\max}$ in eV and the stopping potential $V_s$ in volts.",
+      solution:
+        "$E = 1240 / 250 = 4.96\\ \\text{eV}$. $K_{\\max} = 4.96 - 2.28 = 2.68\\ \\text{eV}$. Since $K_{\\max} = e V_s$, $V_s = 2.68\\ \\text{V}$.",
+      answer: "$K_{\\max} = 2.68\\ \\text{eV}$, $V_s = 2.68\\ \\text{V}$.",
+    },
+    {
+      number: "02",
+      title: "Threshold Wavelength of Cesium",
+      prompt:
+        "Cesium has work function $\\phi = 2.14\\ \\text{eV}$. Find its threshold frequency $f_0$ and threshold wavelength $\\lambda_0$.",
+      solution:
+        "$\\lambda_0 = hc / \\phi = 1239.84 / 2.14 \\approx 579\\ \\text{nm}$ (yellow-green light). $f_0 = c / \\lambda_0 \\approx 5.18 \\times 10^{14}\\ \\text{Hz}$.",
+      answer: "$f_0 = 5.18 \\times 10^{14}\\ \\text{Hz}$, $\\lambda_0 = 579\\ \\text{nm}$.",
+    },
+    {
+      number: "03",
+      title: "Intensity vs. Frequency Comparison",
+      prompt:
+        "A dim blue beam ($f > f_0$) ejects electrons, while a blindingly bright red beam ($f < f_0$) ejects none. Explain why.",
+      solution:
+        "Each red photon carries $hf < \\phi$, so no single photon can free an electron regardless of photon count; each blue photon carries $hf > \\phi$, ejecting electrons immediately even at low intensity.",
+      answer:
+        "Individual photon energy $hf$ must exceed $\\phi$; brightness only changes photon count.",
+    },
   ],
   takeaways: [
     "Light transfers energy in discrete photons of energy E = hf.",

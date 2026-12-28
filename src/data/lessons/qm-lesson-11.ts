@@ -243,6 +243,66 @@ export const QM_LESSON_11: LessonData = {
       explanation:
         "Static molecular orbitals are stationary solutions of the time-independent Schrödinger equation Ĥψ = Eψ.",
     },
+    {
+      id: "q7",
+      question: "What is the Bohr beat frequency at which a superposition of E₁ and E₂ oscillates?",
+      options: [
+        { key: "A", text: "(E₂ + E₁) / h" },
+        { key: "B", text: "(E₂ − E₁) / h" },
+        { key: "C", text: "E₁ / ℏ" },
+        { key: "D", text: "0 Hz" },
+      ],
+      correctKey: "B",
+      explanation:
+        "The interference cross-term in |c₁Ψ₁ + c₂Ψ₂|² oscillates at angular frequency (E₂ − E₁)/ℏ, i.e., f = (E₂ − E₁)/h.",
+    },
+    {
+      id: "q8",
+      question: "Why does the factor i = √(−1) appear in the TDSE iℏ ∂Ψ/∂t = ĤΨ?",
+      options: [
+        { key: "A", text: "So probabilities decay to zero" },
+        {
+          key: "B",
+          text: "It produces unitary complex phase rotation e^(−iEt/ℏ) that conserves total probability ∫|Ψ|² dx = 1",
+        },
+        { key: "C", text: "Because energy is imaginary" },
+        { key: "D", text: "To make Ψ discontinuous" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Without i, solutions would grow or decay exponentially rather than conserving total probability.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Time-Dependent Phase Evaluation",
+      prompt:
+        "Write the full time-dependent stationary state $\\Psi_1(x, t)$ for a 1D box ground state with energy $E_1$, and show explicitly that $\\int_0^L |\\Psi_1(x, t)|^2\\,dx = 1$ at all times $t$.",
+      solution:
+        "$\\Psi_1(x,t) = \\sqrt{2/L}\\sin(\\pi x/L)e^{-iE_1 t/\\hbar}$. Taking $|\\Psi_1|^2 = \\Psi_1^*\\Psi_1$ cancels $e^{+iE_1 t/\\hbar}e^{-iE_1 t/\\hbar} = 1$, leaving $\\int_0^L (2/L)\\sin^2(\\pi x/L)\\,dx = 1$ independent of $t$.",
+      answer:
+        "$\\Psi_1(x,t) = \\sqrt{2/L}\\sin(\\pi x/L)e^{-iE_1 t/\\hbar}$; norm $= 1$ for all $t$.",
+    },
+    {
+      number: "02",
+      title: "Period of a Superposition Beat",
+      prompt:
+        "Two molecular states differ by $\\Delta E = 1.0\\ \\text{eV}$ ($1.602 \\times 10^{-19}\\ \\text{J}$). Calculate the oscillation period $T = h / \\Delta E$ of their superposition probability density.",
+      solution:
+        "$T = (6.626 \\times 10^{-34}) / (1.602 \\times 10^{-19}) \\approx 4.14 \\times 10^{-15}\\ \\text{s}$ ($4.14\\ \\text{femtoseconds}$—the timescale of electronic motion!).",
+      answer: "$4.14\\ \\text{fs}$.",
+    },
+    {
+      number: "03",
+      title: "Why Static Orbitals Do Not Radiate",
+      prompt:
+        "Explain why an electron in an atomic stationary state does not emit light continuously, whereas a superposition of $1s$ and $2p$ oscillates like an electric dipole.",
+      solution:
+        "A single stationary eigenstate has static $|\\Psi|^2$, so its charge distribution does not accelerate or oscillate. A superposition creates an oscillating charge cloud at $(E_2 - E_1)/h$ that couples to electromagnetic radiation.",
+      answer:
+        "Single eigenstates have static $|\\Psi|^2$; superpositions have oscillating charge density.",
+    },
   ],
   takeaways: [
     "The TDSE iℏ ∂Ψ/∂t = ĤΨ governs general quantum time evolution.",

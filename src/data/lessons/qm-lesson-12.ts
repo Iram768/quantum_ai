@@ -242,6 +242,63 @@ export const QM_LESSON_12: LessonData = {
       correctKey: "B",
       explanation: "Just like K = p²/(2m) classically, T̂ = p̂ₓ²/(2m) = −(ℏ²/2m) d²/dx².",
     },
+    {
+      id: "q7",
+      question: "What is the result of applying p̂ₓ = −iℏ d/dx to ψ(x) = e^(i 5x)?",
+      options: [
+        { key: "A", text: "5ℏ e^(i 5x)" },
+        { key: "B", text: "−5iℏ e^(i 5x)" },
+        { key: "C", text: "−5ℏ e^(i 5x)" },
+        { key: "D", text: "0" },
+      ],
+      correctKey: "A",
+      explanation: "(−iℏ)(i·5 e^(i5x)) = −i²·5ℏ e^(i5x) = +5ℏ e^(i5x).",
+    },
+    {
+      id: "q8",
+      question: "Why must quantum operators representing physical observables be linear?",
+      options: [
+        { key: "A", text: "So every graph is a straight line" },
+        {
+          key: "B",
+          text: "So they preserve the superposition principle: Â(c₁ψ₁ + c₂ψ₂) = c₁Âψ₁ + c₂Âψ₂",
+        },
+        { key: "C", text: "So they always commute with x̂" },
+        { key: "D", text: "So eigenvalues are zero" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Linearity ensures operators act consistently across superpositions of quantum states.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Applying Position and Momentum Operators",
+      prompt:
+        "Apply $\\hat{x}$ and $\\hat{p}_x = -i\\hbar\\frac{d}{dx}$ separately to $\\psi(x) = x^3$.",
+      solution:
+        "$\\hat{x}(x^3) = x \\cdot x^3 = x^4$. $\\hat{p}_x(x^3) = -i\\hbar(3x^2) = -3i\\hbar x^2$.",
+      answer: "$\\hat{x}\\psi = x^4$; $\\hat{p}_x\\psi = -3i\\hbar x^2$.",
+    },
+    {
+      number: "02",
+      title: "Testing Linearity of an Operator",
+      prompt:
+        "Show why $\\hat{A}\\psi = \\frac{d\\psi}{dx}$ is linear, whereas $\\hat{B}\\psi = \\psi^2$ is nonlinear.",
+      solution:
+        "$\\frac{d}{dx}(c_1\\psi_1 + c_2\\psi_2) = c_1\\psi_1' + c_2\\psi_2'$ (linear). $(c_1\\psi_1 + c_2\\psi_2)^2 = c_1^2\\psi_1^2 + 2c_1c_2\\psi_1\\psi_2 + c_2^2\\psi_2^2 \\ne c_1\\psi_1^2 + c_2\\psi_2^2$ (nonlinear).",
+      answer: "$d/dx$ obeys superposition; squaring does not.",
+    },
+    {
+      number: "03",
+      title: "Commutator of Position and Kinetic Energy",
+      prompt:
+        "Since $[\\hat{x}, \\hat{p}_x] = i\\hbar \\ne 0$, can a particle ever simultaneously have an exact position and an exact kinetic energy?",
+      solution:
+        "Because $\\hat{T} = \\hat{p}_x^2/(2m)$ fails to commute with $\\hat{x}$ ($[\\hat{x}, \\hat{p}_x^2] = 2i\\hbar\\hat{p}_x \\ne 0$), position and kinetic energy are incompatible observables.",
+      answer: "No—$[\\hat{x}, \\hat{T}] \\ne 0$.",
+    },
   ],
   takeaways: [
     "Every measurable observable corresponds to a linear, Hermitian operator.",

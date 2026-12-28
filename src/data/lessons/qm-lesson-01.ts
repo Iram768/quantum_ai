@@ -286,6 +286,67 @@ export const QM_LESSON_01: LessonData = {
       explanation:
         "Understanding chemical bonds, reactivity, and molecular properties relies directly on quantum mechanics.",
     },
+    {
+      id: "q7",
+      question:
+        "What did atomic line spectra (such as hydrogen's Balmer lines) reveal about atoms?",
+      options: [
+        { key: "A", text: "Atoms emit every possible continuous colour equally" },
+        {
+          key: "B",
+          text: "Electrons in atoms can only transition between discrete allowed energy levels",
+        },
+        { key: "C", text: "Protons orbit electrons" },
+        { key: "D", text: "Light has zero energy" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Sharp emission lines occur only at frequencies matching discrete energy differences ΔE = hf.",
+    },
+    {
+      id: "q8",
+      question:
+        "Who introduced the wave equation that describes stationary and time-dependent quantum states?",
+      options: [
+        { key: "A", text: "Erwin Schrödinger" },
+        { key: "B", text: "John Dalton" },
+        { key: "C", text: "Michael Faraday" },
+        { key: "D", text: "Robert Boyle" },
+      ],
+      correctKey: "A",
+      explanation: "Erwin Schrödinger formulated the wave equation in 1926.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Ultraviolet Catastrophe Concept",
+      prompt:
+        "Explain in 2–3 sentences why classical physics predicted infinite high-frequency radiation from a hot cavity, and how Planck's hypothesis $E = nhf$ resolved it.",
+      solution:
+        "Classical equipartition assigned $k_B T$ of average energy to every electromagnetic mode, causing total energy to diverge as frequency $f \\to \\infty$. Planck restricted energy exchange to discrete quanta $hf$; when $hf \\gg k_B T$, high-frequency modes cannot be thermally excited, eliminating the divergence.",
+      answer:
+        "Quantizing oscillator energy ($E = nhf$) suppresses high-frequency modes when $hf \\gg k_B T$.",
+    },
+    {
+      number: "02",
+      title: "Connecting Length Scales to Quantum Effects",
+      prompt:
+        "Compare the size of a water molecule ($\\sim 0.28\\ \\text{nm}$) to a human hair ($\\sim 70\\ \\mu\\text{m}$). Why does quantum mechanics govern the former but not the latter?",
+      solution:
+        "Ratio $= 70 \\times 10^{-6} / (0.28 \\times 10^{-9}) = 2.5 \\times 10^5$. At the $0.28\\ \\text{nm}$ molecular scale, electron de Broglie wavelengths match bond lengths, making wave interference and energy quantization dominant.",
+      answer:
+        "Molecular scale is $2.5 \\times 10^5$ times smaller, matching electron matter wavelengths.",
+    },
+    {
+      number: "03",
+      title: "From Quantum Mechanics to Molecular Orbitals",
+      prompt:
+        "Explain why describing electrons as quantum probability distributions rather than fixed planetary tracks is essential for understanding covalent bonds.",
+      solution:
+        "Fixed tracks cannot overlap constructively between two nuclei. Quantum wavefunctions delocalize across multiple nuclei and interfere constructively (bonding) or destructively (antibonding).",
+      answer: "Delocalized wavefunctions allow constructive orbital overlap between nuclei.",
+    },
   ],
   takeaways: [
     "Quantum mechanics describes matter and energy at atomic and subatomic scales.",

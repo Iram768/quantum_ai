@@ -225,6 +225,65 @@ export const QM_LESSON_09: LessonData = {
       explanation:
         "Multiplying a complex number by its conjugate ψ*ψ cancels the imaginary phase and yields |ψ|² ≥ 0.",
     },
+    {
+      id: "q7",
+      question:
+        "Why is the probability of finding a 1D particle at ONE exact geometric point x = x₀ equal to zero?",
+      options: [
+        { key: "A", text: "Because |ψ(x₀)|² is always zero" },
+        {
+          key: "B",
+          text: "Because a single point has interval width dx = 0, so ∫ₓ₀ˣ⁰ |ψ(x)|² dx = 0",
+        },
+        { key: "C", text: "Because electrons never stay in 1D" },
+        { key: "D", text: "Because ψ is imaginary" },
+      ],
+      correctKey: "B",
+      explanation:
+        "Finite probability requires integrating probability density over a finite interval [a, b] or volume V.",
+    },
+    {
+      id: "q8",
+      question: "For ψ₁(x) = √(2/L) sin(πx/L) on [0, L], where is |ψ₁(x)|² greatest?",
+      options: [
+        { key: "A", text: "At x = 0 and x = L" },
+        { key: "B", text: "At the midpoint x = L/2" },
+        { key: "C", text: "At x = L/4" },
+        { key: "D", text: "Everywhere equally" },
+      ],
+      correctKey: "B",
+      explanation: "sin²(πx/L) reaches its maximum value of 1 at x = L/2.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Probability in the Middle Half of a Box",
+      prompt:
+        "For the ground state $\\psi_1(x) = \\sqrt{2/L}\\sin(\\pi x/L)$ on $[0, L]$, calculate $P(L/4 \\le x \\le 3L/4)$ using $\\int \\sin^2(u)\\,du = \\frac{u}{2} - \\frac{\\sin(2u)}{4}$.",
+      solution:
+        "Substitute $u = \\pi x / L$ ($dx = (L/\\pi)\\,du$): $P = \\frac{2}{\\pi}\\left[\\frac{u}{2} - \\frac{\\sin(2u)}{4}\\right]_{\\pi/4}^{3\\pi/4} = \\frac{2}{\\pi}\\left(\\frac{\\pi}{4} + \\frac{1}{2}\\right) = \\frac{1}{2} + \\frac{1}{\\pi} \\approx 0.818$ ($81.8\\%$).",
+      answer: "$\\frac{1}{2} + \\frac{1}{\\pi} \\approx 81.8\\%$.",
+    },
+    {
+      number: "02",
+      title: "Probability Density Units in 1D vs. 3D",
+      prompt:
+        "If a 1D wavefunction is normalized in nanometers, what are the units of $|\\psi(x)|^2$? Can $|\\psi(x)|^2$ exceed $1\\ \\text{nm}^{-1}$?",
+      solution:
+        "Units are $\\text{nm}^{-1}$. Yes—if a particle is localized in a narrow $0.2\\ \\text{nm}$ well, $|\\psi|^2$ can easily reach $5\\text{–}10\\ \\text{nm}^{-1}$ as long as $\\int |\\psi|^2\\,dx = 1$.",
+      answer: "$\\text{nm}^{-1}$; yes, density can exceed $1$ in narrow regions.",
+    },
+    {
+      number: "03",
+      title: "Distinguishing Density from Orbital Contours",
+      prompt:
+        "Explain how a 3D electron cloud density $|\\psi(x,y,z)|^2$ differs from a solid orbital boundary surface.",
+      solution:
+        "$|\\psi|^2$ is a continuous scalar field defined at every point in 3D space; an orbital boundary surface is a chosen contour (e.g., enclosing 90% of total probability) drawn to visualize its shape.",
+      answer:
+        "$|\\psi|^2$ is a continuous 3D field; orbital surfaces are 90% probability contours.",
+    },
   ],
   takeaways: [
     "By the Born rule, |ψ|² = ψ*ψ is the probability density, never negative.",

@@ -251,6 +251,66 @@ export const QM_LESSON_10: LessonData = {
       explanation:
         "Imposing boundary conditions and normalizability restricts solutions to discrete eigenvalues Eₙ.",
     },
+    {
+      id: "q7",
+      question:
+        "What does the potential energy V(x) in the Schrödinger equation represent for a molecule?",
+      options: [
+        { key: "A", text: "Only the kinetic energy of electrons" },
+        { key: "B", text: "Electrostatic attractions to nuclei and repulsions between charges" },
+        { key: "C", text: "The speed of light" },
+        { key: "D", text: "The probability density" },
+      ],
+      correctKey: "B",
+      explanation:
+        "V(x) encodes the physical force environment (such as nuclear Coulomb attractions) experienced by the electron.",
+    },
+    {
+      id: "q8",
+      question: "For a harmonic oscillator potential V(x) = ½kx², what does solving Ĥψ = Eψ yield?",
+      options: [
+        { key: "A", text: "Continuous energies down to zero" },
+        {
+          key: "B",
+          text: "Equally spaced discrete energy levels Eₙ = (n + ½)ℏω with nonzero zero-point energy",
+        },
+        { key: "C", text: "Negative kinetic energy" },
+        { key: "D", text: "Zero wavefunction everywhere" },
+      ],
+      correctKey: "B",
+      explanation:
+        "The quantum harmonic oscillator has evenly spaced levels starting at E₀ = ½ℏω > 0.",
+    },
+  ],
+  practiceProblems: [
+    {
+      number: "01",
+      title: "Checking a Free-Particle Exponential",
+      prompt:
+        "Verify that $\\psi(x) = A e^{ikx}$ satisfies $-\\frac{\\hbar^2}{2m}\\psi''(x) = E\\psi(x)$ (with $V=0$) and find $E$.",
+      solution:
+        "$\\psi'(x) = ik\\psi(x)$ and $\\psi''(x) = (ik)^2\\psi(x) = -k^2\\psi(x)$. Substituting gives $-\\frac{\\hbar^2}{2m}(-k^2\\psi) = \\frac{\\hbar^2 k^2}{2m}\\psi$, so $E = \\frac{\\hbar^2 k^2}{2m}$.",
+      answer: "$E = \\dfrac{\\hbar^2 k^2}{2m}$.",
+    },
+    {
+      number: "02",
+      title: "Why Curvature Cannot Be Infinite",
+      prompt:
+        "Explain why a wavefunction $\\psi(x)$ cannot have a sharp kink (discontinuous first derivative) where $V(x)$ is finite.",
+      solution:
+        "A kink in $\\psi'(x)$ produces an infinite spike in $\\psi''(x)$, which would require infinite kinetic energy in $-\\frac{\\hbar^2}{2m}\\psi''(x)$ unless $V(x)$ has an infinite delta-function spike.",
+      answer: "Infinite curvature would imply infinite kinetic energy.",
+    },
+    {
+      number: "03",
+      title: "Comparing Box Widths",
+      prompt:
+        "If an electron is placed in a $0.5\\ \\text{nm}$ box vs. a $1.0\\ \\text{nm}$ box, which has sharper curvature in its $n=1$ ground state and higher kinetic energy?",
+      solution:
+        "In the $0.5\\ \\text{nm}$ box, $\\sin(\\pi x/L)$ bends twice as sharply ($k = \\pi/L$ doubles), giving $4\\times$ higher kinetic energy.",
+      answer:
+        "The narrower $0.5\\ \\text{nm}$ box has sharper curvature and $4\\times$ higher energy.",
+    },
   ],
   takeaways: [
     "The 1D time-independent Schrödinger equation is −(ℏ²/2m) d²ψ/dx² + V(x)ψ = Eψ.",
