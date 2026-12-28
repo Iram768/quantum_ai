@@ -31,6 +31,17 @@ import {
 } from "./FunctionDemos";
 import { EigenTransformationExplorer, MatrixOperationsLab } from "./LinearAlgebraDemos";
 import {
+  AntibondingOrbitalViewerDemo,
+  BondingOrbitalViewerDemo,
+  H2MoExplorerDemo,
+  MoDiagramGeneratorDemo,
+  MolecularOrbital3DViewer,
+  OrbitalOverlapLab,
+  PotentialEnergyCurveDemo,
+  VbVsMoExplorerDemo,
+  WaveInterferenceMoDemo,
+} from "./MolecularOrbitalDemos";
+import {
   DotProductExplorer,
   PartialSurfaceExplorer,
   VectorAdditionDemo,
@@ -284,6 +295,15 @@ export function LessonBlockRenderer({ block }: { block: LessonContentBlock }) {
       if (block.widget === "orbital-3d-viewer") return <Orbital3DViewer />;
       if (block.widget === "electron-config-builder") return <ElectronConfigBuilderDemo />;
       if (block.widget === "radial-distribution-plot") return <RadialDistributionPlotDemo />;
+      if (block.widget === "potential-energy-curve") return <PotentialEnergyCurveDemo />;
+      if (block.widget === "vb-vs-mo-explorer") return <VbVsMoExplorerDemo />;
+      if (block.widget === "orbital-overlap-lab") return <OrbitalOverlapLab />;
+      if (block.widget === "wave-interference-mo") return <WaveInterferenceMoDemo />;
+      if (block.widget === "bonding-orbital-viewer") return <BondingOrbitalViewerDemo />;
+      if (block.widget === "antibonding-orbital-viewer") return <AntibondingOrbitalViewerDemo />;
+      if (block.widget === "mo-3d-viewer") return <MolecularOrbital3DViewer />;
+      if (block.widget === "mo-diagram-generator") return <MoDiagramGeneratorDemo />;
+      if (block.widget === "h2-mo-explorer") return <H2MoExplorerDemo />;
       return null;
   }
 }

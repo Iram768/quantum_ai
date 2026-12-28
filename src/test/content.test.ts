@@ -19,6 +19,15 @@ import { DIFFERENTIATION_INTEGRATION_LESSON } from "@/data/lessons/differentiati
 import { EIGENVALUES_LESSON } from "@/data/lessons/eigenvalues-eigenvectors-lesson";
 import { FUNCTIONS_LESSON } from "@/data/lessons/functions-lesson";
 import { MATRICES_LESSON } from "@/data/lessons/matrices-lesson";
+import { MO_LESSON_01 } from "@/data/lessons/mo-lesson-01";
+import { MO_LESSON_02 } from "@/data/lessons/mo-lesson-02";
+import { MO_LESSON_03 } from "@/data/lessons/mo-lesson-03";
+import { MO_LESSON_04 } from "@/data/lessons/mo-lesson-04";
+import { MO_LESSON_05 } from "@/data/lessons/mo-lesson-05";
+import { MO_LESSON_06 } from "@/data/lessons/mo-lesson-06";
+import { MO_LESSON_07 } from "@/data/lessons/mo-lesson-07";
+import { MO_LESSON_08 } from "@/data/lessons/mo-lesson-08";
+import { MO_LESSON_09 } from "@/data/lessons/mo-lesson-09";
 import { PARTIAL_DERIVATIVES_LESSON } from "@/data/lessons/partial-derivatives-lesson";
 import { PROBABILITY_LESSON } from "@/data/lessons/probability-lesson";
 import { QM_LESSON_01 } from "@/data/lessons/qm-lesson-01";
@@ -183,6 +192,40 @@ describe("module 2 complete lesson library (14 lessons)", () => {
   });
 });
 
+describe("module 4 part 1 lesson library (lessons 1–9)", () => {
+  const first9 = [
+    MO_LESSON_01,
+    MO_LESSON_02,
+    MO_LESSON_03,
+    MO_LESSON_04,
+    MO_LESSON_05,
+    MO_LESSON_06,
+    MO_LESSON_07,
+    MO_LESSON_08,
+    MO_LESSON_09,
+  ];
+
+  it("has Module 4 Lessons 1–9 active with >= 2 demos, >= 8 quiz, >= 4 worked examples, >= 5 misconceptions, >= 3 practice problems", () => {
+    const mod4 = getModule("molecular-orbital-theory");
+    const mod4Detail = getModuleDetail("molecular-orbital-theory");
+    expect(first9.map((l) => l.title)).toEqual(mod4?.lessonTitles.slice(0, 9));
+    expect(mod4Detail?.lessons.slice(0, 9).every((l) => Boolean(l.href))).toBe(true);
+    expect(mod4Detail?.lessons.slice(9).every((l) => !l.href)).toBe(true);
+    expect(MO_LESSON_01.previous).toBeUndefined();
+    expect(MO_LESSON_09.next).toBeUndefined();
+    for (const lesson of first9) {
+      expect(lesson.quiz.length).toBeGreaterThanOrEqual(8);
+      expect(lesson.workedExamples.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.misconceptions.length).toBeGreaterThanOrEqual(5);
+      expect(lesson.practiceProblems?.length ?? 0).toBeGreaterThanOrEqual(3);
+      const interactiveCount = lesson.sections
+        .flatMap((s) => s.blocks)
+        .filter((b) => b.kind === "interactive").length;
+      expect(interactiveCount).toBeGreaterThanOrEqual(2);
+    }
+  });
+});
+
 describe("module 3 complete lesson library (13 lessons)", () => {
   const all13 = [
     ATOM_LESSON_01,
@@ -212,6 +255,40 @@ describe("module 3 complete lesson library (13 lessons)", () => {
       expect(lesson.quiz.length).toBeGreaterThanOrEqual(8);
       expect(lesson.workedExamples.length).toBeGreaterThanOrEqual(3);
       expect(lesson.misconceptions.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.practiceProblems?.length ?? 0).toBeGreaterThanOrEqual(3);
+      const interactiveCount = lesson.sections
+        .flatMap((s) => s.blocks)
+        .filter((b) => b.kind === "interactive").length;
+      expect(interactiveCount).toBeGreaterThanOrEqual(2);
+    }
+  });
+});
+
+describe("module 4 part 1 lesson library (lessons 1–9)", () => {
+  const first9 = [
+    MO_LESSON_01,
+    MO_LESSON_02,
+    MO_LESSON_03,
+    MO_LESSON_04,
+    MO_LESSON_05,
+    MO_LESSON_06,
+    MO_LESSON_07,
+    MO_LESSON_08,
+    MO_LESSON_09,
+  ];
+
+  it("has Module 4 Lessons 1–9 active with >= 2 demos, >= 8 quiz, >= 4 worked examples, >= 5 misconceptions, >= 3 practice problems", () => {
+    const mod4 = getModule("molecular-orbital-theory");
+    const mod4Detail = getModuleDetail("molecular-orbital-theory");
+    expect(first9.map((l) => l.title)).toEqual(mod4?.lessonTitles.slice(0, 9));
+    expect(mod4Detail?.lessons.slice(0, 9).every((l) => Boolean(l.href))).toBe(true);
+    expect(mod4Detail?.lessons.slice(9).every((l) => !l.href)).toBe(true);
+    expect(MO_LESSON_01.previous).toBeUndefined();
+    expect(MO_LESSON_09.next).toBeUndefined();
+    for (const lesson of first9) {
+      expect(lesson.quiz.length).toBeGreaterThanOrEqual(8);
+      expect(lesson.workedExamples.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.misconceptions.length).toBeGreaterThanOrEqual(5);
       expect(lesson.practiceProblems?.length ?? 0).toBeGreaterThanOrEqual(3);
       const interactiveCount = lesson.sections
         .flatMap((s) => s.blocks)

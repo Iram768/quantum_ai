@@ -70,6 +70,20 @@ describe("App routing", () => {
     for (const lessonRoute of module3LessonRoutes) {
       expect(router.matchRoutes(lessonRoute).at(-1)?.routeId).toBe(lessonRoute);
     }
+    const module4Part1Routes = [
+      "/modules/molecular-orbital-theory/why-chemical-bonds-form",
+      "/modules/molecular-orbital-theory/vb-vs-mo-theory",
+      "/modules/molecular-orbital-theory/atomic-orbital-overlap",
+      "/modules/molecular-orbital-theory/constructive-and-destructive-interference",
+      "/modules/molecular-orbital-theory/bonding-orbitals",
+      "/modules/molecular-orbital-theory/antibonding-orbitals",
+      "/modules/molecular-orbital-theory/sigma-and-pi-orbitals",
+      "/modules/molecular-orbital-theory/mo-energy-diagrams",
+      "/modules/molecular-orbital-theory/mo-theory-h2",
+    ];
+    for (const lessonRoute of module4Part1Routes) {
+      expect(router.matchRoutes(lessonRoute).at(-1)?.routeId).toBe(lessonRoute);
+    }
     for (const mod of MODULES) {
       const matches = router.matchRoutes(`/modules/${mod.slug}`);
       expect(matches.at(-1)?.routeId).toBe("/modules/$moduleId");

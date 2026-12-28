@@ -39,6 +39,15 @@ import { Route as ModulesMathematicalFoundationsPartialDerivativesRouteImport } 
 import { Route as ModulesMathematicalFoundationsProbabilityRouteImport } from './routes/modules.mathematical-foundations.probability'
 import { Route as ModulesMathematicalFoundationsVectorsScalarsRouteImport } from './routes/modules.mathematical-foundations.vectors-scalars'
 import { Route as ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport } from './routes/modules.mathematical-foundations.waves-frequency-wavelength-amplitude'
+import { Route as ModulesMolecularOrbitalTheoryAntibondingOrbitalsRouteImport } from './routes/modules.molecular-orbital-theory.antibonding-orbitals'
+import { Route as ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRouteImport } from './routes/modules.molecular-orbital-theory.atomic-orbital-overlap'
+import { Route as ModulesMolecularOrbitalTheoryBondingOrbitalsRouteImport } from './routes/modules.molecular-orbital-theory.bonding-orbitals'
+import { Route as ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRouteImport } from './routes/modules.molecular-orbital-theory.constructive-and-destructive-interference'
+import { Route as ModulesMolecularOrbitalTheoryMoEnergyDiagramsRouteImport } from './routes/modules.molecular-orbital-theory.mo-energy-diagrams'
+import { Route as ModulesMolecularOrbitalTheoryMoTheoryH2RouteImport } from './routes/modules.molecular-orbital-theory.mo-theory-h2'
+import { Route as ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRouteImport } from './routes/modules.molecular-orbital-theory.sigma-and-pi-orbitals'
+import { Route as ModulesMolecularOrbitalTheoryVbVsMoTheoryRouteImport } from './routes/modules.molecular-orbital-theory.vb-vs-mo-theory'
+import { Route as ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRouteImport } from './routes/modules.molecular-orbital-theory.why-chemical-bonds-form'
 import { Route as ModulesQuantumMechanicsClassicalVsQuantumPhysicsRouteImport } from './routes/modules.quantum-mechanics.classical-vs-quantum-physics'
 import { Route as ModulesQuantumMechanicsDeBroglieWavelengthRouteImport } from './routes/modules.quantum-mechanics.de-broglie-wavelength'
 import { Route as ModulesQuantumMechanicsEigenvaluesEigenfunctionsRouteImport } from './routes/modules.quantum-mechanics.eigenvalues-eigenfunctions'
@@ -231,6 +240,62 @@ const ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute =
       getParentRoute: () => rootRouteImport,
     } as any,
   )
+const ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute =
+  ModulesMolecularOrbitalTheoryAntibondingOrbitalsRouteImport.update({
+    id: '/modules/molecular-orbital-theory/antibonding-orbitals',
+    path: '/modules/molecular-orbital-theory/antibonding-orbitals',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute =
+  ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRouteImport.update({
+    id: '/modules/molecular-orbital-theory/atomic-orbital-overlap',
+    path: '/modules/molecular-orbital-theory/atomic-orbital-overlap',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheoryBondingOrbitalsRoute =
+  ModulesMolecularOrbitalTheoryBondingOrbitalsRouteImport.update({
+    id: '/modules/molecular-orbital-theory/bonding-orbitals',
+    path: '/modules/molecular-orbital-theory/bonding-orbitals',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute =
+  ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRouteImport.update(
+    {
+      id: '/modules/molecular-orbital-theory/constructive-and-destructive-interference',
+      path: '/modules/molecular-orbital-theory/constructive-and-destructive-interference',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
+const ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute =
+  ModulesMolecularOrbitalTheoryMoEnergyDiagramsRouteImport.update({
+    id: '/modules/molecular-orbital-theory/mo-energy-diagrams',
+    path: '/modules/molecular-orbital-theory/mo-energy-diagrams',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheoryMoTheoryH2Route =
+  ModulesMolecularOrbitalTheoryMoTheoryH2RouteImport.update({
+    id: '/modules/molecular-orbital-theory/mo-theory-h2',
+    path: '/modules/molecular-orbital-theory/mo-theory-h2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute =
+  ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRouteImport.update({
+    id: '/modules/molecular-orbital-theory/sigma-and-pi-orbitals',
+    path: '/modules/molecular-orbital-theory/sigma-and-pi-orbitals',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute =
+  ModulesMolecularOrbitalTheoryVbVsMoTheoryRouteImport.update({
+    id: '/modules/molecular-orbital-theory/vb-vs-mo-theory',
+    path: '/modules/molecular-orbital-theory/vb-vs-mo-theory',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute =
+  ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRouteImport.update({
+    id: '/modules/molecular-orbital-theory/why-chemical-bonds-form',
+    path: '/modules/molecular-orbital-theory/why-chemical-bonds-form',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute =
   ModulesQuantumMechanicsClassicalVsQuantumPhysicsRouteImport.update({
     id: '/modules/quantum-mechanics/classical-vs-quantum-physics',
@@ -349,6 +414,15 @@ export interface FileRoutesByFullPath {
   '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
   '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  '/modules/molecular-orbital-theory/antibonding-orbitals': typeof ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute
+  '/modules/molecular-orbital-theory/atomic-orbital-overlap': typeof ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute
+  '/modules/molecular-orbital-theory/bonding-orbitals': typeof ModulesMolecularOrbitalTheoryBondingOrbitalsRoute
+  '/modules/molecular-orbital-theory/constructive-and-destructive-interference': typeof ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute
+  '/modules/molecular-orbital-theory/mo-energy-diagrams': typeof ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute
+  '/modules/molecular-orbital-theory/mo-theory-h2': typeof ModulesMolecularOrbitalTheoryMoTheoryH2Route
+  '/modules/molecular-orbital-theory/sigma-and-pi-orbitals': typeof ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute
+  '/modules/molecular-orbital-theory/vb-vs-mo-theory': typeof ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute
+  '/modules/molecular-orbital-theory/why-chemical-bonds-form': typeof ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute
   '/modules/quantum-mechanics/classical-vs-quantum-physics': typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
   '/modules/quantum-mechanics/de-broglie-wavelength': typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
   '/modules/quantum-mechanics/eigenvalues-eigenfunctions': typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
@@ -395,6 +469,15 @@ export interface FileRoutesByTo {
   '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
   '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  '/modules/molecular-orbital-theory/antibonding-orbitals': typeof ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute
+  '/modules/molecular-orbital-theory/atomic-orbital-overlap': typeof ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute
+  '/modules/molecular-orbital-theory/bonding-orbitals': typeof ModulesMolecularOrbitalTheoryBondingOrbitalsRoute
+  '/modules/molecular-orbital-theory/constructive-and-destructive-interference': typeof ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute
+  '/modules/molecular-orbital-theory/mo-energy-diagrams': typeof ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute
+  '/modules/molecular-orbital-theory/mo-theory-h2': typeof ModulesMolecularOrbitalTheoryMoTheoryH2Route
+  '/modules/molecular-orbital-theory/sigma-and-pi-orbitals': typeof ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute
+  '/modules/molecular-orbital-theory/vb-vs-mo-theory': typeof ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute
+  '/modules/molecular-orbital-theory/why-chemical-bonds-form': typeof ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute
   '/modules/quantum-mechanics/classical-vs-quantum-physics': typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
   '/modules/quantum-mechanics/de-broglie-wavelength': typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
   '/modules/quantum-mechanics/eigenvalues-eigenfunctions': typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
@@ -442,6 +525,15 @@ export interface FileRoutesById {
   '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
   '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  '/modules/molecular-orbital-theory/antibonding-orbitals': typeof ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute
+  '/modules/molecular-orbital-theory/atomic-orbital-overlap': typeof ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute
+  '/modules/molecular-orbital-theory/bonding-orbitals': typeof ModulesMolecularOrbitalTheoryBondingOrbitalsRoute
+  '/modules/molecular-orbital-theory/constructive-and-destructive-interference': typeof ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute
+  '/modules/molecular-orbital-theory/mo-energy-diagrams': typeof ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute
+  '/modules/molecular-orbital-theory/mo-theory-h2': typeof ModulesMolecularOrbitalTheoryMoTheoryH2Route
+  '/modules/molecular-orbital-theory/sigma-and-pi-orbitals': typeof ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute
+  '/modules/molecular-orbital-theory/vb-vs-mo-theory': typeof ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute
+  '/modules/molecular-orbital-theory/why-chemical-bonds-form': typeof ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute
   '/modules/quantum-mechanics/classical-vs-quantum-physics': typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
   '/modules/quantum-mechanics/de-broglie-wavelength': typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
   '/modules/quantum-mechanics/eigenvalues-eigenfunctions': typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
@@ -490,6 +582,15 @@ export interface FileRouteTypes {
     | '/modules/mathematical-foundations/probability'
     | '/modules/mathematical-foundations/vectors-scalars'
     | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+    | '/modules/molecular-orbital-theory/antibonding-orbitals'
+    | '/modules/molecular-orbital-theory/atomic-orbital-overlap'
+    | '/modules/molecular-orbital-theory/bonding-orbitals'
+    | '/modules/molecular-orbital-theory/constructive-and-destructive-interference'
+    | '/modules/molecular-orbital-theory/mo-energy-diagrams'
+    | '/modules/molecular-orbital-theory/mo-theory-h2'
+    | '/modules/molecular-orbital-theory/sigma-and-pi-orbitals'
+    | '/modules/molecular-orbital-theory/vb-vs-mo-theory'
+    | '/modules/molecular-orbital-theory/why-chemical-bonds-form'
     | '/modules/quantum-mechanics/classical-vs-quantum-physics'
     | '/modules/quantum-mechanics/de-broglie-wavelength'
     | '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
@@ -536,6 +637,15 @@ export interface FileRouteTypes {
     | '/modules/mathematical-foundations/probability'
     | '/modules/mathematical-foundations/vectors-scalars'
     | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+    | '/modules/molecular-orbital-theory/antibonding-orbitals'
+    | '/modules/molecular-orbital-theory/atomic-orbital-overlap'
+    | '/modules/molecular-orbital-theory/bonding-orbitals'
+    | '/modules/molecular-orbital-theory/constructive-and-destructive-interference'
+    | '/modules/molecular-orbital-theory/mo-energy-diagrams'
+    | '/modules/molecular-orbital-theory/mo-theory-h2'
+    | '/modules/molecular-orbital-theory/sigma-and-pi-orbitals'
+    | '/modules/molecular-orbital-theory/vb-vs-mo-theory'
+    | '/modules/molecular-orbital-theory/why-chemical-bonds-form'
     | '/modules/quantum-mechanics/classical-vs-quantum-physics'
     | '/modules/quantum-mechanics/de-broglie-wavelength'
     | '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
@@ -582,6 +692,15 @@ export interface FileRouteTypes {
     | '/modules/mathematical-foundations/probability'
     | '/modules/mathematical-foundations/vectors-scalars'
     | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+    | '/modules/molecular-orbital-theory/antibonding-orbitals'
+    | '/modules/molecular-orbital-theory/atomic-orbital-overlap'
+    | '/modules/molecular-orbital-theory/bonding-orbitals'
+    | '/modules/molecular-orbital-theory/constructive-and-destructive-interference'
+    | '/modules/molecular-orbital-theory/mo-energy-diagrams'
+    | '/modules/molecular-orbital-theory/mo-theory-h2'
+    | '/modules/molecular-orbital-theory/sigma-and-pi-orbitals'
+    | '/modules/molecular-orbital-theory/vb-vs-mo-theory'
+    | '/modules/molecular-orbital-theory/why-chemical-bonds-form'
     | '/modules/quantum-mechanics/classical-vs-quantum-physics'
     | '/modules/quantum-mechanics/de-broglie-wavelength'
     | '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
@@ -629,6 +748,15 @@ export interface RootRouteChildren {
   ModulesMathematicalFoundationsProbabilityRoute: typeof ModulesMathematicalFoundationsProbabilityRoute
   ModulesMathematicalFoundationsVectorsScalarsRoute: typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute: typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute: typeof ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute
+  ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute: typeof ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute
+  ModulesMolecularOrbitalTheoryBondingOrbitalsRoute: typeof ModulesMolecularOrbitalTheoryBondingOrbitalsRoute
+  ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute: typeof ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute
+  ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute: typeof ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute
+  ModulesMolecularOrbitalTheoryMoTheoryH2Route: typeof ModulesMolecularOrbitalTheoryMoTheoryH2Route
+  ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute: typeof ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute
+  ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute: typeof ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute
+  ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute: typeof ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute
   ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute: typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
   ModulesQuantumMechanicsDeBroglieWavelengthRoute: typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
   ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute: typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
@@ -857,6 +985,69 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/modules/molecular-orbital-theory/antibonding-orbitals': {
+      id: '/modules/molecular-orbital-theory/antibonding-orbitals'
+      path: '/modules/molecular-orbital-theory/antibonding-orbitals'
+      fullPath: '/modules/molecular-orbital-theory/antibonding-orbitals'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryAntibondingOrbitalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/atomic-orbital-overlap': {
+      id: '/modules/molecular-orbital-theory/atomic-orbital-overlap'
+      path: '/modules/molecular-orbital-theory/atomic-orbital-overlap'
+      fullPath: '/modules/molecular-orbital-theory/atomic-orbital-overlap'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/bonding-orbitals': {
+      id: '/modules/molecular-orbital-theory/bonding-orbitals'
+      path: '/modules/molecular-orbital-theory/bonding-orbitals'
+      fullPath: '/modules/molecular-orbital-theory/bonding-orbitals'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryBondingOrbitalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/constructive-and-destructive-interference': {
+      id: '/modules/molecular-orbital-theory/constructive-and-destructive-interference'
+      path: '/modules/molecular-orbital-theory/constructive-and-destructive-interference'
+      fullPath: '/modules/molecular-orbital-theory/constructive-and-destructive-interference'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/mo-energy-diagrams': {
+      id: '/modules/molecular-orbital-theory/mo-energy-diagrams'
+      path: '/modules/molecular-orbital-theory/mo-energy-diagrams'
+      fullPath: '/modules/molecular-orbital-theory/mo-energy-diagrams'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryMoEnergyDiagramsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/mo-theory-h2': {
+      id: '/modules/molecular-orbital-theory/mo-theory-h2'
+      path: '/modules/molecular-orbital-theory/mo-theory-h2'
+      fullPath: '/modules/molecular-orbital-theory/mo-theory-h2'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryMoTheoryH2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/sigma-and-pi-orbitals': {
+      id: '/modules/molecular-orbital-theory/sigma-and-pi-orbitals'
+      path: '/modules/molecular-orbital-theory/sigma-and-pi-orbitals'
+      fullPath: '/modules/molecular-orbital-theory/sigma-and-pi-orbitals'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/vb-vs-mo-theory': {
+      id: '/modules/molecular-orbital-theory/vb-vs-mo-theory'
+      path: '/modules/molecular-orbital-theory/vb-vs-mo-theory'
+      fullPath: '/modules/molecular-orbital-theory/vb-vs-mo-theory'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryVbVsMoTheoryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/molecular-orbital-theory/why-chemical-bonds-form': {
+      id: '/modules/molecular-orbital-theory/why-chemical-bonds-form'
+      path: '/modules/molecular-orbital-theory/why-chemical-bonds-form'
+      fullPath: '/modules/molecular-orbital-theory/why-chemical-bonds-form'
+      preLoaderRoute: typeof ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/modules/quantum-mechanics/classical-vs-quantum-physics': {
       id: '/modules/quantum-mechanics/classical-vs-quantum-physics'
       path: '/modules/quantum-mechanics/classical-vs-quantum-physics'
@@ -1012,6 +1203,24 @@ const rootRouteChildren: RootRouteChildren = {
     ModulesMathematicalFoundationsVectorsScalarsRoute,
   ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute:
     ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute,
+  ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute:
+    ModulesMolecularOrbitalTheoryAntibondingOrbitalsRoute,
+  ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute:
+    ModulesMolecularOrbitalTheoryAtomicOrbitalOverlapRoute,
+  ModulesMolecularOrbitalTheoryBondingOrbitalsRoute:
+    ModulesMolecularOrbitalTheoryBondingOrbitalsRoute,
+  ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute:
+    ModulesMolecularOrbitalTheoryConstructiveAndDestructiveInterferenceRoute,
+  ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute:
+    ModulesMolecularOrbitalTheoryMoEnergyDiagramsRoute,
+  ModulesMolecularOrbitalTheoryMoTheoryH2Route:
+    ModulesMolecularOrbitalTheoryMoTheoryH2Route,
+  ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute:
+    ModulesMolecularOrbitalTheorySigmaAndPiOrbitalsRoute,
+  ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute:
+    ModulesMolecularOrbitalTheoryVbVsMoTheoryRoute,
+  ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute:
+    ModulesMolecularOrbitalTheoryWhyChemicalBondsFormRoute,
   ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute:
     ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute,
   ModulesQuantumMechanicsDeBroglieWavelengthRoute:

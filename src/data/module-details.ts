@@ -574,7 +574,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
     eyebrow: "MODULE 04 · CORE FOCUS",
     title: "Molecular Orbital Theory",
     introParagraphs: [
-      "Atoms form molecules by combining their atomic orbitals. Molecular orbital theory explains how these combinations produce bonding and antibonding orbitals, determine molecular stability, and influence magnetic properties.",
+      "Chemical bonding is one of the most important ideas in chemistry. Molecular Orbital Theory provides a quantum mechanical way to understand how atoms combine to form molecules.",
+      "When atoms approach one another, their atomic orbitals interact and combine to form molecular orbitals. These orbitals can be bonding or antibonding, depending on their wavefunction combinations. In Part 1 (Lessons 1–9, now available), you will build the physical and mathematical foundations of MO theory, master orbital overlap and wave interference, construct MO energy diagrams including s–p mixing, and apply the theory to H₂.",
     ],
     lessonCount: 18,
     duration: "3–4 weeks",
@@ -595,73 +596,82 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         number: "01",
         title: "Why Do Atoms Form Chemical Bonds?",
         description:
-          "See how sharing electrons in lower-energy molecular states stabilizes atoms relative to isolated species.",
+          "Analyze total molecular energy T_e + V_en + V_ee + V_nn, the Born–Oppenheimer approximation, and potential energy curves.",
         topic: "Bonding Basics",
         plannedRoute: "/modules/molecular-orbital-theory/why-chemical-bonds-form",
+        href: "/modules/molecular-orbital-theory/why-chemical-bonds-form",
       },
       {
         number: "02",
         title: "Valence Bond Theory Versus Molecular Orbital Theory",
         description:
-          "Compare localized electron-pair bonding with delocalized molecular orbitals spanning an entire molecule.",
+          "Compare localized electron-pair bonding with delocalized molecular orbitals, and see why MO theory predicts O₂ paramagnetism.",
         topic: "Bonding Theories",
         plannedRoute: "/modules/molecular-orbital-theory/vb-vs-mo-theory",
+        href: "/modules/molecular-orbital-theory/vb-vs-mo-theory",
       },
       {
         number: "03",
         title: "Atomic Orbital Overlap",
         description:
-          "Explore the energy and symmetry conditions required for two atomic orbitals to interact effectively.",
+          "Explore the overlap integral S_AB, orbital symmetry, energy matching, and why certain pairs have zero overlap.",
         topic: "LCAO",
         plannedRoute: "/modules/molecular-orbital-theory/atomic-orbital-overlap",
+        href: "/modules/molecular-orbital-theory/atomic-orbital-overlap",
       },
       {
         number: "04",
         title: "Constructive and Destructive Wave Interference",
         description:
-          "Understand how in-phase orbital addition builds electron density while out-of-phase subtraction creates a node.",
+          "Derive |φ_A ± φ_B|² and see how the interference cross-term builds bonding density or carves out a nodal plane.",
         topic: "Wave Interference",
         plannedRoute: "/modules/molecular-orbital-theory/constructive-and-destructive-interference",
+        href: "/modules/molecular-orbital-theory/constructive-and-destructive-interference",
       },
       {
         number: "05",
         title: "Formation of Bonding Orbitals",
         description:
-          "Analyze why bonding molecular orbitals concentrate electron density between nuclei and sit lower in energy.",
+          "Analyze LCAO bonding combinations σ₁ₛ and σ₂ₚ and why both potential and kinetic energy lower E₊.",
         topic: "Molecular Orbitals",
         plannedRoute: "/modules/molecular-orbital-theory/bonding-orbitals",
+        href: "/modules/molecular-orbital-theory/bonding-orbitals",
       },
       {
         number: "06",
         title: "Formation of Antibonding Orbitals",
         description:
-          "Examine how nodal planes between nuclei raise the energy of antibonding (σ* and π*) orbitals.",
+          "Examine destructive ψ₋ combinations, internuclear nodal planes, asymmetric energy splitting, and σ*/π* notation.",
         topic: "Molecular Orbitals",
         plannedRoute: "/modules/molecular-orbital-theory/antibonding-orbitals",
+        href: "/modules/molecular-orbital-theory/antibonding-orbitals",
       },
       {
         number: "07",
         title: "Sigma and Pi Molecular Orbitals",
         description:
-          "Distinguish head-on σ overlap from side-by-side π overlap in terms of symmetry around the bond axis.",
+          "Distinguish head-on σ cylindrical symmetry from side-by-side π orbitals with axial nodal planes in 3D.",
         topic: "Molecular Orbitals",
         plannedRoute: "/modules/molecular-orbital-theory/sigma-and-pi-orbitals",
+        href: "/modules/molecular-orbital-theory/sigma-and-pi-orbitals",
       },
       {
         number: "08",
         title: "Molecular Orbital Energy Diagrams",
         description:
-          "Learn the step-by-step rules for drawing and filling MO energy-level diagrams.",
+          "Construct diatomic MO diagrams for H₂ through F₂ and understand how s–p mixing flips σ₂ₚ and π₂ₚ.",
         topic: "MO Diagrams",
         plannedRoute: "/modules/molecular-orbital-theory/mo-energy-diagrams",
+        href: "/modules/molecular-orbital-theory/mo-energy-diagrams",
       },
       {
         number: "09",
         title: "Electronic Configuration of H₂",
         description:
-          "Apply MO theory to the simplest molecule, H₂, and see why two 1s electrons form a stable single bond.",
+          "Apply MO theory to H₂, calculate bond order (N_b − N_a)/2 = 1, and connect E(R) to dissociation and VB theory.",
         topic: "Diatomic Molecules",
         plannedRoute: "/modules/molecular-orbital-theory/mo-theory-h2",
+        href: "/modules/molecular-orbital-theory/mo-theory-h2",
       },
       {
         number: "10",

@@ -112,7 +112,16 @@ export type LessonContentBlock =
         | "stern-gerlach-spin"
         | "orbital-3d-viewer"
         | "electron-config-builder"
-        | "radial-distribution-plot";
+        | "radial-distribution-plot"
+        | "potential-energy-curve"
+        | "vb-vs-mo-explorer"
+        | "orbital-overlap-lab"
+        | "wave-interference-mo"
+        | "bonding-orbital-viewer"
+        | "antibonding-orbital-viewer"
+        | "mo-3d-viewer"
+        | "mo-diagram-generator"
+        | "h2-mo-explorer";
     }
   | { kind: "subheading"; text: string };
 
