@@ -284,7 +284,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Meet the wavefunction ψ(x) and learn what its sign, nodes, and amplitude tell us about a quantum state.",
         topic: "Wavefunctions",
         plannedRoute: "/modules/quantum-mechanics/wavefunctions",
-        href: "/modules/quantum-mechanics/wavefunctions",
       },
       {
         number: "09",
@@ -293,7 +292,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Understand Born's interpretation linking |ψ(x)|² to the probability of locating a particle in space.",
         topic: "Probability",
         plannedRoute: "/modules/quantum-mechanics/probability-density",
-        href: "/modules/quantum-mechanics/probability-density",
       },
       {
         number: "10",
@@ -302,7 +300,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Introduce the central wave equation of quantum mechanics relating kinetic energy, potential energy, and total energy.",
         topic: "Schrödinger Equation",
         plannedRoute: "/modules/quantum-mechanics/schrodinger-equation",
-        href: "/modules/quantum-mechanics/schrodinger-equation",
       },
       {
         number: "11",
@@ -312,7 +309,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         topic: "Schrödinger Equation",
         plannedRoute:
           "/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations",
-        href: "/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations",
       },
       {
         number: "12",
@@ -321,7 +317,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Learn how measurable physical quantities such as momentum and energy are represented by mathematical operators.",
         topic: "Operators",
         plannedRoute: "/modules/quantum-mechanics/operators-observables",
-        href: "/modules/quantum-mechanics/operators-observables",
       },
       {
         number: "13",
@@ -330,7 +325,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Connect linear algebra from Module 1 to quantum measurements through the eigenvalue equation Ĥψ = Eψ.",
         topic: "Operators",
         plannedRoute: "/modules/quantum-mechanics/eigenvalues-eigenfunctions",
-        href: "/modules/quantum-mechanics/eigenvalues-eigenfunctions",
       },
       {
         number: "14",
@@ -339,7 +333,6 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Ensure total probability equals one and calculate average measurable values from a normalized wavefunction.",
         topic: "Wavefunctions",
         plannedRoute: "/modules/quantum-mechanics/normalization-expectation-values",
-        href: "/modules/quantum-mechanics/normalization-expectation-values",
       },
     ],
     visualTopics: [

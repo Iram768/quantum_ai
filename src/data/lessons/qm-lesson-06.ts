@@ -76,6 +76,10 @@ export const QM_LESSON_06: LessonData = {
             },
           ],
         },
+        {
+          kind: "paragraph",
+          text: "A related **energy–time uncertainty relation**, $\\Delta E\\,\\Delta t \\gtrsim \\hbar / 2$, connects the energy width $\\Delta E$ of an unstable state to its lifetime $\\Delta t$. Note carefully that in standard quantum mechanics, time $t$ is a parameter rather than a measurement operator like $\\hat{x}$ or $\\hat{p}_x$, so this relation describes how fast a state's observables evolve rather than an operator commutator.",
+        },
       ],
     },
     {
@@ -288,10 +292,9 @@ export const QM_LESSON_06: LessonData = {
       href: "/modules/quantum-mechanics/quantization-of-energy",
     },
     {
-      moduleLabel: "Module 2 · Lesson 12",
+      moduleLabel: "Module 2 · Lesson 12 (Coming Soon)",
       title: "Operators and Observables",
       description: "Learn the commutator [x̂, p̂ₓ] = iℏ behind the uncertainty principle.",
-      href: "/modules/quantum-mechanics/operators-observables",
     },
   ],
   references: [
