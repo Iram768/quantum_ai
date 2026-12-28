@@ -26,6 +26,20 @@ import { Route as ModulesMathematicalFoundationsPartialDerivativesRouteImport } 
 import { Route as ModulesMathematicalFoundationsProbabilityRouteImport } from './routes/modules.mathematical-foundations.probability'
 import { Route as ModulesMathematicalFoundationsVectorsScalarsRouteImport } from './routes/modules.mathematical-foundations.vectors-scalars'
 import { Route as ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport } from './routes/modules.mathematical-foundations.waves-frequency-wavelength-amplitude'
+import { Route as ModulesQuantumMechanicsClassicalVsQuantumPhysicsRouteImport } from './routes/modules.quantum-mechanics.classical-vs-quantum-physics'
+import { Route as ModulesQuantumMechanicsDeBroglieWavelengthRouteImport } from './routes/modules.quantum-mechanics.de-broglie-wavelength'
+import { Route as ModulesQuantumMechanicsEigenvaluesEigenfunctionsRouteImport } from './routes/modules.quantum-mechanics.eigenvalues-eigenfunctions'
+import { Route as ModulesQuantumMechanicsNormalizationExpectationValuesRouteImport } from './routes/modules.quantum-mechanics.normalization-expectation-values'
+import { Route as ModulesQuantumMechanicsOperatorsObservablesRouteImport } from './routes/modules.quantum-mechanics.operators-observables'
+import { Route as ModulesQuantumMechanicsPhotoelectricEffectRouteImport } from './routes/modules.quantum-mechanics.photoelectric-effect'
+import { Route as ModulesQuantumMechanicsProbabilityDensityRouteImport } from './routes/modules.quantum-mechanics.probability-density'
+import { Route as ModulesQuantumMechanicsQuantizationOfEnergyRouteImport } from './routes/modules.quantum-mechanics.quantization-of-energy'
+import { Route as ModulesQuantumMechanicsSchrodingerEquationRouteImport } from './routes/modules.quantum-mechanics.schrodinger-equation'
+import { Route as ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRouteImport } from './routes/modules.quantum-mechanics.time-dependent-time-independent-schrodinger-equations'
+import { Route as ModulesQuantumMechanicsUncertaintyPrincipleRouteImport } from './routes/modules.quantum-mechanics.uncertainty-principle'
+import { Route as ModulesQuantumMechanicsWaveParticleDualityRouteImport } from './routes/modules.quantum-mechanics.wave-particle-duality'
+import { Route as ModulesQuantumMechanicsWavefunctionsRouteImport } from './routes/modules.quantum-mechanics.wavefunctions'
+import { Route as ModulesQuantumMechanicsWhatIsQuantumMechanicsRouteImport } from './routes/modules.quantum-mechanics.what-is-quantum-mechanics'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -124,6 +138,92 @@ const ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute =
       getParentRoute: () => rootRouteImport,
     } as any,
   )
+const ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute =
+  ModulesQuantumMechanicsClassicalVsQuantumPhysicsRouteImport.update({
+    id: '/modules/quantum-mechanics/classical-vs-quantum-physics',
+    path: '/modules/quantum-mechanics/classical-vs-quantum-physics',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsDeBroglieWavelengthRoute =
+  ModulesQuantumMechanicsDeBroglieWavelengthRouteImport.update({
+    id: '/modules/quantum-mechanics/de-broglie-wavelength',
+    path: '/modules/quantum-mechanics/de-broglie-wavelength',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute =
+  ModulesQuantumMechanicsEigenvaluesEigenfunctionsRouteImport.update({
+    id: '/modules/quantum-mechanics/eigenvalues-eigenfunctions',
+    path: '/modules/quantum-mechanics/eigenvalues-eigenfunctions',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsNormalizationExpectationValuesRoute =
+  ModulesQuantumMechanicsNormalizationExpectationValuesRouteImport.update({
+    id: '/modules/quantum-mechanics/normalization-expectation-values',
+    path: '/modules/quantum-mechanics/normalization-expectation-values',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsOperatorsObservablesRoute =
+  ModulesQuantumMechanicsOperatorsObservablesRouteImport.update({
+    id: '/modules/quantum-mechanics/operators-observables',
+    path: '/modules/quantum-mechanics/operators-observables',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsPhotoelectricEffectRoute =
+  ModulesQuantumMechanicsPhotoelectricEffectRouteImport.update({
+    id: '/modules/quantum-mechanics/photoelectric-effect',
+    path: '/modules/quantum-mechanics/photoelectric-effect',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsProbabilityDensityRoute =
+  ModulesQuantumMechanicsProbabilityDensityRouteImport.update({
+    id: '/modules/quantum-mechanics/probability-density',
+    path: '/modules/quantum-mechanics/probability-density',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsQuantizationOfEnergyRoute =
+  ModulesQuantumMechanicsQuantizationOfEnergyRouteImport.update({
+    id: '/modules/quantum-mechanics/quantization-of-energy',
+    path: '/modules/quantum-mechanics/quantization-of-energy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsSchrodingerEquationRoute =
+  ModulesQuantumMechanicsSchrodingerEquationRouteImport.update({
+    id: '/modules/quantum-mechanics/schrodinger-equation',
+    path: '/modules/quantum-mechanics/schrodinger-equation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute =
+  ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRouteImport.update(
+    {
+      id: '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations',
+      path: '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations',
+      getParentRoute: () => rootRouteImport,
+    } as any,
+  )
+const ModulesQuantumMechanicsUncertaintyPrincipleRoute =
+  ModulesQuantumMechanicsUncertaintyPrincipleRouteImport.update({
+    id: '/modules/quantum-mechanics/uncertainty-principle',
+    path: '/modules/quantum-mechanics/uncertainty-principle',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsWaveParticleDualityRoute =
+  ModulesQuantumMechanicsWaveParticleDualityRouteImport.update({
+    id: '/modules/quantum-mechanics/wave-particle-duality',
+    path: '/modules/quantum-mechanics/wave-particle-duality',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsWavefunctionsRoute =
+  ModulesQuantumMechanicsWavefunctionsRouteImport.update({
+    id: '/modules/quantum-mechanics/wavefunctions',
+    path: '/modules/quantum-mechanics/wavefunctions',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute =
+  ModulesQuantumMechanicsWhatIsQuantumMechanicsRouteImport.update({
+    id: '/modules/quantum-mechanics/what-is-quantum-mechanics',
+    path: '/modules/quantum-mechanics/what-is-quantum-mechanics',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -143,6 +243,20 @@ export interface FileRoutesByFullPath {
   '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
   '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  '/modules/quantum-mechanics/classical-vs-quantum-physics': typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
+  '/modules/quantum-mechanics/de-broglie-wavelength': typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
+  '/modules/quantum-mechanics/eigenvalues-eigenfunctions': typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
+  '/modules/quantum-mechanics/normalization-expectation-values': typeof ModulesQuantumMechanicsNormalizationExpectationValuesRoute
+  '/modules/quantum-mechanics/operators-observables': typeof ModulesQuantumMechanicsOperatorsObservablesRoute
+  '/modules/quantum-mechanics/photoelectric-effect': typeof ModulesQuantumMechanicsPhotoelectricEffectRoute
+  '/modules/quantum-mechanics/probability-density': typeof ModulesQuantumMechanicsProbabilityDensityRoute
+  '/modules/quantum-mechanics/quantization-of-energy': typeof ModulesQuantumMechanicsQuantizationOfEnergyRoute
+  '/modules/quantum-mechanics/schrodinger-equation': typeof ModulesQuantumMechanicsSchrodingerEquationRoute
+  '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations': typeof ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute
+  '/modules/quantum-mechanics/uncertainty-principle': typeof ModulesQuantumMechanicsUncertaintyPrincipleRoute
+  '/modules/quantum-mechanics/wave-particle-duality': typeof ModulesQuantumMechanicsWaveParticleDualityRoute
+  '/modules/quantum-mechanics/wavefunctions': typeof ModulesQuantumMechanicsWavefunctionsRoute
+  '/modules/quantum-mechanics/what-is-quantum-mechanics': typeof ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -162,6 +276,20 @@ export interface FileRoutesByTo {
   '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
   '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  '/modules/quantum-mechanics/classical-vs-quantum-physics': typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
+  '/modules/quantum-mechanics/de-broglie-wavelength': typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
+  '/modules/quantum-mechanics/eigenvalues-eigenfunctions': typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
+  '/modules/quantum-mechanics/normalization-expectation-values': typeof ModulesQuantumMechanicsNormalizationExpectationValuesRoute
+  '/modules/quantum-mechanics/operators-observables': typeof ModulesQuantumMechanicsOperatorsObservablesRoute
+  '/modules/quantum-mechanics/photoelectric-effect': typeof ModulesQuantumMechanicsPhotoelectricEffectRoute
+  '/modules/quantum-mechanics/probability-density': typeof ModulesQuantumMechanicsProbabilityDensityRoute
+  '/modules/quantum-mechanics/quantization-of-energy': typeof ModulesQuantumMechanicsQuantizationOfEnergyRoute
+  '/modules/quantum-mechanics/schrodinger-equation': typeof ModulesQuantumMechanicsSchrodingerEquationRoute
+  '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations': typeof ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute
+  '/modules/quantum-mechanics/uncertainty-principle': typeof ModulesQuantumMechanicsUncertaintyPrincipleRoute
+  '/modules/quantum-mechanics/wave-particle-duality': typeof ModulesQuantumMechanicsWaveParticleDualityRoute
+  '/modules/quantum-mechanics/wavefunctions': typeof ModulesQuantumMechanicsWavefunctionsRoute
+  '/modules/quantum-mechanics/what-is-quantum-mechanics': typeof ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -182,6 +310,20 @@ export interface FileRoutesById {
   '/modules/mathematical-foundations/probability': typeof ModulesMathematicalFoundationsProbabilityRoute
   '/modules/mathematical-foundations/vectors-scalars': typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude': typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  '/modules/quantum-mechanics/classical-vs-quantum-physics': typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
+  '/modules/quantum-mechanics/de-broglie-wavelength': typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
+  '/modules/quantum-mechanics/eigenvalues-eigenfunctions': typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
+  '/modules/quantum-mechanics/normalization-expectation-values': typeof ModulesQuantumMechanicsNormalizationExpectationValuesRoute
+  '/modules/quantum-mechanics/operators-observables': typeof ModulesQuantumMechanicsOperatorsObservablesRoute
+  '/modules/quantum-mechanics/photoelectric-effect': typeof ModulesQuantumMechanicsPhotoelectricEffectRoute
+  '/modules/quantum-mechanics/probability-density': typeof ModulesQuantumMechanicsProbabilityDensityRoute
+  '/modules/quantum-mechanics/quantization-of-energy': typeof ModulesQuantumMechanicsQuantizationOfEnergyRoute
+  '/modules/quantum-mechanics/schrodinger-equation': typeof ModulesQuantumMechanicsSchrodingerEquationRoute
+  '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations': typeof ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute
+  '/modules/quantum-mechanics/uncertainty-principle': typeof ModulesQuantumMechanicsUncertaintyPrincipleRoute
+  '/modules/quantum-mechanics/wave-particle-duality': typeof ModulesQuantumMechanicsWaveParticleDualityRoute
+  '/modules/quantum-mechanics/wavefunctions': typeof ModulesQuantumMechanicsWavefunctionsRoute
+  '/modules/quantum-mechanics/what-is-quantum-mechanics': typeof ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -203,6 +345,20 @@ export interface FileRouteTypes {
     | '/modules/mathematical-foundations/probability'
     | '/modules/mathematical-foundations/vectors-scalars'
     | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+    | '/modules/quantum-mechanics/classical-vs-quantum-physics'
+    | '/modules/quantum-mechanics/de-broglie-wavelength'
+    | '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
+    | '/modules/quantum-mechanics/normalization-expectation-values'
+    | '/modules/quantum-mechanics/operators-observables'
+    | '/modules/quantum-mechanics/photoelectric-effect'
+    | '/modules/quantum-mechanics/probability-density'
+    | '/modules/quantum-mechanics/quantization-of-energy'
+    | '/modules/quantum-mechanics/schrodinger-equation'
+    | '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations'
+    | '/modules/quantum-mechanics/uncertainty-principle'
+    | '/modules/quantum-mechanics/wave-particle-duality'
+    | '/modules/quantum-mechanics/wavefunctions'
+    | '/modules/quantum-mechanics/what-is-quantum-mechanics'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -222,6 +378,20 @@ export interface FileRouteTypes {
     | '/modules/mathematical-foundations/probability'
     | '/modules/mathematical-foundations/vectors-scalars'
     | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+    | '/modules/quantum-mechanics/classical-vs-quantum-physics'
+    | '/modules/quantum-mechanics/de-broglie-wavelength'
+    | '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
+    | '/modules/quantum-mechanics/normalization-expectation-values'
+    | '/modules/quantum-mechanics/operators-observables'
+    | '/modules/quantum-mechanics/photoelectric-effect'
+    | '/modules/quantum-mechanics/probability-density'
+    | '/modules/quantum-mechanics/quantization-of-energy'
+    | '/modules/quantum-mechanics/schrodinger-equation'
+    | '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations'
+    | '/modules/quantum-mechanics/uncertainty-principle'
+    | '/modules/quantum-mechanics/wave-particle-duality'
+    | '/modules/quantum-mechanics/wavefunctions'
+    | '/modules/quantum-mechanics/what-is-quantum-mechanics'
   id:
     | '__root__'
     | '/'
@@ -241,6 +411,20 @@ export interface FileRouteTypes {
     | '/modules/mathematical-foundations/probability'
     | '/modules/mathematical-foundations/vectors-scalars'
     | '/modules/mathematical-foundations/waves-frequency-wavelength-amplitude'
+    | '/modules/quantum-mechanics/classical-vs-quantum-physics'
+    | '/modules/quantum-mechanics/de-broglie-wavelength'
+    | '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
+    | '/modules/quantum-mechanics/normalization-expectation-values'
+    | '/modules/quantum-mechanics/operators-observables'
+    | '/modules/quantum-mechanics/photoelectric-effect'
+    | '/modules/quantum-mechanics/probability-density'
+    | '/modules/quantum-mechanics/quantization-of-energy'
+    | '/modules/quantum-mechanics/schrodinger-equation'
+    | '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations'
+    | '/modules/quantum-mechanics/uncertainty-principle'
+    | '/modules/quantum-mechanics/wave-particle-duality'
+    | '/modules/quantum-mechanics/wavefunctions'
+    | '/modules/quantum-mechanics/what-is-quantum-mechanics'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -261,6 +445,20 @@ export interface RootRouteChildren {
   ModulesMathematicalFoundationsProbabilityRoute: typeof ModulesMathematicalFoundationsProbabilityRoute
   ModulesMathematicalFoundationsVectorsScalarsRoute: typeof ModulesMathematicalFoundationsVectorsScalarsRoute
   ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute: typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute
+  ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute: typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute
+  ModulesQuantumMechanicsDeBroglieWavelengthRoute: typeof ModulesQuantumMechanicsDeBroglieWavelengthRoute
+  ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute: typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute
+  ModulesQuantumMechanicsNormalizationExpectationValuesRoute: typeof ModulesQuantumMechanicsNormalizationExpectationValuesRoute
+  ModulesQuantumMechanicsOperatorsObservablesRoute: typeof ModulesQuantumMechanicsOperatorsObservablesRoute
+  ModulesQuantumMechanicsPhotoelectricEffectRoute: typeof ModulesQuantumMechanicsPhotoelectricEffectRoute
+  ModulesQuantumMechanicsProbabilityDensityRoute: typeof ModulesQuantumMechanicsProbabilityDensityRoute
+  ModulesQuantumMechanicsQuantizationOfEnergyRoute: typeof ModulesQuantumMechanicsQuantizationOfEnergyRoute
+  ModulesQuantumMechanicsSchrodingerEquationRoute: typeof ModulesQuantumMechanicsSchrodingerEquationRoute
+  ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute: typeof ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute
+  ModulesQuantumMechanicsUncertaintyPrincipleRoute: typeof ModulesQuantumMechanicsUncertaintyPrincipleRoute
+  ModulesQuantumMechanicsWaveParticleDualityRoute: typeof ModulesQuantumMechanicsWaveParticleDualityRoute
+  ModulesQuantumMechanicsWavefunctionsRoute: typeof ModulesQuantumMechanicsWavefunctionsRoute
+  ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute: typeof ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -384,6 +582,104 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/modules/quantum-mechanics/classical-vs-quantum-physics': {
+      id: '/modules/quantum-mechanics/classical-vs-quantum-physics'
+      path: '/modules/quantum-mechanics/classical-vs-quantum-physics'
+      fullPath: '/modules/quantum-mechanics/classical-vs-quantum-physics'
+      preLoaderRoute: typeof ModulesQuantumMechanicsClassicalVsQuantumPhysicsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/de-broglie-wavelength': {
+      id: '/modules/quantum-mechanics/de-broglie-wavelength'
+      path: '/modules/quantum-mechanics/de-broglie-wavelength'
+      fullPath: '/modules/quantum-mechanics/de-broglie-wavelength'
+      preLoaderRoute: typeof ModulesQuantumMechanicsDeBroglieWavelengthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/eigenvalues-eigenfunctions': {
+      id: '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
+      path: '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
+      fullPath: '/modules/quantum-mechanics/eigenvalues-eigenfunctions'
+      preLoaderRoute: typeof ModulesQuantumMechanicsEigenvaluesEigenfunctionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/normalization-expectation-values': {
+      id: '/modules/quantum-mechanics/normalization-expectation-values'
+      path: '/modules/quantum-mechanics/normalization-expectation-values'
+      fullPath: '/modules/quantum-mechanics/normalization-expectation-values'
+      preLoaderRoute: typeof ModulesQuantumMechanicsNormalizationExpectationValuesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/operators-observables': {
+      id: '/modules/quantum-mechanics/operators-observables'
+      path: '/modules/quantum-mechanics/operators-observables'
+      fullPath: '/modules/quantum-mechanics/operators-observables'
+      preLoaderRoute: typeof ModulesQuantumMechanicsOperatorsObservablesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/photoelectric-effect': {
+      id: '/modules/quantum-mechanics/photoelectric-effect'
+      path: '/modules/quantum-mechanics/photoelectric-effect'
+      fullPath: '/modules/quantum-mechanics/photoelectric-effect'
+      preLoaderRoute: typeof ModulesQuantumMechanicsPhotoelectricEffectRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/probability-density': {
+      id: '/modules/quantum-mechanics/probability-density'
+      path: '/modules/quantum-mechanics/probability-density'
+      fullPath: '/modules/quantum-mechanics/probability-density'
+      preLoaderRoute: typeof ModulesQuantumMechanicsProbabilityDensityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/quantization-of-energy': {
+      id: '/modules/quantum-mechanics/quantization-of-energy'
+      path: '/modules/quantum-mechanics/quantization-of-energy'
+      fullPath: '/modules/quantum-mechanics/quantization-of-energy'
+      preLoaderRoute: typeof ModulesQuantumMechanicsQuantizationOfEnergyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/schrodinger-equation': {
+      id: '/modules/quantum-mechanics/schrodinger-equation'
+      path: '/modules/quantum-mechanics/schrodinger-equation'
+      fullPath: '/modules/quantum-mechanics/schrodinger-equation'
+      preLoaderRoute: typeof ModulesQuantumMechanicsSchrodingerEquationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations': {
+      id: '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations'
+      path: '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations'
+      fullPath: '/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations'
+      preLoaderRoute: typeof ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/uncertainty-principle': {
+      id: '/modules/quantum-mechanics/uncertainty-principle'
+      path: '/modules/quantum-mechanics/uncertainty-principle'
+      fullPath: '/modules/quantum-mechanics/uncertainty-principle'
+      preLoaderRoute: typeof ModulesQuantumMechanicsUncertaintyPrincipleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/wave-particle-duality': {
+      id: '/modules/quantum-mechanics/wave-particle-duality'
+      path: '/modules/quantum-mechanics/wave-particle-duality'
+      fullPath: '/modules/quantum-mechanics/wave-particle-duality'
+      preLoaderRoute: typeof ModulesQuantumMechanicsWaveParticleDualityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/wavefunctions': {
+      id: '/modules/quantum-mechanics/wavefunctions'
+      path: '/modules/quantum-mechanics/wavefunctions'
+      fullPath: '/modules/quantum-mechanics/wavefunctions'
+      preLoaderRoute: typeof ModulesQuantumMechanicsWavefunctionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/modules/quantum-mechanics/what-is-quantum-mechanics': {
+      id: '/modules/quantum-mechanics/what-is-quantum-mechanics'
+      path: '/modules/quantum-mechanics/what-is-quantum-mechanics'
+      fullPath: '/modules/quantum-mechanics/what-is-quantum-mechanics'
+      preLoaderRoute: typeof ModulesQuantumMechanicsWhatIsQuantumMechanicsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -415,6 +711,34 @@ const rootRouteChildren: RootRouteChildren = {
     ModulesMathematicalFoundationsVectorsScalarsRoute,
   ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute:
     ModulesMathematicalFoundationsWavesFrequencyWavelengthAmplitudeRoute,
+  ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute:
+    ModulesQuantumMechanicsClassicalVsQuantumPhysicsRoute,
+  ModulesQuantumMechanicsDeBroglieWavelengthRoute:
+    ModulesQuantumMechanicsDeBroglieWavelengthRoute,
+  ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute:
+    ModulesQuantumMechanicsEigenvaluesEigenfunctionsRoute,
+  ModulesQuantumMechanicsNormalizationExpectationValuesRoute:
+    ModulesQuantumMechanicsNormalizationExpectationValuesRoute,
+  ModulesQuantumMechanicsOperatorsObservablesRoute:
+    ModulesQuantumMechanicsOperatorsObservablesRoute,
+  ModulesQuantumMechanicsPhotoelectricEffectRoute:
+    ModulesQuantumMechanicsPhotoelectricEffectRoute,
+  ModulesQuantumMechanicsProbabilityDensityRoute:
+    ModulesQuantumMechanicsProbabilityDensityRoute,
+  ModulesQuantumMechanicsQuantizationOfEnergyRoute:
+    ModulesQuantumMechanicsQuantizationOfEnergyRoute,
+  ModulesQuantumMechanicsSchrodingerEquationRoute:
+    ModulesQuantumMechanicsSchrodingerEquationRoute,
+  ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute:
+    ModulesQuantumMechanicsTimeDependentTimeIndependentSchrodingerEquationsRoute,
+  ModulesQuantumMechanicsUncertaintyPrincipleRoute:
+    ModulesQuantumMechanicsUncertaintyPrincipleRoute,
+  ModulesQuantumMechanicsWaveParticleDualityRoute:
+    ModulesQuantumMechanicsWaveParticleDualityRoute,
+  ModulesQuantumMechanicsWavefunctionsRoute:
+    ModulesQuantumMechanicsWavefunctionsRoute,
+  ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute:
+    ModulesQuantumMechanicsWhatIsQuantumMechanicsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

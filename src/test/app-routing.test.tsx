@@ -33,6 +33,25 @@ describe("App routing", () => {
     for (const lessonRoute of module1LessonRoutes) {
       expect(router.matchRoutes(lessonRoute).at(-1)?.routeId).toBe(lessonRoute);
     }
+    const module2LessonRoutes = [
+      "/modules/quantum-mechanics/what-is-quantum-mechanics",
+      "/modules/quantum-mechanics/classical-vs-quantum-physics",
+      "/modules/quantum-mechanics/wave-particle-duality",
+      "/modules/quantum-mechanics/photoelectric-effect",
+      "/modules/quantum-mechanics/de-broglie-wavelength",
+      "/modules/quantum-mechanics/uncertainty-principle",
+      "/modules/quantum-mechanics/quantization-of-energy",
+      "/modules/quantum-mechanics/wavefunctions",
+      "/modules/quantum-mechanics/probability-density",
+      "/modules/quantum-mechanics/schrodinger-equation",
+      "/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations",
+      "/modules/quantum-mechanics/operators-observables",
+      "/modules/quantum-mechanics/eigenvalues-eigenfunctions",
+      "/modules/quantum-mechanics/normalization-expectation-values",
+    ];
+    for (const lessonRoute of module2LessonRoutes) {
+      expect(router.matchRoutes(lessonRoute).at(-1)?.routeId).toBe(lessonRoute);
+    }
     for (const mod of MODULES) {
       const matches = router.matchRoutes(`/modules/${mod.slug}`);
       expect(matches.at(-1)?.routeId).toBe("/modules/$moduleId");

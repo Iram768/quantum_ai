@@ -88,7 +88,21 @@ export type LessonContentBlock =
         | "spring-conservation"
         | "wave-properties"
         | "standing-wave"
-        | "wave-interference";
+        | "wave-interference"
+        | "scale-explorer"
+        | "quantum-timeline"
+        | "classical-vs-quantum"
+        | "double-slit"
+        | "photoelectric-sim"
+        | "de-broglie-calc"
+        | "wave-packet"
+        | "energy-levels"
+        | "wf-superposition"
+        | "schrodinger-well"
+        | "time-evolution"
+        | "operator-lab"
+        | "eigenstate-lab"
+        | "expectation-lab";
     }
   | { kind: "subheading"; text: string };
 

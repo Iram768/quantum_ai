@@ -38,6 +38,24 @@ import {
   NormalDistributionExplorer,
   WavefunctionProbabilityDemo,
 } from "./ProbabilityOdeDemos";
+import {
+  ClassicalVsQuantumDemo,
+  DeBroglieCalculatorDemo,
+  DoubleSlitDemo,
+  EnergyLevelsDemo,
+  PhotoelectricSimDemo,
+  QuantumTimelineDemo,
+  ScaleExplorerDemo,
+  WavePacketUncertaintyDemo,
+} from "./QuantumFoundationsDemos";
+import {
+  EigenstateBoxDemo,
+  ExpectationValueDemo,
+  OperatorActionLab,
+  SchrodingerWellDemo,
+  TimeEvolutionDemo,
+  WavefunctionSuperpositionDemo,
+} from "./QuantumMechanicsDemos";
 
 /**
  * Renders plain prose with `**bold**`, `*italic*`, and inline LaTeX wrapped in `$...$` delimiters using KaTeX.
@@ -230,6 +248,20 @@ export function LessonBlockRenderer({ block }: { block: LessonContentBlock }) {
       if (block.widget === "wave-properties") return <WavePropertiesLab />;
       if (block.widget === "standing-wave") return <StandingWaveDemo />;
       if (block.widget === "wave-interference") return <WaveInterferenceDemo />;
+      if (block.widget === "scale-explorer") return <ScaleExplorerDemo />;
+      if (block.widget === "quantum-timeline") return <QuantumTimelineDemo />;
+      if (block.widget === "classical-vs-quantum") return <ClassicalVsQuantumDemo />;
+      if (block.widget === "double-slit") return <DoubleSlitDemo />;
+      if (block.widget === "photoelectric-sim") return <PhotoelectricSimDemo />;
+      if (block.widget === "de-broglie-calc") return <DeBroglieCalculatorDemo />;
+      if (block.widget === "wave-packet") return <WavePacketUncertaintyDemo />;
+      if (block.widget === "energy-levels") return <EnergyLevelsDemo />;
+      if (block.widget === "wf-superposition") return <WavefunctionSuperpositionDemo />;
+      if (block.widget === "schrodinger-well") return <SchrodingerWellDemo />;
+      if (block.widget === "time-evolution") return <TimeEvolutionDemo />;
+      if (block.widget === "operator-lab") return <OperatorActionLab />;
+      if (block.widget === "eigenstate-lab") return <EigenstateBoxDemo />;
+      if (block.widget === "expectation-lab") return <ExpectationValueDemo />;
       return null;
   }
 }

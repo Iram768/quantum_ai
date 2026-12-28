@@ -239,7 +239,7 @@ export function ModuleDetailTemplate({ detail, module, previous, next }: Props) 
             </div>
             <Button asChild size="lg" className="h-11 shrink-0 px-6 text-sm">
               <Link to="/modules/$moduleId" params={{ moduleId: next.slug }}>
-                Continue to Module {next.number}
+                {detail.nextModuleCallout.buttonLabel ?? `Continue to Module ${next.number}`}
                 <ArrowRight className="size-4" />
               </Link>
             </Button>

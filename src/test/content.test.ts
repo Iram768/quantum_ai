@@ -8,6 +8,20 @@ import { FUNCTIONS_LESSON } from "@/data/lessons/functions-lesson";
 import { MATRICES_LESSON } from "@/data/lessons/matrices-lesson";
 import { PARTIAL_DERIVATIVES_LESSON } from "@/data/lessons/partial-derivatives-lesson";
 import { PROBABILITY_LESSON } from "@/data/lessons/probability-lesson";
+import { QM_LESSON_01 } from "@/data/lessons/qm-lesson-01";
+import { QM_LESSON_02 } from "@/data/lessons/qm-lesson-02";
+import { QM_LESSON_03 } from "@/data/lessons/qm-lesson-03";
+import { QM_LESSON_04 } from "@/data/lessons/qm-lesson-04";
+import { QM_LESSON_05 } from "@/data/lessons/qm-lesson-05";
+import { QM_LESSON_06 } from "@/data/lessons/qm-lesson-06";
+import { QM_LESSON_07 } from "@/data/lessons/qm-lesson-07";
+import { QM_LESSON_08 } from "@/data/lessons/qm-lesson-08";
+import { QM_LESSON_09 } from "@/data/lessons/qm-lesson-09";
+import { QM_LESSON_10 } from "@/data/lessons/qm-lesson-10";
+import { QM_LESSON_11 } from "@/data/lessons/qm-lesson-11";
+import { QM_LESSON_12 } from "@/data/lessons/qm-lesson-12";
+import { QM_LESSON_13 } from "@/data/lessons/qm-lesson-13";
+import { QM_LESSON_14 } from "@/data/lessons/qm-lesson-14";
 import { VECTORS_SCALARS_LESSON } from "@/data/lessons/vectors-scalars-lesson";
 import { WAVES_LESSON } from "@/data/lessons/waves-lesson";
 import { getModuleDetail } from "@/data/module-details";
@@ -113,6 +127,42 @@ describe("module 1 complete lesson library (10 lessons)", () => {
     expect(WAVES_LESSON.continueModule?.params?.["moduleId"]).toBe("quantum-mechanics");
     for (const lesson of all10.slice(2)) {
       expect(lesson.quiz).toHaveLength(6);
+    }
+  });
+});
+
+describe("module 2 complete lesson library (14 lessons)", () => {
+  const all14 = [
+    QM_LESSON_01,
+    QM_LESSON_02,
+    QM_LESSON_03,
+    QM_LESSON_04,
+    QM_LESSON_05,
+    QM_LESSON_06,
+    QM_LESSON_07,
+    QM_LESSON_08,
+    QM_LESSON_09,
+    QM_LESSON_10,
+    QM_LESSON_11,
+    QM_LESSON_12,
+    QM_LESSON_13,
+    QM_LESSON_14,
+  ];
+
+  it("has all 14 Module 2 lessons in exact title order, >= 2 interactive demos, 6 quiz questions, and connected navigation", () => {
+    const mod2 = getModule("quantum-mechanics");
+    const mod2Detail = getModuleDetail("quantum-mechanics");
+    expect(all14.map((l) => l.title)).toEqual(mod2?.lessonTitles);
+    expect(mod2Detail?.lessons.every((l) => Boolean(l.href))).toBe(true);
+    expect(QM_LESSON_01.previous).toBeUndefined();
+    expect(QM_LESSON_14.next).toBeUndefined();
+    expect(QM_LESSON_14.continueModule?.params?.["moduleId"]).toBe("atomic-structure");
+    for (const lesson of all14) {
+      expect(lesson.quiz).toHaveLength(6);
+      const interactiveCount = lesson.sections
+        .flatMap((s) => s.blocks)
+        .filter((b) => b.kind === "interactive").length;
+      expect(interactiveCount).toBeGreaterThanOrEqual(2);
     }
   });
 });

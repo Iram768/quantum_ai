@@ -42,6 +42,7 @@ export type ModuleDetail = {
   nextModuleCallout?: {
     title: string;
     body: string;
+    buttonLabel?: string;
   };
   /** Flag to show the Module 1 interactive mathematics lab. */
   visualLab?: "foundations";
@@ -188,21 +189,29 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
     eyebrow: "MODULE 02",
     title: "Introduction to Quantum Mechanics",
     introParagraphs: [
-      "Classical physics explains many everyday phenomena, but it cannot fully describe the behaviour of matter and energy at the atomic scale. In this module, you will explore the foundations of quantum mechanics, from wave-particle duality to the Schrödinger equation.",
+      "Classical physics provides a powerful description of the world around us, but it cannot explain many phenomena observed at the atomic and subatomic scales.",
+      "Quantum mechanics introduces a different way of understanding nature. Energy can be quantized, particles can show wave-like behaviour, and physical systems are described using mathematical wavefunctions and probabilities.",
+      "In this module, you will explore the fundamental ideas of quantum mechanics and develop the mathematical understanding needed to study atoms, electrons, and molecules.",
     ],
     lessonCount: 14,
-    duration: "3 weeks",
+    duration: "3–4 weeks",
     level: "Beginner to Intermediate",
-    prerequisite: "Module 1: Mathematical and Physical Foundations",
+    prerequisite: "Module 1 — Mathematical and Physical Foundations",
     objectives: [
-      "Understand why quantum mechanics is necessary.",
+      "Explain why quantum mechanics is needed.",
       "Compare classical and quantum physics.",
-      "Explain wave-particle duality.",
+      "Understand wave-particle duality.",
+      "Explain the photoelectric effect.",
+      "Calculate de Broglie wavelengths.",
       "Understand the uncertainty principle.",
-      "Understand wavefunctions and probability density.",
+      "Explain quantized energy.",
+      "Understand wavefunctions.",
+      "Interpret probability density.",
       "Recognize the Schrödinger equation.",
-      "Understand operators, observables, and eigenvalues.",
-      "Learn normalization and expectation values.",
+      "Distinguish time-dependent and time-independent equations.",
+      "Understand quantum mechanical operators.",
+      "Understand eigenvalues and eigenfunctions.",
+      "Explain normalization and expectation values.",
     ],
     lessons: [
       {
@@ -211,7 +220,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "See why macroscopic classical laws fail to predict atomic spectra, stability of atoms, and microscopic energy exchange.",
         topic: "Foundations",
-        plannedRoute: "/modules/quantum-mechanics/why-quantum-mechanics",
+        plannedRoute: "/modules/quantum-mechanics/what-is-quantum-mechanics",
+        href: "/modules/quantum-mechanics/what-is-quantum-mechanics",
       },
       {
         number: "02",
@@ -219,7 +229,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Contrast deterministic particle trajectories with quantized energy levels and probabilistic quantum states.",
         topic: "Foundations",
-        plannedRoute: "/modules/quantum-mechanics/classical-vs-quantum",
+        plannedRoute: "/modules/quantum-mechanics/classical-vs-quantum-physics",
+        href: "/modules/quantum-mechanics/classical-vs-quantum-physics",
       },
       {
         number: "03",
@@ -228,6 +239,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Understand how light and matter exhibit both wave-like interference and particle-like discrete detection.",
         topic: "Wave-Particle Duality",
         plannedRoute: "/modules/quantum-mechanics/wave-particle-duality",
+        href: "/modules/quantum-mechanics/wave-particle-duality",
       },
       {
         number: "04",
@@ -236,6 +248,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Explore how Einstein's photon model explained threshold frequencies and electron ejection from metal surfaces.",
         topic: "Quantization",
         plannedRoute: "/modules/quantum-mechanics/photoelectric-effect",
+        href: "/modules/quantum-mechanics/photoelectric-effect",
       },
       {
         number: "05",
@@ -244,6 +257,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Connect a particle's momentum to its wavelength and see why wave behaviour dominates at the electron scale.",
         topic: "Wave-Particle Duality",
         plannedRoute: "/modules/quantum-mechanics/de-broglie-wavelength",
+        href: "/modules/quantum-mechanics/de-broglie-wavelength",
       },
       {
         number: "06",
@@ -251,7 +265,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Learn why position and momentum cannot simultaneously be known with arbitrary precision.",
         topic: "Quantum Limits",
-        plannedRoute: "/modules/quantum-mechanics/heisenberg-uncertainty",
+        plannedRoute: "/modules/quantum-mechanics/uncertainty-principle",
+        href: "/modules/quantum-mechanics/uncertainty-principle",
       },
       {
         number: "07",
@@ -260,6 +275,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Discover why bound systems like electrons in atoms or boxes can only occupy discrete energy levels.",
         topic: "Quantization",
         plannedRoute: "/modules/quantum-mechanics/quantization-of-energy",
+        href: "/modules/quantum-mechanics/quantization-of-energy",
       },
       {
         number: "08",
@@ -268,6 +284,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Meet the wavefunction ψ(x) and learn what its sign, nodes, and amplitude tell us about a quantum state.",
         topic: "Wavefunctions",
         plannedRoute: "/modules/quantum-mechanics/wavefunctions",
+        href: "/modules/quantum-mechanics/wavefunctions",
       },
       {
         number: "09",
@@ -276,6 +293,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Understand Born's interpretation linking |ψ(x)|² to the probability of locating a particle in space.",
         topic: "Probability",
         plannedRoute: "/modules/quantum-mechanics/probability-density",
+        href: "/modules/quantum-mechanics/probability-density",
       },
       {
         number: "10",
@@ -284,6 +302,7 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
           "Introduce the central wave equation of quantum mechanics relating kinetic energy, potential energy, and total energy.",
         topic: "Schrödinger Equation",
         plannedRoute: "/modules/quantum-mechanics/schrodinger-equation",
+        href: "/modules/quantum-mechanics/schrodinger-equation",
       },
       {
         number: "11",
@@ -291,7 +310,9 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Distinguish stationary states with fixed energy from wavefunctions that evolve over time.",
         topic: "Schrödinger Equation",
-        plannedRoute: "/modules/quantum-mechanics/time-dependent-and-independent",
+        plannedRoute:
+          "/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations",
+        href: "/modules/quantum-mechanics/time-dependent-time-independent-schrodinger-equations",
       },
       {
         number: "12",
@@ -299,7 +320,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Learn how measurable physical quantities such as momentum and energy are represented by mathematical operators.",
         topic: "Operators",
-        plannedRoute: "/modules/quantum-mechanics/operators-and-observables",
+        plannedRoute: "/modules/quantum-mechanics/operators-observables",
+        href: "/modules/quantum-mechanics/operators-observables",
       },
       {
         number: "13",
@@ -307,7 +329,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Connect linear algebra from Module 1 to quantum measurements through the eigenvalue equation Ĥψ = Eψ.",
         topic: "Operators",
-        plannedRoute: "/modules/quantum-mechanics/eigenvalues-and-eigenfunctions",
+        plannedRoute: "/modules/quantum-mechanics/eigenvalues-eigenfunctions",
+        href: "/modules/quantum-mechanics/eigenvalues-eigenfunctions",
       },
       {
         number: "14",
@@ -315,7 +338,8 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description:
           "Ensure total probability equals one and calculate average measurable values from a normalized wavefunction.",
         topic: "Wavefunctions",
-        plannedRoute: "/modules/quantum-mechanics/normalization-and-expectation-values",
+        plannedRoute: "/modules/quantum-mechanics/normalization-expectation-values",
+        href: "/modules/quantum-mechanics/normalization-expectation-values",
       },
     ],
     visualTopics: [
@@ -349,10 +373,15 @@ export const MODULE_DETAILS: Record<string, ModuleDetail> = {
         description: "Break down kinetic, potential, and total energy terms in Ĥψ = Eψ visually.",
       },
     ],
-    learningNoteEyebrow: "Curriculum Connection",
-    learningNoteTitle: "Connecting Module 1 to Module 3",
+    learningNoteEyebrow: "Module Summary",
+    learningNoteTitle: "What You Have Learned",
     learningNoteBody:
-      "This module puts the functions, derivatives, eigenvalues, and waves from Module 1 to work. Once you understand wavefunctions and the Schrödinger equation here, Module 3 applies them directly to the hydrogen atom to reveal where s, p, d, and f orbitals come from.",
+      "Throughout this module, you have explored the fundamental principles of quantum mechanics. You now understand why classical physics is insufficient at atomic scales, how matter and light show wave-particle behaviour, and how wavefunctions and probability describe quantum systems. You have also been introduced to the Schrödinger equation, operators, eigenvalues, normalization, and expectation values.",
+    nextModuleCallout: {
+      title: "What Comes Next?",
+      body: "Now that you understand the foundations of quantum mechanics, it is time to apply these ideas to atoms. In Module 3, you will explore atomic structure, quantum numbers, atomic orbitals, electron configurations, and the probability distributions that describe electrons in atoms.",
+      buttonLabel: "Explore Module 3: Atomic Structure and Atomic Orbitals",
+    },
   },
 
   "atomic-structure": {
